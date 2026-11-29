@@ -49801,6 +49801,185 @@
  },
  {
   "method": null,
+  "title": "Chicken & Egg Breakfast Scramble",
+  "servings": "4",
+  "time": "10 min",
+  "intro": "Leftover chicken, mushrooms and spinach scrambled with eggs. The highest-protein breakfast in the book.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "4 tsp olive oil"
+     },
+     {
+      "text": "400 g mushrooms, sliced"
+     },
+     {
+      "text": "400 g cooked chicken breast, shredded or diced"
+     },
+     {
+      "text": "200 g baby spinach"
+     },
+     {
+      "text": "8 eggs, beaten"
+     },
+     {
+      "text": "Salt, pepper and a pinch of smoked paprika"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oil in a large non-stick pan over medium-high heat. Cook the mushrooms for 4–5 minutes until browned."
+     },
+     {
+      "text": "Add the chicken and spinach and stir until the spinach wilts and the chicken is hot."
+     },
+     {
+      "text": "Pour in the eggs, lower the heat and stir gently until just set, 1–2 minutes."
+     },
+     {
+      "text": "Season with salt, pepper and paprika."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Great for leftover roast, poached or rotisserie chicken."
+     },
+     {
+      "text": "Keeps 2 days in the fridge; reheat gently."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Chicken_Egg_Breakfast_Scramble",
+  "file": "Breakfast/Chicken_Egg_Breakfast_Scramble.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "4 tsp olive oil",
+   "400 g mushrooms, sliced",
+   "400 g cooked chicken breast, shredded or diced",
+   "200 g baby spinach",
+   "8 eggs, beaten",
+   "Salt, pepper and a pinch of smoked paprika"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 4.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "4 tsp olive oil",
+    "g": 18.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g mushrooms, sliced",
+    "g": 400.0
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cooked chicken breast, shredded or diced",
+    "g": 400.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g baby spinach",
+    "g": 200.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 eggs, beaten",
+    "g": 440.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and a pinch of smoked paprika"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and a pinch of smoked paprika"
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and a pinch of smoked paprika"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 41,
+   "carbs": 6,
+   "fat": 17,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "leftovers",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge; reheat gently."
+  ],
+  "minutes": 10,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Cottage Cheese Protein Pancakes",
   "servings": "4 (12 pancakes)",
   "time": "10 min prep + 15 min",
@@ -50182,8 +50361,193 @@
  },
  {
   "method": null,
+  "title": "Egg & Avocado Breakfast Bowl",
+  "servings": "4",
+  "time": "12 min",
+  "intro": "Boiled eggs, avocado, tomatoes and cottage cheese in a bowl. Boil the eggs the night before and it takes two minutes to put together.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "12 eggs"
+     },
+     {
+      "text": "2 avocados, diced"
+     },
+     {
+      "text": "600 g low-fat cottage cheese"
+     },
+     {
+      "text": "400 g cherry tomatoes, halved"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "Salt, pepper and everything-bagel seasoning or sesame seeds"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Lower the eggs into boiling water and cook for 8–9 minutes. Cool in cold water, peel and halve."
+     },
+     {
+      "text": "Toss the avocado with the lemon juice so it doesn't brown."
+     },
+     {
+      "text": "Divide the cottage cheese between four bowls and top with the eggs, avocado and tomatoes."
+     },
+     {
+      "text": "Season with salt, pepper and seasoning."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Peeled boiled eggs keep 3 days in the fridge; cut the avocado on the day."
+     },
+     {
+      "text": "Add spinach or cucumber for more volume."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Egg_Avocado_Breakfast_Bowl",
+  "file": "Breakfast/Egg_Avocado_Breakfast_Bowl.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "12 eggs",
+   "2 avocados, diced",
+   "600 g low-fat cottage cheese",
+   "400 g cherry tomatoes, halved",
+   "1 tbsp lemon juice",
+   "Salt, pepper and everything-bagel seasoning or sesame seeds"
+  ],
+  "shop": [
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 12.0,
+    "unit": "",
+    "optional": false,
+    "raw": "12 eggs",
+    "g": 660.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 avocados, diced",
+    "g": 300.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g low-fat cottage cheese",
+    "g": 600.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cherry tomatoes, halved",
+    "g": 400.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and everything-bagel seasoning or sesame seeds"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and everything-bagel seasoning or sesame seeds"
+   },
+   {
+    "key": "everything-bagel-seasoning",
+    "name": "Everything-bagel seasoning",
+    "aisle": null,
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and everything-bagel seasoning or sesame seeds"
+   },
+   {
+    "key": "sesame-seeds",
+    "name": "Sesame or poppy seeds",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and everything-bagel seasoning or sesame seeds"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 510,
+   "protein": 41,
+   "carbs": 18,
+   "fat": 32,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Peeled boiled eggs keep 3 days in the fridge; cut the avocado on the day."
+  ],
+  "minutes": 12,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Egg Muffins",
-  "servings": "6 (12 muffins)",
+  "servings": "4 (12 muffins)",
   "time": "10 min prep + 20 min",
   "intro": "",
   "sections": [
@@ -50192,7 +50556,10 @@
     "heading": "Ingredients",
     "items": [
      {
-      "text": "10 eggs"
+      "text": "12 eggs"
+     },
+     {
+      "text": "300 g low-fat cottage cheese"
      },
      {
       "text": "100 g diced bacon or ham"
@@ -50222,13 +50589,13 @@
       "text": "Preheat oven to 180°C. Grease a 12-hole muffin tin well."
      },
      {
-      "text": "Whisk eggs together in a large bowl. Season with salt, pepper, and herbs."
+      "text": "Whisk the eggs and cottage cheese together in a large bowl. Season with salt, pepper, and herbs."
      },
      {
       "text": "Stir in bacon, capsicum, spinach, tomatoes, and cheese."
      },
      {
-      "text": "Pour mixture evenly into the muffin tin, filling each hole about three-quarters full."
+      "text": "Pour mixture evenly into the muffin tin, filling each hole almost to the top."
      },
      {
       "text": "Bake for 18–22 minutes until set and lightly golden on top."
@@ -50243,7 +50610,7 @@
     "heading": "Notes",
     "items": [
      {
-      "text": "**Reheat:** 60–90 seconds in the microwave. Eat 2 muffins per serving."
+      "text": "**Reheat:** 60–90 seconds in the microwave. Eat 3 muffins per serving."
      }
     ]
    }
@@ -50254,7 +50621,8 @@
   "chapterName": "Breakfast",
   "group": null,
   "ingredients": [
-   "10 eggs",
+   "12 eggs",
+   "300 g low-fat cottage cheese",
    "100 g diced bacon or ham",
    "1 capsicum, finely diced",
    "Large handful of spinach, roughly chopped",
@@ -50267,11 +50635,21 @@
     "key": "eggs",
     "name": "Eggs",
     "aisle": "Dairy, eggs & chilled",
-    "qty": 10.0,
+    "qty": 12.0,
     "unit": "",
     "optional": false,
-    "raw": "10 eggs",
-    "g": 550.0
+    "raw": "12 eggs",
+    "g": 660.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g low-fat cottage cheese",
+    "g": 300.0
    },
    {
     "key": "bacon",
@@ -50354,12 +50732,12 @@
    "pork"
   ],
   "nutrition": {
-   "kcal": 210,
-   "protein": 16,
-   "carbs": 3,
-   "fat": 14,
+   "kcal": 420,
+   "protein": 36,
+   "carbs": 8,
+   "fat": 27,
    "per": "serving",
-   "count": 6
+   "count": 4
   },
   "diet": [
    "freezes",
@@ -50372,6 +50750,193 @@
   "minutes": 30,
   "ahead": [],
   "meat": "Bacon",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Eggs, Avocado & Toast",
+  "servings": "4",
+  "time": "10 min",
+  "intro": "Three eggs, half an avocado and one slice of wholegrain toast each, with cottage cheese on the side to push the protein up. A balanced weekend breakfast.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "12 eggs"
+     },
+     {
+      "text": "4 slices wholegrain or high-protein bread"
+     },
+     {
+      "text": "2 avocados"
+     },
+     {
+      "text": "400 g low-fat cottage cheese"
+     },
+     {
+      "text": "1 tsp olive oil or a spray of oil"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "Salt, pepper and chilli flakes"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Fry, poach or scramble the eggs in the oil over medium heat, 3–4 minutes."
+     },
+     {
+      "text": "Meanwhile toast the bread and mash the avocado with the lemon juice, salt and pepper."
+     },
+     {
+      "text": "Spread the avocado on the toast and top with the eggs."
+     },
+     {
+      "text": "Serve with a scoop of cottage cheese and a pinch of chilli flakes."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "One slice of toast keeps it to about 18 g digestible carbs; skip it for a low-carb day."
+     },
+     {
+      "text": "Half an avocado is plenty — it is filling but calorie-dense."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Eggs_Avocado_Toast",
+  "file": "Breakfast/Eggs_Avocado_Toast.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "12 eggs",
+   "4 slices wholegrain or high-protein bread",
+   "2 avocados",
+   "400 g low-fat cottage cheese",
+   "1 tsp olive oil or a spray of oil",
+   "1 tbsp lemon juice",
+   "Salt, pepper and chilli flakes"
+  ],
+  "shop": [
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 12.0,
+    "unit": "",
+    "optional": false,
+    "raw": "12 eggs",
+    "g": 660.0
+   },
+   {
+    "key": "bread",
+    "name": "Bread",
+    "aisle": "Bread & wraps",
+    "qty": 4.0,
+    "unit": "slice",
+    "optional": false,
+    "raw": "4 slices wholegrain or high-protein bread",
+    "g": 140.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 avocados",
+    "g": 300.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g low-fat cottage cheese",
+    "g": 400.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp olive oil or a spray of oil",
+    "g": 4.5
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chilli flakes"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chilli flakes"
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chilli flakes"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 540,
+   "protein": 37,
+   "carbs": 28,
+   "fat": 33,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick"
+  ],
+  "storage": [],
+  "minutes": 10,
+  "ahead": [],
+  "meat": null,
   "palmer": false
  },
  {
@@ -50608,7 +51173,7 @@
   "title": "Greek Yoghurt Protein Bowl",
   "servings": "4",
   "time": "5 min",
-  "intro": "Thick high-protein yoghurt with berries, nuts and seeds. No cooking, and quick to pack the night before.",
+  "intro": "Thick high-protein yoghurt and cottage cheese with berries, nuts and seeds. No cooking, and quick to pack the night before.",
   "sections": [
    {
     "kind": "ingredients",
@@ -50616,6 +51181,9 @@
     "items": [
      {
       "text": "800 g plain high-protein Greek yoghurt"
+     },
+     {
+      "text": "400 g low-fat cottage cheese"
      },
      {
       "text": "200 g frozen mixed berries or raspberries"
@@ -50642,7 +51210,7 @@
     "heading": "Method",
     "items": [
      {
-      "text": "Stir the cinnamon and vanilla, if using, into the yoghurt."
+      "text": "Stir the cottage cheese, cinnamon and vanilla, if using, into the yoghurt. Blend it first for a smoother bowl."
      },
      {
       "text": "Divide between four bowls or containers."
@@ -50675,6 +51243,7 @@
   "group": null,
   "ingredients": [
    "800 g plain high-protein Greek yoghurt",
+   "400 g low-fat cottage cheese",
    "200 g frozen mixed berries or raspberries",
    "40 g almonds or walnuts, roughly chopped",
    "2 tbsp chia seeds",
@@ -50692,6 +51261,16 @@
     "optional": false,
     "raw": "800 g plain high-protein Greek yoghurt",
     "g": 800.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g low-fat cottage cheese",
+    "g": 400.0
    },
    {
     "key": "berries",
@@ -50756,10 +51335,10 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 340,
-   "protein": 23,
-   "carbs": 19,
-   "fat": 19,
+   "kcal": 430,
+   "protein": 35,
+   "carbs": 23,
+   "fat": 23,
    "per": "serving",
    "count": 4
   },
@@ -50775,6 +51354,136 @@
   "ahead": [
    "Thawed berries make their own syrup overnight."
   ],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "High-Protein Breakfast Smoothie",
+  "servings": "4",
+  "time": "3 min",
+  "intro": "Yoghurt, whey and berries blended thick. For when you're rushing out the door.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g plain high-protein Greek yoghurt"
+     },
+     {
+      "text": "4 scoops (120 g) whey protein powder"
+     },
+     {
+      "text": "200 g frozen berries"
+     },
+     {
+      "text": "40 g chia seeds"
+     },
+     {
+      "text": "2 cups cold water and a handful of ice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Blend everything until smooth, about 1 minute. Add more water for a thinner smoothie."
+     },
+     {
+      "text": "Pour into glasses or bottles."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Make one at a time: 200 g yoghurt, 1 scoop whey, 50 g berries, 10 g chia, ½ cup water."
+     },
+     {
+      "text": "Freeze yoghurt and berries in single bags so you can tip one into the blender."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Protein_Breakfast_Smoothie",
+  "file": "Breakfast/Protein_Breakfast_Smoothie.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "800 g plain high-protein Greek yoghurt",
+   "4 scoops (120 g) whey protein powder",
+   "200 g frozen berries",
+   "40 g chia seeds",
+   "2 cups cold water and a handful of ice"
+  ],
+  "shop": [
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g plain high-protein Greek yoghurt",
+    "g": 800.0
+   },
+   {
+    "key": "protein-powder",
+    "name": "Protein powder",
+    "aisle": "Pantry: check first",
+    "qty": 4.0,
+    "unit": "scoop",
+    "optional": false,
+    "raw": "4 scoops (120 g) whey protein powder",
+    "g": 120.0
+   },
+   {
+    "key": "berries",
+    "name": "Berries",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen berries",
+    "g": 200.0
+   },
+   {
+    "key": "chia",
+    "name": "Chia seeds",
+    "aisle": "Pantry: check first",
+    "qty": 40.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "40 g chia seeds",
+    "g": 40.0
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 390,
+   "protein": 43,
+   "carbs": 20,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Freeze yoghurt and berries in single bags so you can tip one into the blender."
+  ],
+  "minutes": 3,
+  "ahead": [],
   "meat": null,
   "palmer": false
  },
@@ -50958,6 +51667,157 @@
    "quick"
   ],
   "storage": [],
+  "minutes": 5,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Light Protein Overnight Oats",
+  "servings": "4 jars",
+  "time": "5 min (plus overnight in the fridge)",
+  "intro": "A lighter take on Overnight Oats: a small amount of oats bulked out with high-protein yoghurt, berries and chia. About 31 g protein and 355 kcal a jar.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "group": "For 4 jars"
+     },
+     {
+      "text": "120 g rolled oats"
+     },
+     {
+      "text": "1 kg plain high-protein Greek yoghurt"
+     },
+     {
+      "text": "200 g frozen berries"
+     },
+     {
+      "text": "40 g chia seeds"
+     },
+     {
+      "text": "1 tsp cinnamon"
+     },
+     {
+      "text": "1 cup water"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix the oats, yoghurt, chia, cinnamon and water in a bowl."
+     },
+     {
+      "text": "Divide between four jars and top with the frozen berries."
+     },
+     {
+      "text": "Seal and refrigerate overnight, or at least 4 hours."
+     },
+     {
+      "text": "Stir in the morning. Eat cold."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge."
+     },
+     {
+      "text": "Keep oats to 30–40 g a jar; the yoghurt does the filling."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Light_Protein_Overnight_Oats",
+  "file": "Breakfast/Light_Protein_Overnight_Oats.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "120 g rolled oats",
+   "1 kg plain high-protein Greek yoghurt",
+   "200 g frozen berries",
+   "40 g chia seeds",
+   "1 tsp cinnamon",
+   "1 cup water"
+  ],
+  "shop": [
+   {
+    "key": "oats",
+    "name": "Rolled oats",
+    "aisle": "Pasta, rice & grains",
+    "qty": 120.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "120 g rolled oats",
+    "g": 120.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 1000.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "1 kg plain high-protein Greek yoghurt",
+    "g": 1000.0
+   },
+   {
+    "key": "berries",
+    "name": "Berries",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen berries",
+    "g": 200.0
+   },
+   {
+    "key": "chia",
+    "name": "Chia seeds",
+    "aisle": "Pantry: check first",
+    "qty": 40.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "40 g chia seeds",
+    "g": 40.0
+   },
+   {
+    "key": "cinnamon",
+    "name": "Ground cinnamon",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp cinnamon",
+    "g": 2.5
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 440,
+   "protein": 29,
+   "carbs": 38,
+   "fat": 18,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge."
+  ],
   "minutes": 5,
   "ahead": [],
   "meat": null,
@@ -51783,7 +52643,7 @@
   "title": "Spinach, Mushroom & Feta Omelette",
   "servings": "4",
   "time": "20 min",
-  "intro": "A classic filled omelette: soft eggs folded over garlicky mushrooms, spinach and salty feta. Make one at a time.",
+  "intro": "A classic filled omelette: soft eggs folded over garlicky mushrooms, spinach, cottage cheese and salty feta. Make one at a time.",
   "sections": [
    {
     "kind": "ingredients",
@@ -51802,7 +52662,10 @@
       "text": "120 g baby spinach"
      },
      {
-      "text": "10 eggs"
+      "text": "12 eggs"
+     },
+     {
+      "text": "300 g low-fat cottage cheese"
      },
      {
       "text": "Salt and pepper"
@@ -51824,6 +52687,9 @@
      },
      {
       "text": "Beat the eggs with salt and pepper."
+     },
+     {
+      "text": "Mix the cottage cheese into the mushroom and spinach filling."
      },
      {
       "text": "Heat a little of the remaining oil over medium heat. Pour in a quarter of the eggs and swirl. Pull the cooked edges into the middle as it sets, about 1–2 minutes."
@@ -51859,7 +52725,8 @@
    "250 g mushrooms, sliced",
    "1 garlic clove, crushed",
    "120 g baby spinach",
-   "10 eggs",
+   "12 eggs",
+   "300 g low-fat cottage cheese",
    "Salt and pepper",
    "80 g feta, crumbled",
    "Chives or spring onion, to serve"
@@ -51909,11 +52776,21 @@
     "key": "eggs",
     "name": "Eggs",
     "aisle": "Dairy, eggs & chilled",
-    "qty": 10.0,
+    "qty": 12.0,
     "unit": "",
     "optional": false,
-    "raw": "10 eggs",
-    "g": 550.0
+    "raw": "12 eggs",
+    "g": 660.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g low-fat cottage cheese",
+    "g": 300.0
    },
    {
     "key": "salt",
@@ -51955,10 +52832,10 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 290,
-   "protein": 23,
-   "carbs": 5,
-   "fat": 20,
+   "kcal": 400,
+   "protein": 36,
+   "carbs": 8,
+   "fat": 25,
    "per": "serving",
    "count": 4
   },
