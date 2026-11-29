@@ -82,8 +82,9 @@ Recipe files can use `recipebox`, `ingredients`, `method` (optionally
 
 ## Meal planner
 
-`planner/index.html` is a web page for planning the week: one slow cooker, one
-pressure cooker and one quick meal, plus extras, with a combined shopping list
+`planner/index.html` is a web page for planning the week: choose how many meals
+to cook (1 to 7) and what kind each one is (Any, Slow cooker, Instant Pot or
+Quick), plus extras, with a combined shopping list
 grouped by aisle. It's built from the recipe files, so after adding or
 changing recipes, rebuild it:
 
@@ -143,7 +144,7 @@ and ticks aren't kept for those).
 
 Star recipes as favourites and rate them 1-5 in the planner. Ticking
 **Cooked** on a planned meal logs the date (shown as "Cooked 3 times · last on
-12 Oct") and asks for a rating. **Pick for me** and **Shuffle the trio** favour
+12 Oct") and asks for a rating. **Pick for me** and **Shuffle all** favour
 favourites (3×) and well-rated recipes (4★ 2×, 5★ 3×), rarely pick 1-2★ ones,
 and skip anything cooked in the last 28 days or planned in the last four
 weeks.
@@ -255,8 +256,8 @@ is published.
 **Planning for** at the top switches between George's planner and GP's. GP's
 planner only shows basic recipes: everything in GP's Recipe Book, plus
 recipes that take 45 minutes or less with 14 ingredients or fewer and don't
-use the slow cooker or Instant Pot (about 77 recipes). Its week is three easy
-dinners instead of the slow cooker / pressure cooker / quick trio. Each
+use the slow cooker or Instant Pot. Its week is a number of easy dinners
+(three to start with) rather than meals of different kinds. Each
 planner has its own week, shopping list, favourites, leftovers, prices, added
 recipes and food log, saved separately on the device and, when sharing, in
 its own copy of the household. The share link opens whichever planner you
@@ -337,6 +338,16 @@ GP's are separate):
 
 Everything except the body stats is saved with the planner, so it follows
 it to other devices when sharing.
+
+### Meals this week
+
+On the week tab, **Meals this week** sets how many meals to cook (1 to 7),
+and each meal card has a type: **Any** (any cooking method), **Slow cooker**,
+**Instant Pot** or **Quick** (stovetop or oven). Pick for me, Shuffle all,
+Plan my week and browsing for a meal all follow the type. Changing a meal's
+type clears its recipe if it no longer fits. New meals start as Any. It
+starts as one slow cooker, one Instant Pot and one quick meal. GP's planner
+can change the number of dinners; they're always easy stovetop or oven meals.
 
 ### Low carb
 
