@@ -25,6 +25,11 @@ async function gpMain() {
     eq("title", $("#app-title").textContent, "GP's Meal Planner");
     eq("switcher shows GP", $("#profile").value, "gp");
     eq("three dinner slots", run("SLOTS.map(s => s.key)"), ["d1", "d2", "d3"]);
+    click(document.querySelector('[data-tab="week"]'));
+    click($('[data-act="meals-plus"]'));
+    eq("GP can add a fourth dinner", run("SLOTS.map(s => s.label)"), ["Dinner 1", "Dinner 2", "Dinner 3", "Dinner 4"]);
+    check("GP has no type picker", !$('[data-act="slot-type"]'));
+    click($('[data-act="meals-minus"]'));
     const vis = run("visibleRecipes().map(r => [r.id, r.chapter, r.palmer])");
     check("fewer recipes than George", vis.length > 40 && vis.length < run("RECIPES.length"), vis.length);
     check("no slow cooker or Instant Pot", vis.every(([, ch, pal]) => pal || !["slow", "pressure"].includes(ch)));
@@ -493,6 +498,32 @@ async function main() {
     check("draft started from the idea", /curry/i.test($("#cf-title").value));
     click($('[data-act="close"]'));
     click($('[data-act="ideas-toggle"]'));
+  });
+
+  test("choose how many meals and what kind", () => {
+    click(document.querySelector('[data-tab="week"]'));
+    eq("starts with three", run("SLOTS.map(s => s.type)"), ["slow", "pressure", "quick"]);
+    click($('[data-act="meals-plus"]')); click($('[data-act="meals-plus"]'));
+    eq("five meals", run("SLOTS.length"), 5);
+    eq("new meals are Any", run("SLOTS.slice(3).map(s => s.type)"), ["any", "any"]);
+    const sel = document.querySelectorAll('[data-act="slot-type"]')[3];
+    sel.value = "slow"; sel.dispatchEvent(new Event("change", { bubbles: true }));
+    eq("meal 4 is now slow cooker", run("SLOTS[3].type"), "slow");
+    click($('[data-act="shuffle-all"]'));
+    const ids = run("SLOTS.map(s => state.slots[s.key])");
+    check("all five filled", ids.every(Boolean), ids);
+    eq("meal 4 got a slow cooker recipe", run(`methodOf(BY_ID[${JSON.stringify(ids[3])}])`), "slow");
+    check("no repeats", new Set(ids).size === 5);
+    check("plan my week fills all five", run("planWeek({ budget: 400, protein: 20, share: false }).rs.length") === 5);
+    check("kept after reload", run("sanitize(clone(state)).meals.length") === 5);
+    const q = document.querySelectorAll('[data-act="slot-type"]')[2];
+    q.value = "slow"; q.dispatchEvent(new Event("change", { bubbles: true }));
+    check("a recipe that no longer fits is cleared", run("state.slots[SLOTS[2].key]") === null);
+    click($('[data-act="meals-minus"]')); click($('[data-act="meals-minus"]'));
+    eq("back to three", run("SLOTS.length"), 3);
+    const q2 = document.querySelectorAll('[data-act="slot-type"]')[2];
+    q2.value = "quick"; q2.dispatchEvent(new Event("change", { bubbles: true }));
+    eq("types restored", run("SLOTS.map(s => s.type)"), ["slow", "pressure", "quick"]);
   });
 
   test("low carb", () => {
