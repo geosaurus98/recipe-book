@@ -99,6 +99,7 @@ main.wrap { padding-block: 20px 48px; display: grid; gap: 28px; }
 [data-m="pressure"] { --m: var(--pressure); }
 [data-m="quick"], [data-m="stovetop"], [data-m="sides"] { --m: var(--quick); }
 [data-m="oven"] { --m: var(--oven); }
+[data-m="lowcarb"] { --m: var(--accent); }
 [data-m="baking"], [data-m="desserts"], [data-m="breadmaker"] { --m: var(--bake); }
 [data-m="breakfast"], [data-m="snacks"], [data-m="shakes"], [data-m="extra"] { --m: var(--other); }
 .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--m, var(--muted)); }
@@ -465,8 +466,12 @@ const PROFILE = (() => {
 const GP = PROFILE === "gp";
 const SUFFIX = PROFILES[PROFILE].suffix;
 const BASIC_MINUTES = 45, BASIC_INGREDIENTS = 14;
+// How a recipe is cooked: its chapter, or for chapters like Low Carb, the
+// "% method:" line in its file. Slots, leftovers and timings go by this.
+function methodOf(r) { return r.method || r.chapter; }
 function isBasic(r) {
-  return !!(r.custom || r.palmer || (!["slow", "pressure"].includes(r.chapter) && r.minutes != null
+  if (r.chapter === "lowcarb") return false;  // George's low-carb section
+  return !!(r.custom || r.palmer || (!["slow", "pressure"].includes(methodOf(r)) && r.minutes != null
     && r.minutes <= BASIC_MINUTES && r.ingredients.length <= BASIC_INGREDIENTS));
 }
 // GP is dairy-free, using these instead. His planner shows the swap on
@@ -506,10 +511,10 @@ const SLOTS = GP ? [
 const CHAPTERS = [
   ["pressure", "Instant Pot"], ["slow", "Slow cooker"], ["stovetop", "Stovetop"], ["oven", "Oven"],
   ["sides", "Salads & sides"], ["breakfast", "Breakfast"], ["snacks", "Snacks"], ["shakes", "Shakes"],
-  ["desserts", "Desserts"], ["baking", "Baking"], ["breadmaker", "Bread maker"],
+  ["desserts", "Desserts"], ["baking", "Baking"], ["breadmaker", "Bread maker"], ["lowcarb", "Low carb"],
 ];
 const CHAPTER_LABEL = Object.fromEntries(CHAPTERS);
-const DIET = [["freezes", "Freezer-friendly"], ["vegetarian", "Vegetarian"], ["dairy-free", "Dairy-free"], ["quick", "Under 30 min"], ["leftovers", "Uses leftovers"]];
+const DIET = [["freezes", "Freezer-friendly"], ["vegetarian", "Vegetarian"], ["dairy-free", "Dairy-free"], ["quick", "Under 30 min"], ["leftovers", "Uses leftovers"], ["low-carb", "Low carb"]];
 const DIET_LABEL = Object.fromEntries(DIET);
 const PROTEINS = [["mince", "Mince"], ["beef", "Beef"], ["pork", "Pork"], ["chicken", "Chicken"], ["fish", "Fish"]];
 
@@ -872,9 +877,10 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 const plain = s => String(s).replace(/\*\*/g, "");
 function slotFor(r) {
-  if (GP) return isBasic(r) && ["stovetop", "oven"].includes(r.chapter) ? (SLOTS.find(sl => !state.slots[sl.key]) || SLOTS[0]).key : null;
-  return r.chapter === "slow" ? "slow" : r.chapter === "pressure" ? "pressure"
-    : ["stovetop", "oven"].includes(r.chapter) ? "quick" : null;
+  const m = methodOf(r);
+  if (GP) return isBasic(r) && ["stovetop", "oven"].includes(m) ? (SLOTS.find(sl => !state.slots[sl.key]) || SLOTS[0]).key : null;
+  return m === "slow" ? "slow" : m === "pressure" ? "pressure"
+    : ["stovetop", "oven"].includes(m) ? "quick" : null;
 }
 function plannedIds() {
   return [...Object.values(state.slots).filter(Boolean), ...state.extras];
@@ -956,7 +962,7 @@ function pickRandom(slotKey, exclude) {
   const slot = SLOTS.find(s => s.key === slotKey);
   const recent = recentIds();
   const used = new Set(plannedIds());
-  let pool = withoutAvoided(visibleRecipes().filter(r => slot.chapters.includes(r.chapter) && r.id !== exclude && !used.has(r.id)));
+  let pool = withoutAvoided(visibleRecipes().filter(r => slot.chapters.includes(methodOf(r)) && r.id !== exclude && !used.has(r.id)));
   if (ui.minceOnly) pool = pool.filter(r => r.tags.includes("mince"));
   if (ui.highProtein) pool = pool.filter(isHighProtein);
   // Skip anything planned in the last four weeks or cooked in the last 28 days, if there's enough left.
@@ -1131,7 +1137,7 @@ function fmtTime(min) {
   const h = Math.floor(min / 60) % 24, m = min % 60;
   return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "am" : "pm"}`;
 }
-function cookMinutes(r) { return r.minutes ?? DEFAULT_MINUTES[r.chapter] ?? null; }
+function cookMinutes(r) { return r.minutes ?? DEFAULT_MINUTES[methodOf(r)] ?? null; }
 // Minutes after midnight to start so it's ready for dinner, rounded down to 5 minutes.
 function startAt(r) {
   const n = cookMinutes(r);
@@ -1150,7 +1156,7 @@ function dayTasks() {
       add(d - 1, { at: EVENING, id, text: `If the ${r.meat.toLowerCase()} is frozen, move it to the fridge for ${title}.` });
     const at = startAt(r);
     if (at != null) {
-      const how = r.chapter === "slow" ? "Get the slow cooker going" : r.chapter === "pressure" ? "Start the Instant Pot" : "Start cooking";
+      const how = methodOf(r) === "slow" ? "Get the slow cooker going" : methodOf(r) === "pressure" ? "Start the Instant Pot" : "Start cooking";
       add(d, { at, id, start: true, guess: r.minutes == null, text: `${how}: ${title}${r.minutes == null ? " (time not in the recipe, so this is a guess)" : ""}.` });
     }
   }
@@ -1726,7 +1732,7 @@ function whoTag(row) {
 // gets used) and your favourites.
 function slotCandidates(slot) {
   const recent = recentIds();
-  const pool = withoutAvoided(visibleRecipes().filter(r => slot.chapters.includes(r.chapter) && r.nutrition && r.nutrition.per === "serving" && recipeCost(r)));
+  const pool = withoutAvoided(visibleRecipes().filter(r => slot.chapters.includes(methodOf(r)) && r.nutrition && r.nutrition.per === "serving" && recipeCost(r)));
   const fresh = pool.filter(r => !recent.has(r.id) && !cookedRecently(r.id));
   return fresh.length >= 3 ? fresh : pool;
 }
@@ -1787,7 +1793,7 @@ function plannerView() {
 // defrost, and how many containers you'll fill.
 const APPLIANCE = { slow: "Slow cooker", pressure: "Instant Pot", stovetop: "Stovetop", oven: "Oven" };
 const PREP_WORDS = /\b(finely chopped|roughly chopped|chopped|diced|sliced|grated|crushed|minced|cubed|shredded|julienned|halved|quartered)\b/i;
-function prepRecipes() { return plannedIds().map(id => BY_ID[id]).filter(r => MEAL_CHAPTERS.includes(r.chapter)); }
+function prepRecipes() { return plannedIds().map(id => BY_ID[id]).filter(r => MEAL_CHAPTERS.includes(methodOf(r))); }
 function prepPlan() {
   const rs = prepRecipes().sort((a, b) => (cookMinutes(b) ?? 0) - (cookMinutes(a) ?? 0));
   const chop = new Map(), defrost = new Map();
@@ -1816,8 +1822,8 @@ function prepView() {
   const p = prepPlan();
   if (!p.rs.length) return sheetWrap("prep-title", "Prep session", `<p>Plan some meals first, then come back for a prep plan.</p>`);
   const fmtMin = m => m == null ? "time not set" : m >= 60 ? `${+(m / 60).toFixed(1)} hr` : `${m} min`;
-  const apps = new Set(p.rs.map(r => r.chapter));
-  const order = p.rs.map((r, i) => `<li><strong>${esc(APPLIANCE[r.chapter])}:</strong> ${esc(r.title)} <small>${fmtMin(cookMinutes(r))}</small>${i === 0 && p.rs.length > 1 ? " · start this first" : ""}</li>`).join("");
+  const apps = new Set(p.rs.map(methodOf));
+  const order = p.rs.map((r, i) => `<li><strong>${esc(APPLIANCE[methodOf(r)])}:</strong> ${esc(r.title)} <small>${fmtMin(cookMinutes(r))}</small>${i === 0 && p.rs.length > 1 ? " · start this first" : ""}</li>`).join("");
   const chop = p.chop.sort((a, b) => b[1].from.size - a[1].from.size || a[1].name.localeCompare(b[1].name))
     .map(([k, c]) => `<li><strong>${esc(c.name)}</strong> ${esc(amountText(c.parts, k))}, ${esc([...c.how].join(" / "))}<small>${[...c.from].map(esc).join(" · ")}</small></li>`).join("");
   const thaw = p.defrost.map(([k, d]) => `<li>${esc(d.name)} ${esc(amountText(d.parts, k))}</li>`).join("");
@@ -2111,8 +2117,9 @@ const LIGHTER_SWAPS = {
 function prefs() {
   const p = state.prefs || {};
   return { name: p.name || PROFILES[PROFILE].name, protein: p.protein || 30, budget: p.budget || 50,
-    avoid: p.avoid || [], favour: p.favour || [] };
+    avoid: p.avoid || [], favour: p.favour || [], lowCarb: !!p.lowCarb };
 }
+const isLowCarb = r => r.diet.includes("low-carb");
 function mySwaps() { return (state.prefs && state.prefs.swaps) || (GP ? DAIRY_SWAPS : {}); }
 function otherSwaps() { return (other && other.prefs && other.prefs.swaps) || (OTHER === "gp" ? DAIRY_SWAPS : {}); }
 function proteinGoal() { return prefs().protein; }
@@ -2139,7 +2146,13 @@ function avoidedIn(r) {
 }
 const isAvoided = r => avoidedIn(r).length > 0;
 const favours = r => { const f = prefs().favour; return f.length > 0 && r.shop.some(i => !i.optional && f.includes(i.key)); };
-function withoutAvoided(pool) { const ok = pool.filter(r => !isAvoided(r)); return ok.length ? ok : pool; }
+// Skips recipes with an avoided ingredient and, in low-carb mode, anything that
+// isn't low carb; falls back to the whole pool rather than leave a slot empty.
+function withoutAvoided(pool) {
+  let ok = pool.filter(r => !isAvoided(r));
+  if (prefs().lowCarb) { const lc = ok.filter(isLowCarb); if (lc.length) ok = lc; }
+  return ok.length ? ok : pool;
+}
 function avoidNote(r) {
   const a = avoidedIn(r);
   return a.length ? `<span class="avoid">Has ${a.map(esc).join(", ")}</span>` : "";
@@ -2169,6 +2182,7 @@ function renderProfile() {
       <label class="field"><span>People eating each meal</span><select data-act="eaters">${[1, 2, 3, 4, 5, 6].map(n => `<option value="${n}" ${state.eaters === n ? "selected" : ""}>${n}</option>`).join("")}</select></label>
       <label class="field"><span>Dinner at</span><input type="time" data-act="dinner" value="${esc(state.dinner)}"></label>
     </div>
+    <label class="toggle"><input type="checkbox" data-act="pref-lowcarb" ${p.lowCarb ? "checked" : ""}> Low-carb meals only: Pick for me, Shuffle and Plan my week choose from the ${RECIPES.filter(isLowCarb).length} low-carb recipes (15 g carbs or less a serve, including the Low Carb chapter)</label>
     <p class="muted-note">The protein goal sets the "${p.protein} g+ protein" filters and Plan my week; the budget is Plan my week's starting point; people eating sets how many leftovers each meal makes.</p>
   </section>
   <section class="track-card">
@@ -2789,6 +2803,7 @@ function renderWeek() {
       <p>${GP ? "Three easy dinners from the basic recipes: no slow cooker or Instant Pot." : state.example ? "This is an example week. Swap or browse to make it yours." : "One slow cooker, one pressure cooker and one quick meal, 4 servings each."}</p>
       ${weekNutrition()}
       ${weekCost()}
+      ${prefs().lowCarb ? `<p class="week-nutrition"><strong>Low-carb mode</strong> is on: Pick for me and Shuffle choose low-carb meals (change it in Profile).</p>` : ""}
     </div>
     <div class="actions">
       <label class="toggle"><input type="checkbox" id="mince-only" data-act="mince-only" ${ui.minceOnly ? "checked" : ""}> Mince recipes only</label>
@@ -2817,7 +2832,7 @@ function filteredRecipes() {
   const q = ui.q.trim().toLowerCase();
   const slot = ui.choosing && SLOTS.find(s => s.key === ui.choosing);
   return visibleRecipes().filter(r =>
-    (!slot || slot.chapters.includes(r.chapter)) &&
+    (!slot || slot.chapters.includes(methodOf(r))) &&
     (!ui.chapter || r.chapter === ui.chapter) &&
     (!ui.group || r.group === ui.group) &&
     (!ui.protein || r.tags.includes(ui.protein)) &&
@@ -2833,7 +2848,7 @@ function renderRecipes() {
   const slot = ui.choosing && SLOTS.find(s => s.key === ui.choosing);
   const list = filteredRecipes();
   const planned = new Set(plannedIds());
-  const chapterChips = (slot ? CHAPTERS.filter(([k]) => slot.chapters.includes(k)) : CHAPTERS.filter(([k]) => visibleRecipes().some(r => r.chapter === k)))
+  const chapterChips = (slot ? CHAPTERS.filter(([k]) => visibleRecipes().some(r => r.chapter === k && slot.chapters.includes(methodOf(r)))) : CHAPTERS.filter(([k]) => visibleRecipes().some(r => r.chapter === k)))
     .map(([k, l]) => `<button class="fchip" data-act="chapter" data-v="${k}" aria-pressed="${ui.chapter === k}">${l}</button>`).join("");
   // Chapters split into groups (e.g. Salads & sides) get a second row of chips.
   const groupNames = ui.chapter ? [...new Set(RECIPES.filter(r => r.chapter === ui.chapter && r.group).map(r => r.group))] : [];
@@ -2974,7 +2989,7 @@ function renderSheet() {
         ${macroBlock(r)}
         ${costLine(r)}
         ${r.intro ? `<p class="intro">${md(r.intro)}</p>` : ""}
-        <div class="sheet-actions">${cookSteps(r).length ? `<button class="btn primary" data-act="cook-start" data-id="${r.id}">Start cooking</button>` : ""}${actions}${r.nutrition ? `<button class="btn" data-act="track-log" data-id="${r.id}">Log a ${r.nutrition.per === "serving" ? "serve" : esc(r.nutrition.per)}</button>` : ""}${MEAL_CHAPTERS.includes(r.chapter) ? `<button class="btn ghost" data-act="lo-add" data-id="${r.id}">+1 leftover portion</button>` : ""}${r.custom ? `<button class="btn ghost" data-act="custom-edit" data-id="${r.id}">Edit</button><button class="btn ghost" data-act="custom-tex" data-id="${r.id}">Copy for the book</button>` : ""}</div>
+        <div class="sheet-actions">${cookSteps(r).length ? `<button class="btn primary" data-act="cook-start" data-id="${r.id}">Start cooking</button>` : ""}${actions}${r.nutrition ? `<button class="btn" data-act="track-log" data-id="${r.id}">Log a ${r.nutrition.per === "serving" ? "serve" : esc(r.nutrition.per)}</button>` : ""}${MEAL_CHAPTERS.includes(methodOf(r)) ? `<button class="btn ghost" data-act="lo-add" data-id="${r.id}">+1 leftover portion</button>` : ""}${r.custom ? `<button class="btn ghost" data-act="custom-edit" data-id="${r.id}">Edit</button><button class="btn ghost" data-act="custom-tex" data-id="${r.id}">Copy for the book</button>` : ""}</div>
       </div>
       ${storageBox(r)}
       ${dairyBox(r)}
@@ -3100,7 +3115,7 @@ document.addEventListener("click", e => {
         s.slots = Object.fromEntries(SLOTS.map(sl => [sl.key, null]));
         s.extras = []; s.days = {}; s.cooked = {};
         for (const x of ids) {
-          const sl = SLOTS.find(sl => !s.slots[sl.key] && sl.chapters.includes(BY_ID[x].chapter));
+          const sl = SLOTS.find(sl => !s.slots[sl.key] && sl.chapters.includes(methodOf(BY_ID[x])));
           if (sl) s.slots[sl.key] = x; else s.extras.push(x);
         }
       });
@@ -3159,7 +3174,7 @@ document.addEventListener("change", e => {
       s.cooked[id] = true;
       if (log[log.length - 1] !== today) s.log[id] = [...log, today].slice(-20);
       // The spare portions go into Leftovers.
-      const n = MEAL_CHAPTERS.includes(BY_ID[id].chapter) ? cookedPortions(id) : 0;
+      const n = MEAL_CHAPTERS.includes(methodOf(BY_ID[id])) ? cookedPortions(id) : 0;
       if (n && !s.leftovers[`${id}|${today}|fridge`]) { addLeftovers(s, id, n); setTimeout(() => toast(`${n} ${n === 1 ? "portion" : "portions"} added to Leftovers`), 0); }
     } else {
       delete s.cooked[id];
@@ -3178,6 +3193,7 @@ document.addEventListener("change", e => {
   }
   if (act === "pref-name") { setPrefs(p => { p.name = el.value.trim() || undefined; }); setTitle(); }
   if (act === "pref-protein") setPrefs(p => { p.protein = Math.max(0, Math.round(Number(el.value))) || undefined; });
+  if (act === "pref-lowcarb") { setPrefs(p => { p.lowCarb = el.checked || undefined; }); toast(el.checked ? "Low-carb mode on" : "Low-carb mode off"); }
   if (act === "pref-budget") setPrefs(p => { p.budget = Math.max(5, Number(el.value)) || undefined; });
   if (act === "eaters") commit(s => { s.eaters = Number(el.value); });
   if (act === "staples") { ui.staples = el.checked; render(); }

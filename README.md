@@ -23,6 +23,7 @@ recipe can appear in more than one book.
 | `Breakfast/`, `Snacks/`, `Shakes/`, `Desserts/`, `Baking/` | One chapter each |
 | `Fakeaways/`, `Italian/` | Cooking-course recipes. Used by Palmer, and placed by method in `main.tex` |
 | `Sides/` | Salads & Sides (new recipes go here; the course salad and asparagus stay in `Italian/`) |
+| `LowCarb/` | Low Carb (high-protein, very low-carb meals; each file has a `% method:` line) |
 | `BreadMaker/` | Bread Maker (Panasonic SD-2501 NZ recipes: machine loaves, doughs, and a tea bread) |
 
 Each folder (except the course folders) also has an `Ideas.tex`: a checklist of
@@ -336,6 +337,22 @@ GP's are separate):
 
 Everything except the body stats is saved with the planner, so it follows
 it to other devices when sharing.
+
+### Low carb
+
+The **Low Carb** chapter (George's book) has 30 high-protein, very low-carb
+meals in six groups: salads and cold bowls, stir-fries, hot meat and veg, slow
+cooker, Instant Pot and quick. Each file says how it's cooked with a
+`% method: stovetop` (or `oven`, `slow`, `pressure`) line, so the planner can
+put it in the right slot of the week and work out start times and leftovers.
+
+Every recipe in the Low Carb chapter, plus any other main or side that comes
+out at 15 g carbs or less a serve (with carbs giving no more than a quarter of
+the calories), gets a **Low carb** tag and filter chip. Carbs are estimated
+from the ingredients and include fibre, so they read a little higher than the
+"digestible carbs" in the original recipes. **Low-carb meals only** in Profile
+makes Pick for me, Shuffle and Plan my week choose low-carb recipes. The Low
+Carb chapter is kept out of GP's planner.
 
 ### Sharing between people
 

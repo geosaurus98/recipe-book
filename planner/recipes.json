@@ -1,5 +1,6 @@
 [
  {
+  "method": null,
   "title": "Beef & Lentil Bolognese",
   "servings": "4",
   "time": "50 min",
@@ -344,6 +345,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef & Mixed Bean Chilli",
   "servings": "6",
   "time": "Prep 10 min, cook 15 min pressure + 10 min natural release",
@@ -623,6 +625,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef & Red Lentil Moussaka-Style Stew",
   "servings": "4",
   "time": "15 min prep + 35 min",
@@ -954,6 +957,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef & Vegetable Stew",
   "servings": "8",
   "time": "Prep 10 min, cook 35 min pressure + 15 min natural release",
@@ -1298,6 +1302,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince Goulash",
   "servings": "4",
   "time": "15 min prep + 35 min",
@@ -1583,6 +1588,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef, Barley & Mushroom Stew",
   "servings": "4",
   "time": "20 min prep + 50 min",
@@ -1873,6 +1879,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef, Red Lentil & Vegetable Cottage Pie Bowls",
   "servings": "4",
   "time": "20 min prep + 35 min",
@@ -2178,6 +2185,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beefaroni",
   "servings": "8",
   "time": "30 min",
@@ -2507,6 +2515,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Butter Chicken-Style Chicken & Lentil Curry",
   "servings": "4",
   "time": "50 min",
@@ -2800,6 +2809,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cajun Chicken, Bean & Rice Bowls",
   "servings": "4",
   "time": "45 min",
@@ -3247,6 +3257,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cheeseburger Macaroni with Hidden Lentils",
   "servings": "4",
   "time": "10 min prep + 25 min",
@@ -3522,6 +3533,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken & Rice",
   "servings": "6",
   "time": "40 min",
@@ -3756,6 +3768,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken & Vegetable Soup",
   "servings": "8",
   "time": "Prep 10 min, cook 15 min pressure + 10 min natural release",
@@ -4081,6 +4094,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken, Chickpea & Edamame Biryani Bowls",
   "servings": "4",
   "time": "15 min prep + 30 min",
@@ -4408,6 +4422,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken, Lentil & Coconut Curry with Rice",
   "servings": "8",
   "time": "40 min",
@@ -4698,6 +4713,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken, Rice & Lentils",
   "servings": "3",
   "time": "40 min",
@@ -4974,6 +4990,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Coconut Chicken, Potato & Chickpea Curry",
   "servings": "3–4",
   "time": "30 min (+ 10 min natural release)",
@@ -5273,6 +5290,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Filipino-Style Pork Adobo with Edamame",
   "servings": "4",
   "time": "15 min prep + 35 min",
@@ -5515,6 +5533,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Lentil Coconut Curry",
   "servings": "6",
   "time": "Prep 10 min, cook 12 min pressure + 10 min natural release",
@@ -5833,6 +5852,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mac & Cheese with Vegetables",
   "servings": "8",
   "time": "30 min",
@@ -5991,6 +6011,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mince Stroganoff",
   "servings": "4",
   "time": "10 min prep + 25 min",
@@ -6257,6 +6278,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Peanut Chicken & Sugar Snap Peas with Noodles",
   "servings": "6",
   "time": "15 min prep + 2 hours (Slow Cook mode)",
@@ -6521,6 +6543,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Mince Congee with Edamame",
   "servings": "4",
   "time": "10 min prep + 50 min",
@@ -6792,6 +6815,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Mince Japanese Curry with Potato & Carrot",
   "servings": "4",
   "time": "15 min prep + 30 min",
@@ -6996,6 +7020,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pulled BBQ Chicken with Lentils",
   "servings": "8",
   "time": "Prep 10 min, cook 12 min pressure + 10 min natural release",
@@ -7407,6 +7432,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sausage & Rice",
   "servings": "6",
   "time": "35 min",
@@ -7740,6 +7766,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sausage & Spinach Pasta",
   "servings": "6",
   "time": "35 min",
@@ -7960,6 +7987,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Stuffed Capsicum Soup",
   "servings": "4",
   "time": "15 min prep + 30 min",
@@ -8225,6 +8253,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Teriyaki Chicken & Veg",
   "servings": "6",
   "time": "Prep 10 min, cook 10 min pressure + sauté finish",
@@ -8549,6 +8578,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Thai Peanut Chicken",
   "servings": "4",
   "time": "30 min (pressure cooker)",
@@ -8938,6 +8968,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Apple-Mustard Pork & Split-Pea Stew",
   "servings": "4",
   "time": "15 min prep, 7–8 h on low",
@@ -9251,6 +9282,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef & Potato Stew over Rice",
   "servings": "4–6",
   "time": "15 min prep + 6–8 h cook",
@@ -9600,6 +9632,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef & Vegetable Soup",
   "servings": "4",
   "time": "10 min prep + 8 hours (low)",
@@ -9867,6 +9900,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince & Potato Curry (Keema Aloo)",
   "servings": "4",
   "time": "15 min prep + 6–7 hours (low)",
@@ -10164,6 +10198,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince & Yellow Split Pea Keema",
   "servings": "4",
   "time": "15 min prep + 7–8 hr (low)",
@@ -10459,6 +10494,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince Taco Filling (Freezer Batch)",
   "servings": "4",
   "time": "15 min prep + 5–6 hr (low)",
@@ -10823,6 +10859,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Butter Chicken-Style Chicken & Lentil Curry",
   "servings": "4",
   "time": "15 min prep + 6–7 hr (low)",
@@ -11116,6 +11153,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken & Chickpea Stew",
   "servings": "6",
   "time": "10 min prep + 7–8 hours (low)",
@@ -11320,6 +11358,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken & Yellow Split Pea Soup",
   "servings": "4",
   "time": "15 min prep + 7–8 hr (low)",
@@ -11604,6 +11643,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chilli Con Carne with Red Lentils & Kidney Beans",
   "servings": "4",
   "time": "15 min prep + 6–8 hr (low)",
@@ -11950,6 +11990,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chipotle Beef Burrito Bowls",
   "servings": "4",
   "time": "15 min prep + 5–6 hours (low)",
@@ -12268,6 +12309,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Coconut Chicken, Kumara & Chickpea Curry",
   "servings": "3–4",
   "time": "6–7 hrs (low) / 3–4 hrs (high)",
@@ -12550,6 +12592,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Honey Garlic Chicken",
   "servings": "6",
   "time": "10 min prep + 6–7 hours (low)",
@@ -12765,6 +12808,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Honey-Mustard Chicken & White Bean Stew",
   "servings": "4",
   "time": "15 min prep + 6–7 hr (low)",
@@ -13053,6 +13097,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Irish Beef & Guinness Stew",
   "servings": "6",
   "time": "30 min prep + 8 hours (low)",
@@ -13368,6 +13413,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mexican Salsa Chicken",
   "servings": "6",
   "time": "10 min prep + 6–8 hours (low)",
@@ -13572,6 +13618,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mexican Shredded Chicken",
   "servings": "4–6",
   "time": "10 min prep + 4–6 h cook",
@@ -13872,6 +13919,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork & Kumara Curry",
   "servings": "6",
   "time": "15 min prep + 7–8 hours (low)",
@@ -14104,6 +14152,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork & Lentil Bolognese",
   "servings": "4",
   "time": "15 min prep + 6–7 hours (low)",
@@ -14430,6 +14479,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Carnitas",
   "servings": "5",
   "time": "15 min prep + 8 hours (low)",
@@ -14707,7 +14757,8 @@
   },
   "diet": [
    "freezes",
-   "dairy-free"
+   "dairy-free",
+   "low-carb"
   ],
   "storage": [
    "Freeze the shredded pork with its juices for up to 3 months; crisp it after thawing."
@@ -14718,6 +14769,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Mince, Barley & Vegetable Soup",
   "servings": "4",
   "time": "15 min prep + 6–7 hr (low)",
@@ -15010,6 +15062,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pulled Pork & Lentil Ragu",
   "servings": "8",
   "time": "15 min prep + 8–9 hours",
@@ -15368,6 +15421,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pulled Pork Wraps",
   "servings": "6",
   "time": "15 min prep + 8 hours (low)",
@@ -15567,7 +15621,8 @@
   },
   "diet": [
    "freezes",
-   "dairy-free"
+   "dairy-free",
+   "low-carb"
   ],
   "storage": [
    "Buy it on special and freeze — it slow cooks perfectly from thawed."
@@ -15578,6 +15633,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Satay Chicken & Red Lentil Curry",
   "servings": "4",
   "time": "15 min prep + 6–7 hr (low)",
@@ -15866,6 +15922,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Savoury Mince with Barley & Veg",
   "servings": "4",
   "time": "15 min prep + 6 hr (low)",
@@ -16137,6 +16194,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Slow Cooker Beef & Broccoli",
   "servings": "4",
   "time": "10 min prep + 3 hours (high)",
@@ -16411,6 +16469,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Smoky Chicken, Black Bean & Red Lentil Stew",
   "servings": "4",
   "time": "6–7 hr (slow cooker, low)",
@@ -16766,6 +16825,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Taco Soup with Beef Mince",
   "servings": "4",
   "time": "15 min prep + 6–7 hours (low)",
@@ -17044,6 +17104,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "15 Minute Sausage Meatballs",
   "servings": "4",
   "time": "5 min prep + 10 min",
@@ -17285,6 +17346,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Asian Beef Bowls",
   "servings": "4",
   "time": "12 min (plus rice)",
@@ -17591,6 +17653,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Beef & Broccoli Stir-Fry",
   "servings": "4",
   "time": "30 min",
@@ -17824,6 +17887,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef & Vegetable Chilli",
   "servings": "4",
   "time": "10 min prep + 40 min",
@@ -18085,6 +18149,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Kofta with Couscous & Yoghurt",
   "servings": "4",
   "time": "20 min prep + 15 min",
@@ -18441,6 +18506,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince & Black Bean Quesadillas",
   "servings": "4",
   "time": "10 min prep + 20 min",
@@ -18688,6 +18754,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince Stir-Fry",
   "servings": "4",
   "time": "25 min",
@@ -18902,6 +18969,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Rendang",
   "servings": "6",
   "time": "20 min prep + 3 hours",
@@ -19276,6 +19344,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Schnitzel Rolls",
   "servings": "4",
   "time": "45 min",
@@ -19494,6 +19563,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Beef Stir-Fry with Honey & Black Pepper Sauce",
   "servings": "4",
   "time": "10 min prep + 5 min",
@@ -19737,6 +19807,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Burrito Bowls",
   "servings": "2–3",
   "time": "30 min",
@@ -19885,6 +19956,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Butter Chicken",
   "servings": "4",
   "time": "40 min",
@@ -20190,7 +20262,8 @@
    "count": 4
   },
   "diet": [
-   "freezes"
+   "freezes",
+   "low-carb"
   ],
   "storage": [],
   "minutes": 40,
@@ -20199,6 +20272,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Cashew Chicken",
   "servings": "4",
   "time": "15 min prep + 6 min",
@@ -20479,6 +20553,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Cheesy Mexican Mince & Rice",
   "servings": "4",
   "time": "35 min",
@@ -20692,6 +20767,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Chicken & Veg Stir-Fry Bowl",
   "servings": "2",
   "time": "30 min",
@@ -20985,6 +21061,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken & Vegetable Stir-Fry",
   "servings": "4",
   "time": "30 min",
@@ -21254,6 +21331,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Chicken or Falafel Wraps",
   "servings": "2–3",
   "time": "30 min",
@@ -21414,6 +21492,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken Pad Thai",
   "servings": "2–3",
   "time": "30 min",
@@ -21668,6 +21747,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Chicken Shawarma Wraps",
   "servings": "2–3",
   "time": "30–35 min",
@@ -21809,6 +21889,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken Tikka Masala",
   "servings": "2–3",
   "time": "35 min",
@@ -21974,6 +22055,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chicken, Tomato & White Bean Pasta",
   "servings": "4",
   "time": "10 min prep + 20–25 min",
@@ -22246,6 +22328,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chinese Pork Mince with Noodles (“Chinese Bolognese”)",
   "servings": "4",
   "time": "10 min prep + 10 min",
@@ -22559,6 +22642,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Classic Spaghetti Bolognese",
   "servings": "4",
   "time": "Prep 5 min, Cook 25 min (Total 30 min)",
@@ -22794,6 +22878,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Creamy Garlic Chicken Pasta",
   "servings": "4",
   "time": "30 min",
@@ -23030,6 +23115,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Creamy Peanut Chicken Stir-Fry with Lemon",
   "servings": "4",
   "time": "30 min",
@@ -23312,6 +23398,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Easy Chicken Curry",
   "servings": "4",
   "time": "8 min prep + 20 min",
@@ -23582,7 +23669,8 @@
   "diet": [
    "freezes",
    "dairy-free",
-   "quick"
+   "quick",
+   "low-carb"
   ],
   "storage": [
    "Keeps 3 days in the fridge and freezes well."
@@ -23593,6 +23681,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Filipino Chicken Adobo",
   "servings": "4",
   "time": "10 min prep + 35 min (plus 20 min marinating)",
@@ -23858,6 +23947,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Freezer Burritos with Beef, Beans & Rice",
   "servings": "4 (8 burritos)",
   "time": "40 min",
@@ -24111,6 +24201,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Gnocchi alla Sorrentina",
   "servings": "4",
   "time": "90 min",
@@ -24354,6 +24445,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Greek-Style Chicken & Chickpea Couscous Bowls",
   "servings": "4",
   "time": "15 min prep + 15–20 min",
@@ -24642,6 +24734,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Homemade Burgers & Fries",
   "servings": "4 (4–6 burgers)",
   "time": "40 min",
@@ -24922,6 +25015,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Homemade Sub Sandwiches",
   "servings": "2–3",
   "time": "15–20 min",
@@ -25103,6 +25197,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Honey Soy Chicken Noodle Stir-Fry",
   "servings": "4",
   "time": "25 min",
@@ -25335,6 +25430,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Korean Bibimbap",
   "servings": "2–3",
   "time": "35 min",
@@ -25485,6 +25581,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Korean-Style Steak Bowl",
   "servings": "2",
   "time": "40 min",
@@ -25797,6 +25894,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Kung Pao Chicken",
   "servings": "4",
   "time": "15 min prep + 10 min",
@@ -26118,6 +26216,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Mapo Tofu with Pork Mince",
   "servings": "4",
   "time": "10 min prep + 15 min",
@@ -26379,6 +26478,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Middle Eastern Lamb & Lentil Rice Pilaf",
   "servings": "4",
   "time": "5 min prep + 15 min (plus 10 min resting)",
@@ -26685,6 +26785,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Old School Beef Tacos",
   "servings": "4",
   "time": "30 min",
@@ -27079,6 +27180,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "One-Pan Honey Soy Chicken & Rice",
   "servings": "4",
   "time": "35 min",
@@ -27300,6 +27402,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "One-Pot Beef & Tomato Pasta",
   "servings": "4",
   "time": "30 min",
@@ -27556,6 +27659,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Peri-Peri Chicken Wraps",
   "servings": "4",
   "time": "25 min",
@@ -27740,6 +27844,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Pork & Veg Dumplings",
   "servings": "4 (about 48 dumplings)",
   "time": "1 hr prep + 10 min cooking",
@@ -28010,6 +28115,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Fried Rice with Omelette",
   "servings": "4",
   "time": "30 min",
@@ -28233,6 +28339,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Pork Mince Dan Dan-Style Noodles",
   "servings": "4",
   "time": "10 min prep + 15 min",
@@ -28521,6 +28628,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Mince Larb with Rice & Crunchy Veg",
   "servings": "4",
   "time": "15 min prep + 10 min",
@@ -28787,6 +28895,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Mince Lettuce Cups (San Choy Bow)",
   "servings": "4",
   "time": "20 min",
@@ -29026,7 +29135,8 @@
   },
   "diet": [
    "dairy-free",
-   "quick"
+   "quick",
+   "low-carb"
   ],
   "storage": [],
   "minutes": 20,
@@ -29035,6 +29145,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Quick Ramen Bowls",
   "servings": "2–3",
   "time": "25 min",
@@ -29183,6 +29294,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Rigatoni all’Amatriciana",
   "servings": "4",
   "time": "45 min",
@@ -29407,6 +29519,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Sausage Ragu",
   "servings": "4",
   "time": "45 min",
@@ -29713,6 +29826,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Savoury Mince on Rice",
   "servings": "4",
   "time": "30 min",
@@ -29952,6 +30066,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Sesame Beef, Edamame & Vegetable Noodles",
   "servings": "4",
   "time": "30 min",
@@ -30211,6 +30326,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sloppy Joes with Lentils",
   "servings": "4",
   "time": "10 min prep + 25 min",
@@ -30484,6 +30600,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Spicy Arrabbiata-Style Mince Pasta",
   "servings": "4",
   "time": "30 min",
@@ -30817,6 +30934,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Spicy Beef Bolognese with Rigatoni",
   "servings": "3–4",
   "time": "40 min",
@@ -31136,6 +31254,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sticky Pantry Chicken Thighs",
   "servings": "4",
   "time": "5 min prep + 10 min",
@@ -31404,6 +31523,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Sweet & Sour Chicken",
   "servings": "2–3",
   "time": "35 min",
@@ -31550,6 +31670,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Teriyaki Chicken Donburi",
   "servings": "4",
   "time": "30 min",
@@ -31768,6 +31889,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Thai Basil Chicken (Pad Krapow)",
   "servings": "4",
   "time": "25 min",
@@ -32015,6 +32137,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Thai Green Chicken Curry",
   "servings": "4",
   "time": "Prep 5 min, Cook 25 min (Total 30 min)",
@@ -32285,7 +32408,8 @@
   },
   "diet": [
    "freezes",
-   "dairy-free"
+   "dairy-free",
+   "low-carb"
   ],
   "storage": [],
   "minutes": 60,
@@ -32294,6 +32418,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Vietnamese Banh Mi",
   "servings": "2–3",
   "time": "35 min (+ quick pickle)",
@@ -32433,6 +32558,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Vietnamese Caramelised Pork Bowls",
   "servings": "4",
   "time": "10 min prep + 10 min",
@@ -32716,6 +32842,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Beef Enchiladas",
   "servings": "4",
   "time": "10 min prep + 35 min",
@@ -33085,6 +33212,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince & Lentil Shepherd's Pie",
   "servings": "4",
   "time": "15 min prep + 50 min",
@@ -33319,6 +33447,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Beef Mince Stuffed Capsicums",
   "servings": "4 (6 capsicums)",
   "time": "15 min prep + 45 min",
@@ -33562,6 +33691,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cheesy Tuna Pasta Bake",
   "servings": "4",
   "time": "40 min",
@@ -33785,6 +33915,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Chicken & Vegetable Bake",
   "servings": "6",
   "time": "10 min prep + 45 min",
@@ -34049,6 +34180,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Classic Bolognese Lasagne",
   "servings": "6–8",
   "time": "2 hr 30 min",
@@ -34383,6 +34515,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Crunchy Crumbed Chicken Drumsticks",
   "servings": "4",
   "time": "Prep 15 min, Cook 45 min",
@@ -34627,6 +34760,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "DIY Pizzas",
   "servings": "2–3",
   "time": "20 min",
@@ -34870,6 +35004,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Lemon Herb Salmon Tray Bake",
   "servings": "6",
   "time": "10 min prep + 25 min",
@@ -35082,7 +35217,8 @@
    "count": 6
   },
   "diet": [
-   "dairy-free"
+   "dairy-free",
+   "low-carb"
   ],
   "storage": [],
   "minutes": 35,
@@ -35091,6 +35227,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Lemon Pepper Chicken Thighs with Roast Veg",
   "servings": "4",
   "time": "45 min",
@@ -35279,6 +35416,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Loaded Beef Nachos",
   "servings": "3–4",
   "time": "Prep 10 min, Cook 20 min",
@@ -35579,6 +35717,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Loaded Jacket Potatoes",
   "servings": "2–3",
   "time": "60 min",
@@ -35708,6 +35847,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Meatloaf Muffins",
   "servings": "4 (12 muffins)",
   "time": "15 min prep + 25 min",
@@ -35962,6 +36102,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mince & Cheese Pie Bake",
   "servings": "4",
   "time": "15 min prep + 40 min",
@@ -36234,6 +36375,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Nachos Pie",
   "servings": "6",
   "time": "10 min prep + 40 min",
@@ -36614,6 +36756,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "One-Pan Sausage, Potato & Capsicum Bake",
   "servings": "4",
   "time": "10 min prep + 35 min",
@@ -36833,6 +36976,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "One-Pot Greek Chicken & Lemon Rice",
   "servings": "5",
   "time": "10 min prep + 50 min (plus 20 min marinating)",
@@ -37120,6 +37264,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Oven-Baked Italian Meatballs",
   "servings": "4",
   "time": "20 min prep + 30 min",
@@ -37476,6 +37621,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sausage Rolls with Grated Veg",
   "servings": "4 (24 pieces)",
   "time": "20 min prep + 30 min",
@@ -37725,6 +37871,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sheet-Pan Chicken Fajitas",
   "servings": "4",
   "time": "10 min prep + 20 min",
@@ -37947,6 +38094,7027 @@
   "palmer": true
  },
  {
+  "method": "stovetop",
+  "title": "Beef, Rocket & Cottage Cheese Salad",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "Peppery rocket, sliced lean beef and creamy cottage cheese make a filling lunch.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g lean rump or sirloin steak"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "300 g low-fat cottage cheese"
+     },
+     {
+      "text": "100 g rocket"
+     },
+     {
+      "text": "150 g lettuce"
+     },
+     {
+      "text": "300 g cucumber"
+     },
+     {
+      "text": "150 g tomatoes"
+     },
+     {
+      "text": "4 tsp balsamic vinegar"
+     },
+     {
+      "text": "2 tsp Dijon mustard"
+     },
+     {
+      "text": "Black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Season and sear the steak. Rest before slicing."
+     },
+     {
+      "text": "Mix the rocket, lettuce and chopped vegetables."
+     },
+     {
+      "text": "Whisk the oil, vinegar and mustard."
+     },
+     {
+      "text": "Divide the steak and cottage cheese between four bowls, and dress just before serving."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge. Freeze the cooked beef separately; don't freeze the cottage cheese or salad."
+     },
+     {
+      "text": "Swap: Leftover roast chicken or lean roast pork is cheaper."
+     },
+     {
+      "text": "Optional extra: 30 g cooked black lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Beef_Rocket_Cottage_Cheese_Salad",
+  "file": "LowCarb/Beef_Rocket_Cottage_Cheese_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g lean rump or sirloin steak",
+   "1 tbsp olive oil",
+   "300 g low-fat cottage cheese",
+   "100 g rocket",
+   "150 g lettuce",
+   "300 g cucumber",
+   "150 g tomatoes",
+   "4 tsp balsamic vinegar",
+   "2 tsp Dijon mustard",
+   "Black pepper"
+  ],
+  "shop": [
+   {
+    "key": "steak",
+    "name": "Beef steak (rump or topside)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean rump or sirloin steak",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g low-fat cottage cheese",
+    "g": 300.0
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g rocket",
+    "g": 100.0
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g lettuce",
+    "g": 150.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cucumber",
+    "g": 300.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g tomatoes",
+    "g": 150.0
+   },
+   {
+    "key": "vinegar",
+    "name": "Vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 4.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "4 tsp balsamic vinegar",
+    "g": 20.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp Dijon mustard",
+    "g": 10.0
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   }
+  ],
+  "tags": [
+   "beef"
+  ],
+  "nutrition": {
+   "kcal": 380,
+   "protein": 49,
+   "carbs": 9,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge.",
+   "Freeze the cooked beef separately; don't freeze the cottage cheese or salad."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Beef steak (rump or topside)",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Chicken Satay Crunch Salad",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "A peanut dressing gives the satay flavour without sugar, noodles or sweet chilli sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "650 g chicken breast, sliced"
+     },
+     {
+      "text": "1 tsp oil"
+     },
+     {
+      "text": "250 g frozen shelled edamame"
+     },
+     {
+      "text": "400 g cabbage"
+     },
+     {
+      "text": "250 g cucumber"
+     },
+     {
+      "text": "100 g capsicum"
+     },
+     {
+      "text": "60 g no-added-sugar peanut butter"
+     },
+     {
+      "text": "2 tbsp soy sauce"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "2 tsp grated ginger"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     },
+     {
+      "text": "Chilli flakes"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Pan-fry the chicken in the oil until cooked."
+     },
+     {
+      "text": "Cook the edamame as the packet says."
+     },
+     {
+      "text": "Shred the cabbage and chop the other vegetables."
+     },
+     {
+      "text": "Whisk the peanut butter, soy sauce, lemon, ginger, garlic and 50–80 ml water into a pourable dressing."
+     },
+     {
+      "text": "Build the bowls and drizzle with the dressing."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge. Freeze chicken and edamame separately for 2 months."
+     },
+     {
+      "text": "Swap: Lean pork or beef strips. Pick a peanut butter that's mostly peanuts."
+     },
+     {
+      "text": "Optional extra: Another 50 g edamame a serve adds 6 g protein and 2 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Chicken_Satay_Crunch_Salad",
+  "file": "LowCarb/Chicken_Satay_Crunch_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "650 g chicken breast, sliced",
+   "1 tsp oil",
+   "250 g frozen shelled edamame",
+   "400 g cabbage",
+   "250 g cucumber",
+   "100 g capsicum",
+   "60 g no-added-sugar peanut butter",
+   "2 tbsp soy sauce",
+   "2 tbsp lemon juice",
+   "2 tsp grated ginger",
+   "1 garlic clove, crushed",
+   "Chilli flakes"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 650.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "650 g chicken breast, sliced",
+    "g": 650.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp oil",
+    "g": 4.5
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g frozen shelled edamame",
+    "g": 250.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cabbage",
+    "g": 400.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cucumber",
+    "g": 250.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g capsicum",
+    "g": 100.0
+   },
+   {
+    "key": "peanut-butter",
+    "name": "Peanut butter",
+    "aisle": "Pantry: check first",
+    "qty": 60.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "60 g no-added-sugar peanut butter",
+    "g": 60.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp grated ginger",
+    "g": 4.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Chilli flakes"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 410,
+   "protein": 51,
+   "carbs": 20,
+   "fat": 14,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge.",
+   "Freeze chicken and edamame separately for 2 months."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Chicken Shawarma Slaw",
+  "servings": "4",
+  "time": "20 min prep + 15 min",
+  "intro": "Spiced chicken over cabbage and cucumber, with a creamy lemon-tahini dressing.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g chicken breast or tenderloins, sliced"
+     },
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp paprika"
+     },
+     {
+      "text": "1 tsp ground coriander"
+     },
+     {
+      "text": "½ tsp turmeric"
+     },
+     {
+      "text": "400 g cabbage"
+     },
+     {
+      "text": "200 g cucumber"
+     },
+     {
+      "text": "250 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "1 tbsp tahini"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Coat the chicken with the oil, garlic and spices."
+     },
+     {
+      "text": "Cook in a hot frying pan for 12–15 minutes until cooked through."
+     },
+     {
+      "text": "Finely shred the cabbage and slice the cucumber."
+     },
+     {
+      "text": "Whisk the yoghurt, tahini and lemon juice, thinning with water as needed."
+     },
+     {
+      "text": "Divide the slaw and chicken between containers and add the dressing."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge. Freeze the cooked chicken for 2 months; don't freeze the salad."
+     },
+     {
+      "text": "Swap: Lean pork strips, or chicken tenderloins on special."
+     },
+     {
+      "text": "Optional extra: 30 g chickpeas a serve adds 6 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Chicken_Shawarma_Slaw",
+  "file": "LowCarb/Chicken_Shawarma_Slaw.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g chicken breast or tenderloins, sliced",
+   "2 tsp olive oil",
+   "2 garlic cloves, crushed",
+   "2 tsp ground cumin",
+   "2 tsp paprika",
+   "1 tsp ground coriander",
+   "½ tsp turmeric",
+   "400 g cabbage",
+   "200 g cucumber",
+   "250 g high-protein Greek yoghurt",
+   "1 tbsp tahini",
+   "2 tbsp lemon juice"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast or tenderloins, sliced",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "paprika",
+    "name": "Paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp paprika",
+    "g": 5.0
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground coriander",
+    "g": 2.5
+   },
+   {
+    "key": "turmeric",
+    "name": "Turmeric",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp turmeric",
+    "g": 1.2
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cabbage",
+    "g": 400.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g cucumber",
+    "g": 200.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g high-protein Greek yoghurt",
+    "g": 250.0
+   },
+   {
+    "key": "tahini",
+    "name": "Tahini",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp tahini",
+    "g": 15.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 350,
+   "protein": 49,
+   "carbs": 14,
+   "fat": 11,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge.",
+   "Freeze the cooked chicken for 2 months; don't freeze the salad."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Chicken, Egg & Avocado Cobb Salad",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "A big protein-packed salad, with lean chicken and a yoghurt dressing instead of bacon and blue cheese.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g chicken breast"
+     },
+     {
+      "text": "4 eggs"
+     },
+     {
+      "text": "2 avocados (about 200 g flesh)"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "300 g lettuce"
+     },
+     {
+      "text": "150 g tomatoes"
+     },
+     {
+      "text": "150 g cucumber"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "2 tsp Dijon mustard"
+     },
+     {
+      "text": "Paprika and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Boil the eggs for 10–11 minutes, then cool."
+     },
+     {
+      "text": "Season the chicken with paprika and pepper and pan-fry in the oil until cooked."
+     },
+     {
+      "text": "Chop the vegetables and slice the eggs and chicken."
+     },
+     {
+      "text": "Whisk the yoghurt, lemon juice, mustard and pepper."
+     },
+     {
+      "text": "Divide between four bowls and add the avocado just before serving."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge; serve cold. Freeze the cooked chicken only."
+     },
+     {
+      "text": "Swap: Cottage cheese can replace the yoghurt dressing."
+     },
+     {
+      "text": "Optional extra: 50 g edamame a serve adds 6 g protein and 2 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Chicken_Egg_Avocado_Cobb_Salad",
+  "file": "LowCarb/Chicken_Egg_Avocado_Cobb_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "600 g chicken breast",
+   "4 eggs",
+   "2 avocados (about 200 g flesh)",
+   "200 g high-protein Greek yoghurt",
+   "300 g lettuce",
+   "150 g tomatoes",
+   "150 g cucumber",
+   "1 tbsp lemon juice",
+   "2 tsp olive oil",
+   "2 tsp Dijon mustard",
+   "Paprika and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g chicken breast",
+    "g": 600.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs",
+    "g": 220.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 avocados (about 200 g flesh)",
+    "g": 300.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lettuce",
+    "g": 300.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g tomatoes",
+    "g": 150.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g cucumber",
+    "g": 150.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp Dijon mustard",
+    "g": 10.0
+   },
+   {
+    "key": "paprika",
+    "name": "Paprika",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Paprika and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Paprika and black pepper"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 460,
+   "protein": 49,
+   "carbs": 15,
+   "fat": 24,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge; serve cold.",
+   "Freeze the cooked chicken only."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Greek Chicken & Tzatziki Salad",
+  "servings": "4",
+  "time": "20 min prep + 15 min",
+  "intro": "A fresh Mediterranean salad with lemon-marinated chicken and a high-protein homemade tzatziki.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g chicken breast or tenderloins"
+     },
+     {
+      "text": "300 g plain high-protein Greek yoghurt"
+     },
+     {
+      "text": "350 g cucumber"
+     },
+     {
+      "text": "150 g tomatoes"
+     },
+     {
+      "text": "250 g lettuce"
+     },
+     {
+      "text": "100 g spinach"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp dried oregano"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Coat the chicken with the oil, half the lemon juice, the oregano, garlic and pepper."
+     },
+     {
+      "text": "Pan-fry or grill for 12–15 minutes until cooked through."
+     },
+     {
+      "text": "Grate 100 g of the cucumber and squeeze out the water. Mix with the yoghurt and the rest of the lemon juice."
+     },
+     {
+      "text": "Chop the rest of the vegetables and divide between four containers."
+     },
+     {
+      "text": "Slice the chicken and serve with the tzatziki."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keep the parts separate in the fridge for 2 days. Freeze cooked chicken for up to 2 months; don't freeze the salad."
+     },
+     {
+      "text": "Swap: Lean pork loin works instead of chicken."
+     },
+     {
+      "text": "Optional extra: 30 g chickpeas a serve adds 6 g carbs (about 14 g in all)."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Greek_Chicken_Tzatziki_Salad",
+  "file": "LowCarb/Greek_Chicken_Tzatziki_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g chicken breast or tenderloins",
+   "300 g plain high-protein Greek yoghurt",
+   "350 g cucumber",
+   "150 g tomatoes",
+   "250 g lettuce",
+   "100 g spinach",
+   "2 tbsp lemon juice",
+   "1 tbsp olive oil",
+   "2 garlic cloves, crushed",
+   "2 tsp dried oregano",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast or tenderloins",
+    "g": 700.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g plain high-protein Greek yoghurt",
+    "g": 300.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 350.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "350 g cucumber",
+    "g": 350.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g tomatoes",
+    "g": 150.0
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g lettuce",
+    "g": 250.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g spinach",
+    "g": 100.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried oregano",
+    "g": 5.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 50,
+   "carbs": 13,
+   "fat": 10,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keep the parts separate in the fridge for 2 days.",
+   "Freeze cooked chicken for up to 2 months; don't freeze the salad."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Japanese Sesame Chicken & Edamame Bowl",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "A filling Japanese-style bowl with a savoury sesame dressing and lots of crunchy vegetables.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g chicken breast"
+     },
+     {
+      "text": "2 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "2 tsp grated ginger"
+     },
+     {
+      "text": "300 g frozen shelled edamame"
+     },
+     {
+      "text": "300 g cabbage"
+     },
+     {
+      "text": "250 g cucumber"
+     },
+     {
+      "text": "80 g spinach"
+     },
+     {
+      "text": "2 tbsp rice vinegar"
+     },
+     {
+      "text": "1 tbsp sesame oil"
+     },
+     {
+      "text": "1 tbsp sesame seeds"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Marinate the chicken in half the soy sauce and the ginger."
+     },
+     {
+      "text": "Pan-fry until cooked through, then slice."
+     },
+     {
+      "text": "Cook the edamame and drain."
+     },
+     {
+      "text": "Shred the cabbage and slice the cucumber."
+     },
+     {
+      "text": "Mix the rest of the soy sauce with the vinegar and sesame oil. Build the bowls and scatter with sesame seeds."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge, with the dressing separate. Freeze chicken and edamame separately for 2 months."
+     },
+     {
+      "text": "Swap: Lean pork or turkey strips."
+     },
+     {
+      "text": "Optional extra: 30 g cooked black lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Japanese_Sesame_Chicken_Bowl",
+  "file": "LowCarb/Japanese_Sesame_Chicken_Bowl.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g chicken breast",
+   "2 tbsp reduced-salt soy sauce",
+   "2 tsp grated ginger",
+   "300 g frozen shelled edamame",
+   "300 g cabbage",
+   "250 g cucumber",
+   "80 g spinach",
+   "2 tbsp rice vinegar",
+   "1 tbsp sesame oil",
+   "1 tbsp sesame seeds"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast",
+    "g": 700.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp reduced-salt soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp grated ginger",
+    "g": 4.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g frozen shelled edamame",
+    "g": 300.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cabbage",
+    "g": 300.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cucumber",
+    "g": 250.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 80.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "80 g spinach",
+    "g": 80.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp rice vinegar",
+    "g": 30.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp sesame oil",
+    "g": 13.5
+   },
+   {
+    "key": "sesame-seeds",
+    "name": "Sesame or poppy seeds",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp sesame seeds",
+    "g": 9.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 370,
+   "protein": 52,
+   "carbs": 16,
+   "fat": 11,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge, with the dressing separate.",
+   "Freeze chicken and edamame separately for 2 months."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "oven",
+  "title": "Mediterranean Pork & Roast Veg Bowl",
+  "servings": "4",
+  "time": "15 min prep + 25 min",
+  "intro": "Roast vegetables, lean pork and herby yoghurt; good warm or cold.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "300 g courgettes"
+     },
+     {
+      "text": "300 g cauliflower"
+     },
+     {
+      "text": "100 g capsicum"
+     },
+     {
+      "text": "4 tsp olive oil"
+     },
+     {
+      "text": "700 g lean pork loin, trimmed"
+     },
+     {
+      "text": "250 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "4 tsp lemon juice"
+     },
+     {
+      "text": "2 tsp mixed Italian herbs"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "80 g spinach"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oven to 220 °C."
+     },
+     {
+      "text": "Chop the courgettes, cauliflower and capsicum, toss with half the oil and roast for 25 minutes."
+     },
+     {
+      "text": "Slice the pork into medallions, season, and pan-fry in the rest of the oil until cooked."
+     },
+     {
+      "text": "Mix the yoghurt, herbs, garlic and lemon juice."
+     },
+     {
+      "text": "Serve over the spinach, warm or chilled."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge if eating cold. Freeze the pork and vegetables for 2 months; keep the yoghurt separate."
+     },
+     {
+      "text": "Swap: Chicken breast or lean turkey."
+     },
+     {
+      "text": "Optional extra: 30 g quinoa a serve adds about 6 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Mediterranean_Pork_Veg_Bowl",
+  "file": "LowCarb/Mediterranean_Pork_Veg_Bowl.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "300 g courgettes",
+   "300 g cauliflower",
+   "100 g capsicum",
+   "4 tsp olive oil",
+   "700 g lean pork loin, trimmed",
+   "250 g high-protein Greek yoghurt",
+   "4 tsp lemon juice",
+   "2 tsp mixed Italian herbs",
+   "2 garlic cloves, crushed",
+   "80 g spinach"
+  ],
+  "shop": [
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g courgettes",
+    "g": 300.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cauliflower",
+    "g": 300.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g capsicum",
+    "g": 100.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 4.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "4 tsp olive oil",
+    "g": 18.0
+   },
+   {
+    "key": "pork-loin",
+    "name": "Pork loin",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean pork loin, trimmed",
+    "g": 700.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g high-protein Greek yoghurt",
+    "g": 250.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 tsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp mixed Italian herbs",
+    "g": 5.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 80.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "80 g spinach",
+    "g": 80.0
+   }
+  ],
+  "tags": [
+   "pork"
+  ],
+  "nutrition": {
+   "kcal": 410,
+   "protein": 46,
+   "carbs": 13,
+   "fat": 19,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge if eating cold.",
+   "Freeze the pork and vegetables for 2 months; keep the yoghurt separate."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Pork loin",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Mexican Taco Beef Bowl",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "All the flavour of tacos without the tortillas, rice or much cheese.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "½ tsp chilli powder"
+     },
+     {
+      "text": "300 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "2 avocados (about 200 g flesh)"
+     },
+     {
+      "text": "300 g lettuce"
+     },
+     {
+      "text": "150 g tomatoes"
+     },
+     {
+      "text": "100 g capsicum"
+     },
+     {
+      "text": "2 tbsp lime or lemon juice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Brown the mince in the oil, breaking it up."
+     },
+     {
+      "text": "Add the spices and 2 tbsp water and cook until the mince is cooked through."
+     },
+     {
+      "text": "Chop the vegetables. Mash the avocado with half the lime juice."
+     },
+     {
+      "text": "Mix the yoghurt with the rest of the lime juice, and build the bowls."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keep the mince and vegetables separate in the fridge for 2 days. Freeze the mince for 3 months. Add the avocado just before eating."
+     },
+     {
+      "text": "Swap: Chicken or turkey mince is leaner and can be cheaper."
+     },
+     {
+      "text": "Optional extra: 30 g black beans a serve adds about 5 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Mexican_Taco_Beef_Bowl",
+  "file": "LowCarb/Mexican_Taco_Beef_Bowl.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "2 tsp olive oil",
+   "700 g lean beef mince",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "1 tsp garlic powder",
+   "½ tsp chilli powder",
+   "300 g high-protein Greek yoghurt",
+   "2 avocados (about 200 g flesh)",
+   "300 g lettuce",
+   "150 g tomatoes",
+   "100 g capsicum",
+   "2 tbsp lime or lemon juice"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-powder",
+    "name": "Chilli powder",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli powder",
+    "g": 1.2
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g high-protein Greek yoghurt",
+    "g": 300.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 avocados (about 200 g flesh)",
+    "g": 300.0
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lettuce",
+    "g": 300.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g tomatoes",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g capsicum",
+    "g": 100.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lime or lemon juice",
+    "g": 40.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 590,
+   "protein": 45,
+   "carbs": 17,
+   "fat": 39,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keep the mince and vegetables separate in the fridge for 2 days.",
+   "Freeze the mince for 3 months."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "oven",
+  "title": "Tandoori Chicken & Cucumber Salad",
+  "servings": "4",
+  "time": "20 min prep + 20 min",
+  "intro": "Smoky yoghurt-marinated chicken with a cooling cucumber raita.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g chicken tenderloins or breast"
+     },
+     {
+      "text": "350 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "2 tsp garam masala"
+     },
+     {
+      "text": "2 tsp paprika"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "½ tsp turmeric"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "300 g cucumber"
+     },
+     {
+      "text": "250 g lettuce"
+     },
+     {
+      "text": "100 g spinach"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oven to 220 °C."
+     },
+     {
+      "text": "Mix 150 g of the yoghurt with the garlic, ginger, spices and half the lemon juice. Coat the chicken."
+     },
+     {
+      "text": "Lay on an oiled tray and bake for 15–20 minutes until cooked."
+     },
+     {
+      "text": "Mix the rest of the yoghurt with grated cucumber and the rest of the lemon juice."
+     },
+     {
+      "text": "Serve the sliced chicken over the lettuce and spinach with the raita."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge. Freeze cooked chicken for 2 months; make the raita fresh."
+     },
+     {
+      "text": "Swap: Lean pork, or lactose-free yoghurt."
+     },
+     {
+      "text": "Optional extra: 30 g cooked red lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Tandoori_Chicken_Salad",
+  "file": "LowCarb/Tandoori_Chicken_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g chicken tenderloins or breast",
+   "350 g high-protein Greek yoghurt",
+   "2 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "2 tsp garam masala",
+   "2 tsp paprika",
+   "1 tsp ground cumin",
+   "½ tsp turmeric",
+   "2 tbsp lemon juice",
+   "2 tsp oil",
+   "300 g cucumber",
+   "250 g lettuce",
+   "100 g spinach"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken tenderloins or breast",
+    "g": 700.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 350.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "350 g high-protein Greek yoghurt",
+    "g": 350.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp garam masala",
+    "g": 5.0
+   },
+   {
+    "key": "paprika",
+    "name": "Paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp paprika",
+    "g": 5.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "turmeric",
+    "name": "Turmeric",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp turmeric",
+    "g": 1.2
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cucumber",
+    "g": 300.0
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g lettuce",
+    "g": 250.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g spinach",
+    "g": 100.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 51,
+   "carbs": 13,
+   "fat": 10,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge.",
+   "Freeze cooked chicken for 2 months; make the raita fresh."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Thai Beef & Crunchy Cabbage Salad",
+  "servings": "4",
+  "time": "20 min prep + 10 min",
+  "intro": "A crunchy, tangy steak salad with lime, chilli and edamame, without the usual sugary Thai dressing.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g lean rump steak, fat trimmed"
+     },
+     {
+      "text": "300 g frozen shelled edamame"
+     },
+     {
+      "text": "300 g cabbage"
+     },
+     {
+      "text": "250 g cucumber"
+     },
+     {
+      "text": "100 g capsicum"
+     },
+     {
+      "text": "2 tbsp lime or lemon juice"
+     },
+     {
+      "text": "2 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "2 tsp sesame oil"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     },
+     {
+      "text": "Coriander and chilli, to taste"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Cook the edamame as the packet says and drain."
+     },
+     {
+      "text": "Sear the steak to your liking, rest it and slice thinly."
+     },
+     {
+      "text": "Shred the cabbage and slice the cucumber and capsicum."
+     },
+     {
+      "text": "Mix the lime juice, soy sauce, sesame oil, ginger, garlic and chilli."
+     },
+     {
+      "text": "Toss the vegetables with the edamame, then top with the beef and dressing."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge. Freeze cooked steak separately; keep the vegetables fresh."
+     },
+     {
+      "text": "Swap: Chicken tenderloins make it much cheaper."
+     },
+     {
+      "text": "Optional extra: 30 g quinoa a serve adds about 6 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Thai_Beef_Cabbage_Salad",
+  "file": "LowCarb/Thai_Beef_Cabbage_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g lean rump steak, fat trimmed",
+   "300 g frozen shelled edamame",
+   "300 g cabbage",
+   "250 g cucumber",
+   "100 g capsicum",
+   "2 tbsp lime or lemon juice",
+   "2 tbsp reduced-salt soy sauce",
+   "2 tsp sesame oil",
+   "1 tbsp grated ginger",
+   "1 garlic clove, crushed",
+   "Coriander and chilli, to taste"
+  ],
+  "shop": [
+   {
+    "key": "steak",
+    "name": "Beef steak (rump or topside)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean rump steak, fat trimmed",
+    "g": 700.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g frozen shelled edamame",
+    "g": 300.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cabbage",
+    "g": 300.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cucumber",
+    "g": 250.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g capsicum",
+    "g": 100.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lime or lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp reduced-salt soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp sesame oil",
+    "g": 9.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander and chilli, to taste"
+   },
+   {
+    "key": "chilli",
+    "name": "Fresh chilli",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander and chilli, to taste"
+   }
+  ],
+  "tags": [
+   "beef"
+  ],
+  "nutrition": {
+   "kcal": 400,
+   "protein": 50,
+   "carbs": 17,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge.",
+   "Freeze cooked steak separately; keep the vegetables fresh."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Beef steak (rump or topside)",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Chicken & Egg Cauliflower Fried Rice",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "A high-protein fried rice made with cheap frozen cauliflower and edamame. A great meal prep.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g cauliflower, fresh or frozen"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "650 g chicken breast, diced"
+     },
+     {
+      "text": "4 eggs, beaten"
+     },
+     {
+      "text": "200 g frozen shelled edamame"
+     },
+     {
+      "text": "150 g cabbage, shredded"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp grated ginger"
+     },
+     {
+      "text": "3 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "1 tsp sesame oil"
+     },
+     {
+      "text": "2 spring onions, sliced"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Finely chop the cauliflower so it looks like rice."
+     },
+     {
+      "text": "Heat half the oil and fry the chicken until cooked."
+     },
+     {
+      "text": "Push the chicken to one side and scramble the eggs."
+     },
+     {
+      "text": "Add the cauliflower, cabbage, edamame, garlic and ginger with the rest of the oil. Stir-fry until the moisture cooks off."
+     },
+     {
+      "text": "Finish with the soy sauce, sesame oil and spring onions."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 2 months frozen. Reheat in a hot pan or the microwave."
+     },
+     {
+      "text": "Swap: Lean pork or turkey; swap some cauliflower for more cabbage."
+     },
+     {
+      "text": "Optional extra: Another 50 g edamame a serve adds 6 g protein and 2 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Chicken_Cauliflower_Fried_Rice",
+  "file": "LowCarb/Chicken_Cauliflower_Fried_Rice.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "600 g cauliflower, fresh or frozen",
+   "1 tbsp oil",
+   "650 g chicken breast, diced",
+   "4 eggs, beaten",
+   "200 g frozen shelled edamame",
+   "150 g cabbage, shredded",
+   "2 garlic cloves, crushed",
+   "2 tsp grated ginger",
+   "3 tbsp reduced-salt soy sauce",
+   "1 tsp sesame oil",
+   "2 spring onions, sliced"
+  ],
+  "shop": [
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g cauliflower, fresh or frozen",
+    "g": 600.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 650.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "650 g chicken breast, diced",
+    "g": 650.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs, beaten",
+    "g": 220.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen shelled edamame",
+    "g": 200.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g cabbage, shredded",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp grated ginger",
+    "g": 4.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp reduced-salt soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 spring onions, sliced",
+    "g": 30.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 420,
+   "protein": 55,
+   "carbs": 17,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 2 months frozen.",
+   "Reheat in a hot pan or the microwave."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Chinese Garlic Beef & Broccoli",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "Takeaway-style lean beef and broccoli in a simple savoury garlic sauce, no rice needed.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g frozen broccoli, thawed and drained"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "700 g lean beef strips"
+     },
+     {
+      "text": "200 g mushrooms, sliced"
+     },
+     {
+      "text": "200 g frozen shelled edamame"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "3 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     },
+     {
+      "text": "Black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat half the oil in a wok or large pan and sear the beef in batches. Set aside."
+     },
+     {
+      "text": "Stir-fry the broccoli, mushrooms and edamame in the rest of the oil."
+     },
+     {
+      "text": "Add the garlic, ginger, soy sauce and vinegar."
+     },
+     {
+      "text": "Return the beef and toss until hot. Season with pepper."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 2 months frozen. Reheat in a hot pan or the microwave."
+     },
+     {
+      "text": "Swap: Chicken tenderloins cut the cost a lot."
+     },
+     {
+      "text": "Optional extra: 30 g quinoa a serve adds about 6 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Garlic_Beef_Broccoli_Low_Carb",
+  "file": "LowCarb/Garlic_Beef_Broccoli_Low_Carb.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "500 g frozen broccoli, thawed and drained",
+   "1 tbsp oil",
+   "700 g lean beef strips",
+   "200 g mushrooms, sliced",
+   "200 g frozen shelled edamame",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "3 tbsp reduced-salt soy sauce",
+   "1 tbsp rice vinegar",
+   "Black pepper"
+  ],
+  "shop": [
+   {
+    "key": "frozen-broccoli-cauli",
+    "name": "Frozen broccoli & cauliflower",
+    "aisle": "Frozen",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g frozen broccoli, thawed and drained",
+    "g": 500.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "steak",
+    "name": "Beef steak (rump or topside)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef strips",
+    "g": 700.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, sliced",
+    "g": 200.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen shelled edamame",
+    "g": 200.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp reduced-salt soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   }
+  ],
+  "tags": [
+   "beef"
+  ],
+  "nutrition": {
+   "kcal": 400,
+   "protein": 50,
+   "carbs": 15,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 2 months frozen.",
+   "Reheat in a hot pan or the microwave."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Beef steak (rump or topside)",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Ginger Pork & Bok Choy Stir-Fry",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "A light Chinese-style pork stir-fry with lots of ginger and leafy greens.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "400 g bok choy"
+     },
+     {
+      "text": "2 tsp sesame oil"
+     },
+     {
+      "text": "700 g lean pork loin, sliced"
+     },
+     {
+      "text": "200 g mushrooms, sliced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tbsp grated ginger"
+     },
+     {
+      "text": "250 g frozen shelled edamame"
+     },
+     {
+      "text": "2 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     },
+     {
+      "text": "Chilli flakes and pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Separate the bok choy leaves from the stems and chop both."
+     },
+     {
+      "text": "Sear the pork in the sesame oil."
+     },
+     {
+      "text": "Add the mushrooms, bok choy stems, garlic and ginger."
+     },
+     {
+      "text": "Stir in the edamame, bok choy leaves, soy sauce and vinegar, and cook until the pork and edamame are cooked through."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 2 months frozen. Reheat in a pan so it doesn't go soggy."
+     },
+     {
+      "text": "Swap: Cabbage instead of bok choy; chicken instead of pork."
+     },
+     {
+      "text": "Optional extra: 30 g cooked black lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Ginger_Pork_Bok_Choy",
+  "file": "LowCarb/Ginger_Pork_Bok_Choy.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "400 g bok choy",
+   "2 tsp sesame oil",
+   "700 g lean pork loin, sliced",
+   "200 g mushrooms, sliced",
+   "3 garlic cloves, crushed",
+   "2 tbsp grated ginger",
+   "250 g frozen shelled edamame",
+   "2 tbsp reduced-salt soy sauce",
+   "1 tbsp rice vinegar",
+   "Chilli flakes and pepper"
+  ],
+  "shop": [
+   {
+    "key": "bok-choy",
+    "name": "Bok choy",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g bok choy",
+    "g": 400.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp sesame oil",
+    "g": 9.0
+   },
+   {
+    "key": "pork-loin",
+    "name": "Pork loin",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean pork loin, sliced",
+    "g": 700.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, sliced",
+    "g": 200.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp grated ginger",
+    "g": 12.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g frozen shelled edamame",
+    "g": 250.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp reduced-salt soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chilli flakes and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chilli flakes and pepper"
+   }
+  ],
+  "tags": [
+   "pork"
+  ],
+  "nutrition": {
+   "kcal": 390,
+   "protein": 48,
+   "carbs": 11,
+   "fat": 16,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 2 months frozen.",
+   "Reheat in a pan so it doesn't go soggy."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Pork loin",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Korean Beef & Cauliflower Rice Bowl",
+  "servings": "4",
+  "time": "10 min prep + 20 min",
+  "intro": "Savoury Korean-style beef mince over cauliflower rice, with a fried egg.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g cauliflower"
+     },
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "3 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "Chilli flakes"
+     },
+     {
+      "text": "2 tsp sesame oil"
+     },
+     {
+      "text": "150 g spinach"
+     },
+     {
+      "text": "4 eggs"
+     },
+     {
+      "text": "150 g cucumber, sliced"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Grate or pulse the cauliflower into rice-sized pieces."
+     },
+     {
+      "text": "Brown the beef with the garlic, ginger, soy sauce and chilli."
+     },
+     {
+      "text": "Sauté the cauliflower in half the sesame oil for 5–7 minutes."
+     },
+     {
+      "text": "Wilt the spinach and fry the eggs in the rest of the oil."
+     },
+     {
+      "text": "Build the bowls with the cucumber splashed with vinegar."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The beef and cauliflower keep 4 days in the fridge or 2 months frozen. Fry the egg fresh."
+     },
+     {
+      "text": "Swap: Turkey mince or finely chopped chicken."
+     },
+     {
+      "text": "Optional extra: 50 g edamame a serve adds 6 g protein and 2 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Korean_Beef_Cauliflower_Bowl",
+  "file": "LowCarb/Korean_Beef_Cauliflower_Bowl.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "500 g cauliflower",
+   "700 g lean beef mince",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "3 tbsp reduced-salt soy sauce",
+   "Chilli flakes",
+   "2 tsp sesame oil",
+   "150 g spinach",
+   "4 eggs",
+   "150 g cucumber, sliced",
+   "1 tbsp rice vinegar"
+  ],
+  "shop": [
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g cauliflower",
+    "g": 500.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp reduced-salt soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Chilli flakes"
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp sesame oil",
+    "g": 9.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g spinach",
+    "g": 150.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs",
+    "g": 220.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g cucumber, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 490,
+   "protein": 47,
+   "carbs": 12,
+   "fat": 29,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The beef and cauliflower keep 4 days in the fridge or 2 months frozen."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Thai Basil Chicken & Green Beans",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "A pad krapow-style stir-fry with green beans and a fried egg instead of rice.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "Fresh chilli, to taste"
+     },
+     {
+      "text": "700 g chicken breast, finely chopped or minced"
+     },
+     {
+      "text": "400 g frozen green beans"
+     },
+     {
+      "text": "150 g capsicum"
+     },
+     {
+      "text": "100 g mushrooms"
+     },
+     {
+      "text": "2 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "2 tsp fish sauce (optional)"
+     },
+     {
+      "text": "30 g fresh basil"
+     },
+     {
+      "text": "4 eggs"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat half the oil and fry the garlic and chilli briefly."
+     },
+     {
+      "text": "Add the chicken and cook through."
+     },
+     {
+      "text": "Add the beans, capsicum, mushrooms and soy sauce and stir-fry until tender."
+     },
+     {
+      "text": "Stir through the basil and fish sauce, if using."
+     },
+     {
+      "text": "Fry the eggs in the rest of the oil and serve one on each portion."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The chicken mix keeps 4 days in the fridge or 2 months frozen. Fry the eggs fresh."
+     },
+     {
+      "text": "Swap: Turkey or lean pork mince. Skip the fish sauce and add a little more soy if you prefer."
+     },
+     {
+      "text": "Optional extra: 50 g edamame a serve adds 6 g protein and 2 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Thai_Basil_Chicken_Green_Beans",
+  "file": "LowCarb/Thai_Basil_Chicken_Green_Beans.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "1 tbsp oil",
+   "3 garlic cloves, crushed",
+   "Fresh chilli, to taste",
+   "700 g chicken breast, finely chopped or minced",
+   "400 g frozen green beans",
+   "150 g capsicum",
+   "100 g mushrooms",
+   "2 tbsp reduced-salt soy sauce",
+   "2 tsp fish sauce (optional)",
+   "30 g fresh basil",
+   "4 eggs"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "chilli",
+    "name": "Fresh chilli",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Fresh chilli, to taste"
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast, finely chopped or minced",
+    "g": 700.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g frozen green beans",
+    "g": 400.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g capsicum",
+    "g": 150.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g mushrooms",
+    "g": 100.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp reduced-salt soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "fish-sauce",
+    "name": "Fish sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": true,
+    "raw": "2 tsp fish sauce (optional)",
+    "g": 12.0
+   },
+   {
+    "key": "basil",
+    "name": "Fresh basil",
+    "aisle": "Fruit & veg",
+    "qty": 30.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "30 g fresh basil",
+    "g": 30.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs",
+    "g": 220.0
+   }
+  ],
+  "tags": [
+   "chicken",
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 360,
+   "protein": 51,
+   "carbs": 13,
+   "fat": 12,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The chicken mix keeps 4 days in the fridge or 2 months frozen."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Beef Burger Bowl with Mushroom Sauce",
+  "servings": "4",
+  "time": "15 min prep + 20 min",
+  "intro": "A bunless homemade burger with vegetables and a creamy, low-fat mushroom sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "1 egg"
+     },
+     {
+      "text": "2 tsp Dijon mustard"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "Black pepper"
+     },
+     {
+      "text": "300 g cauliflower"
+     },
+     {
+      "text": "200 g green beans"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "250 g mushrooms, sliced"
+     },
+     {
+      "text": "100 ml reduced-salt beef stock"
+     },
+     {
+      "text": "300 g low-fat cottage cheese"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix the mince, egg, mustard, garlic powder and pepper and shape into four patties."
+     },
+     {
+      "text": "Cook the patties in a frying pan until cooked through."
+     },
+     {
+      "text": "Steam the cauliflower and green beans."
+     },
+     {
+      "text": "Cook the mushrooms in the oil and stock."
+     },
+     {
+      "text": "Blend the cottage cheese until smooth, stir into the mushrooms off the heat and spoon over the patties."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge. Freeze patties and vegetables for 3 months; make the sauce fresh."
+     },
+     {
+      "text": "Swap: Turkey, chicken or extra-lean pork mince."
+     },
+     {
+      "text": "Optional extra: 30 g black beans a serve adds about 5 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Beef_Burger_Bowl_Mushroom",
+  "file": "LowCarb/Beef_Burger_Bowl_Mushroom.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "700 g lean beef mince",
+   "1 egg",
+   "2 tsp Dijon mustard",
+   "1 tsp garlic powder",
+   "Black pepper",
+   "300 g cauliflower",
+   "200 g green beans",
+   "1 tbsp olive oil",
+   "250 g mushrooms, sliced",
+   "100 ml reduced-salt beef stock",
+   "300 g low-fat cottage cheese"
+  ],
+  "shop": [
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 egg",
+    "g": 55.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp Dijon mustard",
+    "g": 10.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cauliflower",
+    "g": 300.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g green beans",
+    "g": 200.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g mushrooms, sliced",
+    "g": 250.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 100.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "100 ml reduced-salt beef stock",
+    "g": 100.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g low-fat cottage cheese",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 510,
+   "protein": 50,
+   "carbs": 13,
+   "fat": 29,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge.",
+   "Freeze patties and vegetables for 3 months; make the sauce fresh."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Indian Chicken Saag",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "A spinach chicken curry without cream, butter or rice.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "½ small onion (50 g), finely chopped"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "2 tsp garam masala"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "1 tsp ground coriander"
+     },
+     {
+      "text": "½ tsp turmeric"
+     },
+     {
+      "text": "700 g chicken breast, diced"
+     },
+     {
+      "text": "150 g canned chopped tomatoes"
+     },
+     {
+      "text": "500 g frozen spinach"
+     },
+     {
+      "text": "300 g high-protein Greek yoghurt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oil and soften the onion, garlic and ginger."
+     },
+     {
+      "text": "Stir in the spices for 30 seconds."
+     },
+     {
+      "text": "Add the chicken and brown."
+     },
+     {
+      "text": "Add the tomatoes and spinach, cover and simmer until the chicken is cooked."
+     },
+     {
+      "text": "Take off the heat and gradually stir in the yoghurt."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen, best before adding the yoghurt. Reheat gently but thoroughly."
+     },
+     {
+      "text": "Swap: Lean turkey, or lactose-free high-protein yoghurt."
+     },
+     {
+      "text": "Optional extra: 30 g cooked red lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Chicken_Saag",
+  "file": "LowCarb/Chicken_Saag.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "1 tbsp olive oil",
+   "½ small onion (50 g), finely chopped",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "2 tsp garam masala",
+   "1 tsp ground cumin",
+   "1 tsp ground coriander",
+   "½ tsp turmeric",
+   "700 g chicken breast, diced",
+   "150 g canned chopped tomatoes",
+   "500 g frozen spinach",
+   "300 g high-protein Greek yoghurt"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "½ small onion (50 g), finely chopped",
+    "g": 75.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp garam masala",
+    "g": 5.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground coriander",
+    "g": 2.5
+   },
+   {
+    "key": "turmeric",
+    "name": "Turmeric",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp turmeric",
+    "g": 1.2
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast, diced",
+    "g": 700.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 0.5,
+    "unit": "can",
+    "optional": false,
+    "raw": "150 g canned chopped tomatoes",
+    "g": 200.0
+   },
+   {
+    "key": "frozen-spinach",
+    "name": "Frozen spinach",
+    "aisle": "Frozen",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g frozen spinach",
+    "g": 500.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g high-protein Greek yoghurt",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 360,
+   "protein": 52,
+   "carbs": 14,
+   "fat": 11,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen, best before adding the yoghurt.",
+   "Reheat gently but thoroughly."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "oven",
+  "title": "Lemon & Herb Chicken Tray Bake",
+  "servings": "4",
+  "time": "10 min prep + 30 min",
+  "intro": "Chicken roasted with broccoli and cauliflower, served with a lemony yoghurt sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "400 g frozen broccoli"
+     },
+     {
+      "text": "400 g cauliflower"
+     },
+     {
+      "text": "4 tsp olive oil"
+     },
+     {
+      "text": "700 g chicken breast"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp dried oregano"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "250 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "Salt and pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oven to 210 °C."
+     },
+     {
+      "text": "Toss the vegetables in half the oil and spread over a baking tray."
+     },
+     {
+      "text": "Coat the chicken with the rest of the oil, the garlic, herbs and lemon juice."
+     },
+     {
+      "text": "Put the chicken on the tray and roast for 25–30 minutes until cooked."
+     },
+     {
+      "text": "Serve with the yoghurt, seasoned with pepper and lemon zest."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen (without the yoghurt). Reheat in the oven or microwave."
+     },
+     {
+      "text": "Swap: Chicken tenderloins; cook them for less time."
+     },
+     {
+      "text": "Optional extra: 30 g red lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Lemon_Herb_Chicken_Tray_Bake",
+  "file": "LowCarb/Lemon_Herb_Chicken_Tray_Bake.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "400 g frozen broccoli",
+   "400 g cauliflower",
+   "4 tsp olive oil",
+   "700 g chicken breast",
+   "3 garlic cloves, crushed",
+   "2 tsp dried oregano",
+   "1 tsp dried thyme",
+   "2 tbsp lemon juice",
+   "250 g high-protein Greek yoghurt",
+   "Salt and pepper"
+  ],
+  "shop": [
+   {
+    "key": "frozen-broccoli-cauli",
+    "name": "Frozen broccoli & cauliflower",
+    "aisle": "Frozen",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g frozen broccoli",
+    "g": 400.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cauliflower",
+    "g": 400.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 4.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "4 tsp olive oil",
+    "g": 18.0
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast",
+    "g": 700.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried oregano",
+    "g": 5.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g high-protein Greek yoghurt",
+    "g": 250.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 360,
+   "protein": 51,
+   "carbs": 15,
+   "fat": 11,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen (without the yoghurt).",
+   "Reheat in the oven or microwave."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "oven",
+  "title": "Mexican Turkey-Stuffed Capsicums",
+  "servings": "4",
+  "time": "15 min prep + 30 min",
+  "intro": "Capsicum halves filled with lean turkey, courgette, spinach and cottage cheese instead of rice.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "4 capsicums (about 500 g), halved and deseeded"
+     },
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "700 g lean turkey or chicken mince"
+     },
+     {
+      "text": "200 g courgettes, chopped"
+     },
+     {
+      "text": "100 g spinach"
+     },
+     {
+      "text": "100 g canned chopped tomatoes"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "Chilli flakes"
+     },
+     {
+      "text": "300 g low-fat cottage cheese"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oven to 200 °C."
+     },
+     {
+      "text": "Brown the mince in the oil, then add the courgette, spinach, tomatoes and spices."
+     },
+     {
+      "text": "Simmer until the liquid cooks off and the mince is cooked through."
+     },
+     {
+      "text": "Stir in the cottage cheese."
+     },
+     {
+      "text": "Fill the capsicum halves and bake for about 20 minutes."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 2 months frozen. Reheat covered."
+     },
+     {
+      "text": "Swap: Chicken mince if turkey is hard to find or dear."
+     },
+     {
+      "text": "Optional extra: 30 g red lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Turkey_Stuffed_Capsicums",
+  "file": "LowCarb/Turkey_Stuffed_Capsicums.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "4 capsicums (about 500 g), halved and deseeded",
+   "2 tsp oil",
+   "700 g lean turkey or chicken mince",
+   "200 g courgettes, chopped",
+   "100 g spinach",
+   "100 g canned chopped tomatoes",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "1 tsp garlic powder",
+   "Chilli flakes",
+   "300 g low-fat cottage cheese"
+  ],
+  "shop": [
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 capsicums (about 500 g), halved and deseeded",
+    "g": 640.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "mince",
+    "name": "Mince (beef or pork)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean turkey or chicken mince",
+    "g": 700.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g courgettes, chopped",
+    "g": 200.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g spinach",
+    "g": 100.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 0.5,
+    "unit": "can",
+    "optional": false,
+    "raw": "100 g canned chopped tomatoes",
+    "g": 200.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Chilli flakes"
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g low-fat cottage cheese",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "chicken",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 520,
+   "protein": 46,
+   "carbs": 18,
+   "fat": 29,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 2 months frozen.",
+   "Reheat covered."
+  ],
+  "minutes": 45,
+  "ahead": [],
+  "meat": "Mince (beef or pork)",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Steak with Cauliflower Mash & Greens",
+  "servings": "4",
+  "time": "10 min prep + 20 min",
+  "intro": "The classic steak dinner, with creamy cauliflower mash instead of potatoes.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g cauliflower"
+     },
+     {
+      "text": "250 g low-fat cottage cheese"
+     },
+     {
+      "text": "2 garlic cloves"
+     },
+     {
+      "text": "400 g green beans"
+     },
+     {
+      "text": "700 g lean rump steak"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 tsp Dijon mustard"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Steam the cauliflower until soft and drain well."
+     },
+     {
+      "text": "Blend it with the cottage cheese, garlic and pepper until smooth."
+     },
+     {
+      "text": "Steam the green beans."
+     },
+     {
+      "text": "Season the steak and sear in a hot pan with the oil."
+     },
+     {
+      "text": "Rest, slice and serve over the mash with mustard and greens."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge for reheating. Freeze the mash and steak separately for 2 months."
+     },
+     {
+      "text": "Swap: Pork medallions are much cheaper."
+     },
+     {
+      "text": "Optional extra: 30 g yellow split peas a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Steak_Cauliflower_Mash",
+  "file": "LowCarb/Steak_Cauliflower_Mash.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "600 g cauliflower",
+   "250 g low-fat cottage cheese",
+   "2 garlic cloves",
+   "400 g green beans",
+   "700 g lean rump steak",
+   "1 tbsp olive oil",
+   "1 tsp Dijon mustard",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g cauliflower",
+    "g": 600.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g low-fat cottage cheese",
+    "g": 250.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves",
+    "g": 10.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g green beans",
+    "g": 400.0
+   },
+   {
+    "key": "steak",
+    "name": "Beef steak (rump or topside)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean rump steak",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp Dijon mustard",
+    "g": 5.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "beef"
+  ],
+  "nutrition": {
+   "kcal": 410,
+   "protein": 51,
+   "carbs": 18,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge for reheating.",
+   "Freeze the mash and steak separately for 2 months."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Beef steak (rump or topside)",
+  "palmer": false
+ },
+ {
+  "method": "slow",
+  "title": "Slow Cooker Beef, Mushroom & Cabbage Stew",
+  "servings": "4",
+  "time": "15 min prep + 7 hours (low)",
+  "intro": "A hearty beef stew with mushrooms and cabbage instead of potatoes and floury gravy.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "700 g lean stewing beef, trimmed"
+     },
+     {
+      "text": "300 g mushrooms"
+     },
+     {
+      "text": "100 g celery, sliced"
+     },
+     {
+      "text": "½ small onion (50 g), chopped"
+     },
+     {
+      "text": "300 ml reduced-salt beef stock"
+     },
+     {
+      "text": "1 tbsp tomato paste"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "1 bay leaf"
+     },
+     {
+      "text": "Black pepper"
+     },
+     {
+      "text": "400 g cabbage, chopped"
+     },
+     {
+      "text": "250 g low-fat cottage cheese"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Brown the beef in the oil if you have time."
+     },
+     {
+      "text": "Put the beef, mushrooms, celery, onion, stock, tomato paste, garlic and herbs in the slow cooker."
+     },
+     {
+      "text": "Cook on Low for about 7 hours."
+     },
+     {
+      "text": "Add the cabbage for the last 30–45 minutes."
+     },
+     {
+      "text": "Remove the bay leaf. Serve with the cottage cheese on the side, or blend it into the gravy off the heat."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen. Reheat slowly."
+     },
+     {
+      "text": "Swap: Lean diced pork, or discounted stewing steak."
+     },
+     {
+      "text": "Optional extra: 30 g cooked yellow split peas a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Slow_Cooker_Beef_Mushroom_Cabbage_Stew",
+  "file": "LowCarb/Slow_Cooker_Beef_Mushroom_Cabbage_Stew.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Slow cooker",
+  "ingredients": [
+   "1 tbsp oil",
+   "700 g lean stewing beef, trimmed",
+   "300 g mushrooms",
+   "100 g celery, sliced",
+   "½ small onion (50 g), chopped",
+   "300 ml reduced-salt beef stock",
+   "1 tbsp tomato paste",
+   "2 garlic cloves, crushed",
+   "1 tsp dried thyme",
+   "1 bay leaf",
+   "Black pepper",
+   "400 g cabbage, chopped",
+   "250 g low-fat cottage cheese"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "stewing-beef",
+    "name": "Stewing beef",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean stewing beef, trimmed",
+    "g": 700.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g mushrooms",
+    "g": 300.0
+   },
+   {
+    "key": "celery",
+    "name": "Celery",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g celery, sliced",
+    "g": 100.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "½ small onion (50 g), chopped",
+    "g": 75.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 300.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "300 ml reduced-salt beef stock",
+    "g": 300.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp tomato paste",
+    "g": 16.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "bay-leaves",
+    "name": "Bay leaves",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 bay leaf",
+    "g": 1.0
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cabbage, chopped",
+    "g": 400.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g low-fat cottage cheese",
+    "g": 250.0
+   }
+  ],
+  "tags": [
+   "beef"
+  ],
+  "nutrition": {
+   "kcal": 420,
+   "protein": 49,
+   "carbs": 15,
+   "fat": 18,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen.",
+   "Reheat slowly."
+  ],
+  "minutes": 435,
+  "ahead": [],
+  "meat": "Stewing beef",
+  "palmer": false
+ },
+ {
+  "method": "slow",
+  "title": "Slow Cooker Greek Lemon & Oregano Pork",
+  "servings": "4",
+  "time": "10 min prep + 4–5 hours (low)",
+  "intro": "Lean, lemony pork with green vegetables and herby yoghurt.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g lean pork loin"
+     },
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp dried oregano"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "Black pepper"
+     },
+     {
+      "text": "150 ml reduced-salt chicken stock"
+     },
+     {
+      "text": "3 tbsp lemon juice"
+     },
+     {
+      "text": "400 g cauliflower"
+     },
+     {
+      "text": "300 g green beans"
+     },
+     {
+      "text": "300 g high-protein Greek yoghurt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Coat the pork with the oil, garlic, oregano, thyme and pepper."
+     },
+     {
+      "text": "Put it in the slow cooker with the stock and half the lemon juice."
+     },
+     {
+      "text": "Cook on Low for 4–5 hours, checking so the lean pork doesn't dry out."
+     },
+     {
+      "text": "Steam the cauliflower and green beans."
+     },
+     {
+      "text": "Slice the pork and serve with the vegetables and the yoghurt mixed with the rest of the lemon juice."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen, with the dressing separate."
+     },
+     {
+      "text": "Swap: Chicken breast or tenderloins, cooked for less time."
+     },
+     {
+      "text": "Optional extra: 30 g chickpeas a serve adds 6 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Slow_Cooker_Greek_Lemon_Pork",
+  "file": "LowCarb/Slow_Cooker_Greek_Lemon_Pork.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Slow cooker",
+  "ingredients": [
+   "700 g lean pork loin",
+   "2 tsp olive oil",
+   "3 garlic cloves, crushed",
+   "2 tsp dried oregano",
+   "1 tsp dried thyme",
+   "Black pepper",
+   "150 ml reduced-salt chicken stock",
+   "3 tbsp lemon juice",
+   "400 g cauliflower",
+   "300 g green beans",
+   "300 g high-protein Greek yoghurt"
+  ],
+  "shop": [
+   {
+    "key": "pork-loin",
+    "name": "Pork loin",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean pork loin",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried oregano",
+    "g": 5.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 150.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "150 ml reduced-salt chicken stock",
+    "g": 150.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.5,
+    "unit": "",
+    "optional": false,
+    "raw": "3 tbsp lemon juice",
+    "g": 60.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cauliflower",
+    "g": 400.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g green beans",
+    "g": 300.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g high-protein Greek yoghurt",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "pork"
+  ],
+  "nutrition": {
+   "kcal": 410,
+   "protein": 47,
+   "carbs": 17,
+   "fat": 17,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen, with the dressing separate."
+  ],
+  "minutes": 310,
+  "ahead": [],
+  "meat": "Pork loin",
+  "palmer": false
+ },
+ {
+  "method": "slow",
+  "title": "Slow Cooker Mexican Shredded Chicken",
+  "servings": "4",
+  "time": "10 min prep + 4 hours (low)",
+  "intro": "Tomato-spiced shredded chicken over cabbage, with a yoghurt and lime topping.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g chicken breast"
+     },
+     {
+      "text": "1 can (400 g) chopped tomatoes"
+     },
+     {
+      "text": "100 g capsicum, chopped"
+     },
+     {
+      "text": "100 ml reduced-salt chicken stock"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "Chilli flakes"
+     },
+     {
+      "text": "400 g cabbage, shredded"
+     },
+     {
+      "text": "300 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "2 tbsp lime or lemon juice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Put the chicken, tomatoes, capsicum, stock and spices in the slow cooker."
+     },
+     {
+      "text": "Cook on Low for about 4 hours, until the chicken is cooked."
+     },
+     {
+      "text": "Shred the chicken with two forks."
+     },
+     {
+      "text": "Stir the cabbage into the hot mixture until softened, or serve it as a fresh slaw."
+     },
+     {
+      "text": "Serve with the yoghurt and lime juice."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen. Add the yoghurt after reheating."
+     },
+     {
+      "text": "Swap: Lean pork loin; adjust the time."
+     },
+     {
+      "text": "Optional extra: 30 g black beans a serve adds about 5 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Slow_Cooker_Mexican_Chicken_Cabbage",
+  "file": "LowCarb/Slow_Cooker_Mexican_Chicken_Cabbage.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Slow cooker",
+  "ingredients": [
+   "700 g chicken breast",
+   "1 can (400 g) chopped tomatoes",
+   "100 g capsicum, chopped",
+   "100 ml reduced-salt chicken stock",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "1 tsp garlic powder",
+   "Chilli flakes",
+   "400 g cabbage, shredded",
+   "300 g high-protein Greek yoghurt",
+   "2 tbsp lime or lemon juice"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast",
+    "g": 700.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g capsicum, chopped",
+    "g": 100.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 100.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "100 ml reduced-salt chicken stock",
+    "g": 100.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Chilli flakes"
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cabbage, shredded",
+    "g": 400.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g high-protein Greek yoghurt",
+    "g": 300.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lime or lemon juice",
+    "g": 40.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 50,
+   "carbs": 16,
+   "fat": 7,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen.",
+   "Add the yoghurt after reheating."
+  ],
+  "minutes": 250,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "pressure",
+  "title": "Instant Pot Beef & Cabbage Chilli",
+  "servings": "4",
+  "time": "10 min prep + 35 min",
+  "intro": "A bean-light chilli with cabbage for bulk and fibre.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp ground coriander"
+     },
+     {
+      "text": "Chilli powder, to taste"
+     },
+     {
+      "text": "250 ml reduced-salt beef stock"
+     },
+     {
+      "text": "400 g cabbage, chopped"
+     },
+     {
+      "text": "100 g capsicum, chopped"
+     },
+     {
+      "text": "250 g canned chopped tomatoes"
+     },
+     {
+      "text": "300 g high-protein Greek yoghurt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Brown the mince in the oil on Sauté."
+     },
+     {
+      "text": "Add the garlic and spices, then the stock. Scrape the base well so it doesn't burn."
+     },
+     {
+      "text": "Add the cabbage and capsicum, with the tomatoes on top."
+     },
+     {
+      "text": "Pressure cook on High for 8 minutes with a 5-minute natural release."
+     },
+     {
+      "text": "Release the rest, stir, and reduce on Sauté if needed. Serve with yoghurt."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen. Add the yoghurt after reheating."
+     },
+     {
+      "text": "Swap: Chicken or turkey mince is leaner."
+     },
+     {
+      "text": "Optional extra: 30 g black beans a serve adds about 5 g carbs (about 14.5 g in all)."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-IP_Beef_Cabbage_Chilli",
+  "file": "LowCarb/IP_Beef_Cabbage_Chilli.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Instant Pot",
+  "ingredients": [
+   "2 tsp oil",
+   "700 g lean beef mince",
+   "2 garlic cloves, crushed",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "1 tsp ground coriander",
+   "Chilli powder, to taste",
+   "250 ml reduced-salt beef stock",
+   "400 g cabbage, chopped",
+   "100 g capsicum, chopped",
+   "250 g canned chopped tomatoes",
+   "300 g high-protein Greek yoghurt"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground coriander",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-powder",
+    "name": "Chilli powder",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Chilli powder, to taste"
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 250.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "250 ml reduced-salt beef stock",
+    "g": 250.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cabbage, chopped",
+    "g": 400.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g capsicum, chopped",
+    "g": 100.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 0.5,
+    "unit": "can",
+    "optional": false,
+    "raw": "250 g canned chopped tomatoes",
+    "g": 200.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g high-protein Greek yoghurt",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 490,
+   "protein": 45,
+   "carbs": 15,
+   "fat": 28,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen.",
+   "Add the yoghurt after reheating."
+  ],
+  "minutes": 45,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "pressure",
+  "title": "Instant Pot Thai Chicken & Vegetable Curry",
+  "servings": "4",
+  "time": "10 min prep + 30 min",
+  "intro": "A lighter Thai curry with just a little lite coconut milk.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "2 tbsp Thai red curry paste"
+     },
+     {
+      "text": "2 tsp grated ginger"
+     },
+     {
+      "text": "250 ml reduced-salt chicken stock"
+     },
+     {
+      "text": "700 g chicken breast"
+     },
+     {
+      "text": "300 g broccoli"
+     },
+     {
+      "text": "300 g courgettes"
+     },
+     {
+      "text": "200 g frozen shelled edamame"
+     },
+     {
+      "text": "150 ml lite coconut milk"
+     },
+     {
+      "text": "1 tbsp lime or lemon juice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Sauté the curry paste and ginger in the oil briefly."
+     },
+     {
+      "text": "Add the stock and scrape the base clean."
+     },
+     {
+      "text": "Add the chicken and pressure cook on High for 8 minutes."
+     },
+     {
+      "text": "Natural release for 5 minutes, then release the rest carefully. Check the chicken is cooked and cut it up."
+     },
+     {
+      "text": "Add the broccoli, courgettes, edamame and coconut milk and simmer on Sauté until tender. Finish with the lime juice."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen. Reheat gently and stir well."
+     },
+     {
+      "text": "Swap: Lean pork strips. Check the curry paste for sugar and fish if that matters."
+     },
+     {
+      "text": "Optional extra: Another 50 g edamame a serve adds 6 g protein and 2 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-IP_Thai_Chicken_Veg_Curry",
+  "file": "LowCarb/IP_Thai_Chicken_Veg_Curry.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Instant Pot",
+  "ingredients": [
+   "2 tsp oil",
+   "2 tbsp Thai red curry paste",
+   "2 tsp grated ginger",
+   "250 ml reduced-salt chicken stock",
+   "700 g chicken breast",
+   "300 g broccoli",
+   "300 g courgettes",
+   "200 g frozen shelled edamame",
+   "150 ml lite coconut milk",
+   "1 tbsp lime or lemon juice"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "curry-paste",
+    "name": "Curry paste",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp Thai red curry paste",
+    "g": 30.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp grated ginger",
+    "g": 4.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 250.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "250 ml reduced-salt chicken stock",
+    "g": 250.0
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast",
+    "g": 700.0
+   },
+   {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g broccoli",
+    "g": 300.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g courgettes",
+    "g": 300.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen shelled edamame",
+    "g": 200.0
+   },
+   {
+    "key": "coconut-milk",
+    "name": "Coconut milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 0.5,
+    "unit": "can",
+    "optional": false,
+    "raw": "150 ml lite coconut milk",
+    "g": 200.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lime or lemon juice",
+    "g": 20.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 410,
+   "protein": 51,
+   "carbs": 15,
+   "fat": 17,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen.",
+   "Reheat gently and stir well."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "pressure",
+  "title": "Instant Pot Tomato & Herb Chicken",
+  "servings": "4",
+  "time": "10 min prep + 30 min",
+  "intro": "A light Italian-style chicken stew with courgettes, mushrooms and cottage cheese.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "250 ml reduced-salt chicken stock"
+     },
+     {
+      "text": "700 g chicken breast"
+     },
+     {
+      "text": "250 g canned chopped tomatoes"
+     },
+     {
+      "text": "2 tsp mixed Italian herbs"
+     },
+     {
+      "text": "300 g courgettes, chopped"
+     },
+     {
+      "text": "200 g mushrooms, sliced"
+     },
+     {
+      "text": "100 g spinach"
+     },
+     {
+      "text": "250 g low-fat cottage cheese"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Sauté the garlic in the oil."
+     },
+     {
+      "text": "Pour in the stock and scrape the base clean."
+     },
+     {
+      "text": "Add the chicken, then the tomatoes and herbs on top. Don't stir the tomatoes into the base."
+     },
+     {
+      "text": "Pressure cook on High for 8 minutes, then a 5-minute natural release; release the rest carefully."
+     },
+     {
+      "text": "Check the chicken is cooked, then slice or shred it. Add the courgettes, mushrooms and spinach on Sauté for 5–7 minutes."
+     },
+     {
+      "text": "Turn off and stir through the cottage cheese."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen. For better texture, add the cottage cheese after reheating."
+     },
+     {
+      "text": "Swap: Chicken tenderloins, with a shorter pressure time."
+     },
+     {
+      "text": "Optional extra: 30 g red lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-IP_Tomato_Herb_Chicken",
+  "file": "LowCarb/IP_Tomato_Herb_Chicken.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Instant Pot",
+  "ingredients": [
+   "2 tsp olive oil",
+   "3 garlic cloves, crushed",
+   "250 ml reduced-salt chicken stock",
+   "700 g chicken breast",
+   "250 g canned chopped tomatoes",
+   "2 tsp mixed Italian herbs",
+   "300 g courgettes, chopped",
+   "200 g mushrooms, sliced",
+   "100 g spinach",
+   "250 g low-fat cottage cheese"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 250.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "250 ml reduced-salt chicken stock",
+    "g": 250.0
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken breast",
+    "g": 700.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 0.5,
+    "unit": "can",
+    "optional": false,
+    "raw": "250 g canned chopped tomatoes",
+    "g": 200.0
+   },
+   {
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp mixed Italian herbs",
+    "g": 5.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g courgettes, chopped",
+    "g": 300.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, sliced",
+    "g": 200.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g spinach",
+    "g": 100.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g low-fat cottage cheese",
+    "g": 250.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 320,
+   "protein": 52,
+   "carbs": 11,
+   "fat": 8,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen.",
+   "For better texture, add the cottage cheese after reheating."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Chicken, Spinach & Cottage Cheese Scramble",
+  "servings": "4",
+  "time": "5 min prep + 12 min",
+  "intro": "A filling breakfast-for-dinner with chicken, eggs, spinach and cottage cheese.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "250 g frozen spinach"
+     },
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "500 g chicken breast, finely diced"
+     },
+     {
+      "text": "150 g mushrooms, sliced"
+     },
+     {
+      "text": "6 eggs"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "Black pepper and smoked paprika"
+     },
+     {
+      "text": "300 g low-fat cottage cheese"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Microwave the spinach to thaw and squeeze out the water."
+     },
+     {
+      "text": "Heat the oil and cook the chicken through."
+     },
+     {
+      "text": "Add the mushrooms and spinach."
+     },
+     {
+      "text": "Beat the eggs with the garlic powder and seasoning, pour in and gently scramble."
+     },
+     {
+      "text": "Fold through the cottage cheese just before serving."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge; reheat thoroughly. Freezes for a month, but the texture suffers."
+     },
+     {
+      "text": "Swap: Leftover cooked chicken makes it even quicker. Lactose-free cottage cheese works."
+     },
+     {
+      "text": "Optional extra: 50 g raspberries on the side add about 3 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Chicken_Spinach_Cottage_Cheese_Scramble",
+  "file": "LowCarb/Chicken_Spinach_Cottage_Cheese_Scramble.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Quick (under 20 min)",
+  "ingredients": [
+   "250 g frozen spinach",
+   "2 tsp olive oil",
+   "500 g chicken breast, finely diced",
+   "150 g mushrooms, sliced",
+   "6 eggs",
+   "1 tsp garlic powder",
+   "Black pepper and smoked paprika",
+   "300 g low-fat cottage cheese"
+  ],
+  "shop": [
+   {
+    "key": "frozen-spinach",
+    "name": "Frozen spinach",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g frozen spinach",
+    "g": 250.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g chicken breast, finely diced",
+    "g": 500.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g mushrooms, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 6.0,
+    "unit": "",
+    "optional": false,
+    "raw": "6 eggs",
+    "g": 330.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Black pepper and smoked paprika"
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Black pepper and smoked paprika"
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g low-fat cottage cheese",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 370,
+   "protein": 51,
+   "carbs": 7,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge; reheat thoroughly.",
+   "Freezes for a month, but the texture suffers."
+  ],
+  "minutes": 17,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Garlic Chicken Tenderloins & Greens",
+  "servings": "4",
+  "time": "5 min prep + 12 min",
+  "intro": "A one-pan chicken dinner finished with lemon and pepper.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "400 g frozen broccoli"
+     },
+     {
+      "text": "250 g frozen shelled edamame"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "700 g chicken tenderloins"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp dried oregano"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "Black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Microwave the broccoli and edamame as the packets say."
+     },
+     {
+      "text": "Heat the oil in a large frying pan."
+     },
+     {
+      "text": "Cook the tenderloins for 8–12 minutes, turning, until cooked."
+     },
+     {
+      "text": "Add the garlic, vegetables, oregano and lemon juice and toss together. Season with pepper."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 2 months frozen."
+     },
+     {
+      "text": "Swap: Thinly sliced chicken breast or lean pork."
+     },
+     {
+      "text": "Optional extra: 30 g cooked quinoa a serve adds about 6 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Garlic_Chicken_Tenderloins_Greens",
+  "file": "LowCarb/Garlic_Chicken_Tenderloins_Greens.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Quick (under 20 min)",
+  "ingredients": [
+   "400 g frozen broccoli",
+   "250 g frozen shelled edamame",
+   "1 tbsp olive oil",
+   "700 g chicken tenderloins",
+   "3 garlic cloves, crushed",
+   "1 tsp dried oregano",
+   "2 tbsp lemon juice",
+   "Black pepper"
+  ],
+  "shop": [
+   {
+    "key": "frozen-broccoli-cauli",
+    "name": "Frozen broccoli & cauliflower",
+    "aisle": "Frozen",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g frozen broccoli",
+    "g": 400.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g frozen shelled edamame",
+    "g": 250.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g chicken tenderloins",
+    "g": 700.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried oregano",
+    "g": 2.5
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 51,
+   "carbs": 13,
+   "fat": 10,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 2 months frozen."
+  ],
+  "minutes": 17,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Japanese Pork & Mushroom Skillet",
+  "servings": "4",
+  "time": "5 min prep + 12 min",
+  "intro": "Thin-sliced lean pork with mushrooms, spinach and edamame in a quick soy-ginger sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "250 g frozen shelled edamame"
+     },
+     {
+      "text": "200 g frozen spinach"
+     },
+     {
+      "text": "2 tsp sesame oil"
+     },
+     {
+      "text": "700 g lean pork loin, thinly sliced"
+     },
+     {
+      "text": "250 g mushrooms, sliced"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp grated ginger"
+     },
+     {
+      "text": "2 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     },
+     {
+      "text": "Black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Microwave the edamame and spinach as the packets say."
+     },
+     {
+      "text": "Heat the sesame oil in a large frying pan and sear the pork in batches until cooked."
+     },
+     {
+      "text": "Add the mushrooms, garlic and ginger."
+     },
+     {
+      "text": "Return the pork with the vegetables, soy sauce and vinegar and toss until hot."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 2 months frozen."
+     },
+     {
+      "text": "Swap: Chicken tenderloins, turkey strips or discounted lean beef."
+     },
+     {
+      "text": "Optional extra: 30 g cooked black lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Japanese_Pork_Mushroom_Skillet",
+  "file": "LowCarb/Japanese_Pork_Mushroom_Skillet.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Quick (under 20 min)",
+  "ingredients": [
+   "250 g frozen shelled edamame",
+   "200 g frozen spinach",
+   "2 tsp sesame oil",
+   "700 g lean pork loin, thinly sliced",
+   "250 g mushrooms, sliced",
+   "2 garlic cloves, crushed",
+   "2 tsp grated ginger",
+   "2 tbsp reduced-salt soy sauce",
+   "1 tbsp rice vinegar",
+   "Black pepper"
+  ],
+  "shop": [
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g frozen shelled edamame",
+    "g": 250.0
+   },
+   {
+    "key": "frozen-spinach",
+    "name": "Frozen spinach",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen spinach",
+    "g": 200.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp sesame oil",
+    "g": 9.0
+   },
+   {
+    "key": "pork-loin",
+    "name": "Pork loin",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean pork loin, thinly sliced",
+    "g": 700.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g mushrooms, sliced",
+    "g": 250.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp grated ginger",
+    "g": 4.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp reduced-salt soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   }
+  ],
+  "tags": [
+   "pork"
+  ],
+  "nutrition": {
+   "kcal": 380,
+   "protein": 48,
+   "carbs": 11,
+   "fat": 16,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 2 months frozen."
+  ],
+  "minutes": 17,
+  "ahead": [],
+  "meat": "Pork loin",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Mexican Beef Lettuce Cups",
+  "servings": "4",
+  "time": "5 min prep + 12 min",
+  "intro": "Spiced mince in crisp lettuce leaves instead of tortillas.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tsp olive oil"
+     },
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "Chilli flakes"
+     },
+     {
+      "text": "300 g iceberg or cos lettuce"
+     },
+     {
+      "text": "150 g tomatoes, diced"
+     },
+     {
+      "text": "1½ avocados (about 150 g flesh), diced"
+     },
+     {
+      "text": "300 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "1 tbsp lemon or lime juice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Brown the mince in the oil until cooked through."
+     },
+     {
+      "text": "Add the spices and a splash of water."
+     },
+     {
+      "text": "Separate and wash the lettuce leaves."
+     },
+     {
+      "text": "Fill the lettuce cups with the mince, tomato, avocado, yoghurt and lime juice."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The mince keeps 4 days in the fridge or 3 months frozen. Keep the lettuce and avocado separate."
+     },
+     {
+      "text": "Swap: Chicken or turkey mince."
+     },
+     {
+      "text": "Optional extra: 30 g black beans a serve adds about 5 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Mexican_Beef_Lettuce_Cups",
+  "file": "LowCarb/Mexican_Beef_Lettuce_Cups.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Quick (under 20 min)",
+  "ingredients": [
+   "1 tsp olive oil",
+   "700 g lean beef mince",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "1 tsp garlic powder",
+   "Chilli flakes",
+   "300 g iceberg or cos lettuce",
+   "150 g tomatoes, diced",
+   "1½ avocados (about 150 g flesh), diced",
+   "300 g high-protein Greek yoghurt",
+   "1 tbsp lemon or lime juice"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp olive oil",
+    "g": 4.5
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Chilli flakes"
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g iceberg or cos lettuce",
+    "g": 300.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g tomatoes, diced",
+    "g": 150.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 1.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1½ avocados (about 150 g flesh), diced",
+    "g": 225.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g high-protein Greek yoghurt",
+    "g": 300.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon or lime juice",
+    "g": 20.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 540,
+   "protein": 45,
+   "carbs": 14,
+   "fat": 35,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The mince keeps 4 days in the fridge or 3 months frozen."
+  ],
+  "minutes": 17,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Rustic Chickpea & Rocket Salad with Mustard-Garlic Vinaigrette",
   "servings": "2",
   "time": "15 min",
@@ -38208,6 +45376,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Cajun Rice",
   "servings": "4",
   "time": "30 min",
@@ -38469,6 +45638,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Coconut Rice",
   "servings": "4",
   "time": "25 min",
@@ -38607,6 +45777,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Coriander Lime Rice",
   "servings": "4",
   "time": "25 min",
@@ -38758,6 +45929,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Egg Fried Rice",
   "servings": "4",
   "time": "15 min",
@@ -38967,6 +46139,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Garlic Butter Rice",
   "servings": "4",
   "time": "25 min",
@@ -39126,6 +46299,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Herbed Couscous",
   "servings": "4",
   "time": "10 min",
@@ -39304,6 +46478,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Lemon & Herb Quinoa",
   "servings": "4",
   "time": "25 min",
@@ -39496,6 +46671,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mexican Tomato Rice",
   "servings": "4",
   "time": "30 min",
@@ -39729,6 +46905,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Rice with Peas & Parmesan",
   "servings": "4",
   "time": "25 min",
@@ -39889,6 +47066,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Turmeric Rice with Peas",
   "servings": "4",
   "time": "25 min",
@@ -40086,6 +47264,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Asparagus with Capers and Parsley Mayonnaise",
   "servings": "2–3",
   "time": "45 min",
@@ -40256,7 +47435,8 @@
   "diet": [
    "freezes",
    "vegetarian",
-   "dairy-free"
+   "dairy-free",
+   "low-carb"
   ],
   "storage": [],
   "minutes": 45,
@@ -40265,6 +47445,7 @@
   "palmer": true
  },
  {
+  "method": null,
   "title": "Cauliflower Cheese",
   "servings": "4",
   "time": "35 min",
@@ -40453,6 +47634,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Crispy Smashed Potatoes",
   "servings": "4",
   "time": "10 min prep + 50 min",
@@ -40613,6 +47795,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Garlic Green Beans",
   "servings": "4",
   "time": "10 min",
@@ -40773,6 +47956,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Kumara Mash",
   "servings": "4",
   "time": "25 min",
@@ -40932,6 +48116,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Kumara Wedges with Aioli",
   "servings": "4",
   "time": "10 min prep + 30 min",
@@ -41107,6 +48292,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Roast Vegetables",
   "servings": "4",
   "time": "15 min prep + 45 min",
@@ -41319,6 +48505,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sesame Asian Greens",
   "servings": "4",
   "time": "10 min",
@@ -41506,6 +48693,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Banana Protein Pancakes",
   "servings": "3 (9 pancakes)",
   "time": "25 min",
@@ -41718,6 +48906,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Breakfast Burritos",
   "servings": "6",
   "time": "25 min",
@@ -41960,6 +49149,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Egg Muffins",
   "servings": "6 (12 muffins)",
   "time": "10 min prep + 20 min",
@@ -42141,7 +49331,8 @@
   },
   "diet": [
    "freezes",
-   "quick"
+   "quick",
+   "low-carb"
   ],
   "storage": [
    "Reheat: 60–90 seconds in the microwave."
@@ -42152,6 +49343,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Frittata Slices",
   "servings": "4 (8 slices)",
   "time": "35 min",
@@ -42368,7 +49560,8 @@
   },
   "diet": [
    "freezes",
-   "leftovers"
+   "leftovers",
+   "low-carb"
   ],
   "storage": [
    "Reheat: 60–90 seconds in the microwave or a few minutes in a dry frying pan."
@@ -42379,6 +49572,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "High-Protein Chia Pudding",
   "servings": "1 jar (make 5 for the week)",
   "time": "5 min (plus overnight in the fridge)",
@@ -42563,6 +49757,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Overnight Oats",
   "servings": "1 jar (make 5 for the week)",
   "time": "5 min (plus overnight in the fridge)",
@@ -42746,6 +49941,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Savoury Egg & Rice Bowl",
   "servings": "1",
   "time": "10 min",
@@ -42944,6 +50140,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Boiled Eggs & Crackers",
   "servings": "1",
   "time": "15 min",
@@ -43083,6 +50280,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cheese & Marmite Scrolls",
   "servings": "12 scrolls",
   "time": "20 min prep + 20 min",
@@ -43295,6 +50493,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cottage Cheese & Tomato Toast",
   "servings": "1",
   "time": "5 min",
@@ -43442,6 +50641,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Crunchy Spiced Roasted Chickpeas",
   "servings": "4",
   "time": "5 min prep + 35 min",
@@ -43624,6 +50824,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Devilled Eggs",
   "servings": "3 (4 halves each)",
   "time": "20 min",
@@ -43783,7 +50984,8 @@
   },
   "diet": [
    "vegetarian",
-   "quick"
+   "quick",
+   "low-carb"
   ],
   "storage": [
    "Keep in a covered container in the fridge for up to 2 days."
@@ -43794,6 +50996,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Edamame with Sea Salt",
   "servings": "1",
   "time": "5 min",
@@ -43911,6 +51114,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Greek Yoghurt & Berry Bowl",
   "servings": "1",
   "time": "2 min",
@@ -44032,6 +51236,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Homemade Hummus",
   "servings": "6 (about ¼ cup each)",
   "time": "10 min",
@@ -44220,6 +51425,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Homemade Protein Balls",
   "servings": "20",
   "time": "15 min (plus 20 min chilling)",
@@ -44389,6 +51595,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Hummus & Vegetable Sticks",
   "servings": "1",
   "time": "5 min",
@@ -44527,6 +51734,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Microwave Mug Omelette",
   "servings": "1",
   "time": "3 min",
@@ -44686,7 +51894,8 @@
   },
   "diet": [
    "quick",
-   "leftovers"
+   "leftovers",
+   "low-carb"
   ],
   "storage": [],
   "minutes": 3,
@@ -44695,6 +51904,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Oven Beef Jerky",
   "servings": "8 (about 25 g each)",
   "time": "15 min prep + marinating + 3–4 hr drying",
@@ -44896,7 +52106,8 @@
    "count": 8
   },
   "diet": [
-   "dairy-free"
+   "dairy-free",
+   "low-carb"
   ],
   "storage": [
    "Store in an airtight container in the fridge for up to 2 weeks."
@@ -44907,6 +52118,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Parmesan & Garlic Popcorn",
   "servings": "4",
   "time": "10 min",
@@ -45065,6 +52277,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Peanut Butter & Banana Rice Cakes",
   "servings": "1",
   "time": "2 min",
@@ -45184,6 +52397,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pork Mince Rice Paper Rolls",
   "servings": "4 (16 rolls)",
   "time": "30 min",
@@ -45479,6 +52693,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Tuna & Crackers",
   "servings": "1",
   "time": "5 min",
@@ -45655,6 +52870,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Tuna & Sweetcorn Fritters",
   "servings": "4 (12 fritters)",
   "time": "10 min prep + 15 min",
@@ -45884,6 +53100,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Tzatziki with Baked Pita Chips",
   "servings": "4",
   "time": "15 min",
@@ -46095,6 +53312,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Berry & Oat Power Shake",
   "servings": "1",
   "time": "–",
@@ -46247,6 +53465,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Classic Chocolate Peanut Butter Shake",
   "servings": "1",
   "time": "–",
@@ -46387,6 +53606,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Green Spinach & Banana Shake",
   "servings": "1",
   "time": "–",
@@ -46539,6 +53759,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mango & Coconut Tropical Shake",
   "servings": "1",
   "time": "–",
@@ -46667,6 +53888,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Vanilla Cinnamon Shake",
   "servings": "1",
   "time": "–",
@@ -46805,6 +54027,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Baked Cinnamon Apples",
   "servings": "2",
   "time": "10 min prep + 30 min",
@@ -46974,6 +54197,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Banana Nice Cream",
   "servings": "2",
   "time": "5 min",
@@ -47135,6 +54359,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chocolate Protein Mug Cake",
   "servings": "1",
   "time": "5 min",
@@ -47318,6 +54543,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chocolate Self-Saucing Pudding",
   "servings": "6",
   "time": "50 min",
@@ -47544,6 +54770,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Feijoa & Apple Crumble",
   "servings": "6",
   "time": "50 min",
@@ -47767,6 +54994,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Frozen Yoghurt Bark",
   "servings": "8",
   "time": "10 min (plus 3 hours freezing)",
@@ -47924,6 +55152,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "No-Bake Chocolate Oat Cookies",
   "servings": "18",
   "time": "15 min (plus 1–2 hours setting)",
@@ -48108,6 +55337,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Pavlova",
   "servings": "8",
   "time": "20 min + 1 hr 15 min baking + cooling",
@@ -48304,6 +55534,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Sticky Date Pudding",
   "servings": "8",
   "time": "1 hr",
@@ -48535,6 +55766,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Afghan Biscuits",
   "servings": "24 biscuits",
   "time": "45 min",
@@ -48760,6 +55992,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "ANZAC Biscuits",
   "servings": "18 biscuits",
   "time": "30 min",
@@ -48940,6 +56173,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Apple & Feijoa Crumble Muffins",
   "servings": "12",
   "time": "40 min",
@@ -49219,6 +56453,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Apple Cinnamon Muffins",
   "servings": "12",
   "time": "35 min",
@@ -49470,6 +56705,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Bacon, Corn & Cheddar Muffins",
   "servings": "12",
   "time": "35 min",
@@ -49672,6 +56908,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Banana Bread",
   "servings": "1 loaf (10 slices)",
   "time": "1 hr 15 min",
@@ -49874,6 +57111,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Banana Chocolate Chip Muffins",
   "servings": "12",
   "time": "30 min",
@@ -50080,6 +57318,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Blueberry Muffins",
   "servings": "12",
   "time": "35 min",
@@ -50296,6 +57535,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Caramelised Onion & Cheddar Scones",
   "servings": "10–12",
   "time": "50 min",
@@ -50516,6 +57756,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Carrot Cake Muffins with Cream Cheese Drizzle",
   "servings": "12",
   "time": "40 min",
@@ -50854,6 +58095,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cheese Scones",
   "servings": "12",
   "time": "25 min",
@@ -51044,6 +58286,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cheesy Garlic Pull-Apart Bread",
   "servings": "6",
   "time": "35 min",
@@ -51191,6 +58434,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chocolate Brownies",
   "servings": "16 pieces",
   "time": "45 min",
@@ -51390,6 +58634,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Chocolate Muffins",
   "servings": "12",
   "time": "40 min",
@@ -51607,6 +58852,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Corn Muffins",
   "servings": "12–15",
   "time": "25 min",
@@ -51778,6 +59024,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Courgette & Parmesan Muffins",
   "servings": "12",
   "time": "35 min",
@@ -51974,6 +59221,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Crunchy Lemon Poppyseed Muffins",
   "servings": "12",
   "time": "25 min",
@@ -52171,6 +59419,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Date Scones",
   "servings": "12",
   "time": "25 min",
@@ -52370,6 +59619,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Feijoa Muffins",
   "servings": "12",
   "time": "30 min",
@@ -52579,6 +59829,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Garlic Butter Naan (Yeasted)",
   "servings": "6",
   "time": "20 min + 1 hr rising",
@@ -52785,6 +60036,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Ginger Crunch",
   "servings": "24 pieces",
   "time": "40 min",
@@ -52993,6 +60245,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Ham & Cheese Breakfast Muffins",
   "servings": "12",
   "time": "30 min",
@@ -53190,6 +60443,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Harry’s Favourite Chocolate Cake",
   "servings": "10–12",
   "time": "1 hr 15 min",
@@ -53456,6 +60710,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Lemon Muffins",
   "servings": "12",
   "time": "30 min",
@@ -53665,6 +60920,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Louise Slice",
   "servings": "24 pieces",
   "time": "50 min",
@@ -53891,6 +61147,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "No-Knead Overnight Bread",
   "servings": "1 loaf",
   "time": "10 min + 12–18 hr rising + 45 min baking",
@@ -54015,6 +61272,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Passionfruit & White Chocolate Muffins",
   "servings": "12",
   "time": "35 min",
@@ -54263,6 +61521,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Raspberry & White Chocolate Muffins",
   "servings": "12",
   "time": "30 min",
@@ -54449,6 +61708,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Spinach & Feta Muffins",
   "servings": "12",
   "time": "25 min",
@@ -54668,6 +61928,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Yoghurt Naan Bread",
   "servings": "6",
   "time": "30 min",
@@ -54816,6 +62077,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Brioche",
   "servings": "1 loaf (one size)",
   "time": "3 hr 30 min in the machine",
@@ -55008,6 +62270,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cheese & Mustard Loaf",
   "servings": "1 loaf (L)",
   "time": "4 hr in the machine",
@@ -55206,6 +62469,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Date & Walnut Loaf",
   "servings": "1 loaf (L)",
   "time": "5 hr in the machine",
@@ -55410,6 +62674,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "French Loaf",
   "servings": "1 loaf (one size)",
   "time": "6 hr in the machine",
@@ -55544,6 +62809,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Garlic Herb Loaf",
   "servings": "1 loaf (L)",
   "time": "4 hr in the machine",
@@ -55728,6 +62994,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Half-and-Half Wholemeal Loaf",
   "servings": "1 loaf (L)",
   "time": "5 hr in the machine",
@@ -55901,6 +63168,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Kumara Bread",
   "servings": "1 loaf (L)",
   "time": "4 hr in the machine",
@@ -56077,6 +63345,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mexican Chilli Loaf",
   "servings": "1 loaf (L)",
   "time": "4 hr in the machine",
@@ -56303,6 +63572,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Mixed Grain Bread",
   "servings": "1 loaf (L)",
   "time": "5 hr in the machine",
@@ -56549,6 +63819,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Soft Sandwich Bread",
   "servings": "1 loaf (one size)",
   "time": "5 hr in the machine",
@@ -56708,6 +63979,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Spicy Fruit Loaf",
   "servings": "1 loaf (M)",
   "time": "4 hr in the machine",
@@ -56932,6 +64204,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "White Loaf",
   "servings": "1 loaf (L)",
   "time": "4 hr in the machine",
@@ -57091,6 +64364,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Bagels",
   "servings": "12–16 bagels",
   "time": "2 hr 20 min in the machine + 1 hr",
@@ -57282,6 +64556,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Bread Maker Pizza Dough",
   "servings": "6 small or 2 large pizzas",
   "time": "45 min in the machine + 30 min",
@@ -57475,6 +64750,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Bread Rolls",
   "servings": "12 rolls",
   "time": "2 hr 20 min in the machine + 1 hr",
@@ -57667,6 +64943,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Cinnamon Tea Ring",
   "servings": "1 large ring (10–12 slices)",
   "time": "2 hr 20 min in the machine + 1 hr",
@@ -57909,6 +65186,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Focaccia",
   "servings": "1 large focaccia (8 pieces)",
   "time": "45 min in the machine + 1 hr",
@@ -58118,6 +65396,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Hot Cross Buns",
   "servings": "10–12 buns",
   "time": "2 hr 20 min in the machine + 1 hr",
@@ -58408,6 +65687,7 @@
   "palmer": false
  },
  {
+  "method": null,
   "title": "Banana Yoghurt Tea Bread",
   "servings": "1 loaf",
   "time": "15 min prep + 55 min in the machine",
