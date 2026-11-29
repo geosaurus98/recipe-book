@@ -433,8 +433,9 @@ async function main() {
   test("plan my week", () => {
     const res = run(`(() => { const p = planWeek({ budget: 200, protein: 20, share: true }); return p && { ids: p.rs.map(r => r.id), fits: p.fits, cost: p.cost, low: p.low }; })()`);
     check("plan found", res && res.fits, res);
-    eq("one per slot, right chapters", res.ids.map(id => run(`BY_ID[${JSON.stringify(id)}].chapter`)), ["slow", "pressure", res.ids[2] && run(`BY_ID[${JSON.stringify(res.ids[2])}].chapter`)]);
-    check("quick slot is stovetop or oven", ["stovetop", "oven"].includes(run(`BY_ID[${JSON.stringify(res.ids[2])}].chapter`)));
+    const methods = res.ids.map(id => run(`methodOf(BY_ID[${JSON.stringify(id)}])`));
+    eq("one per slot, right methods", methods.slice(0, 2), ["slow", "pressure"]);
+    check("quick slot is stovetop or oven", ["stovetop", "oven"].includes(methods[2]), methods);
     check("protein target met", res.low >= 20);
     check("impossible budget says so", run(`planWeek({ budget: 1, protein: 20, share: true }).fits`) === false);
     click(document.querySelector('[data-tab="week"]'));
