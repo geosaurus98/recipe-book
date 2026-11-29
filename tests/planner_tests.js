@@ -28,6 +28,7 @@ async function gpMain() {
     const vis = run("visibleRecipes().map(r => [r.id, r.chapter, r.palmer])");
     check("fewer recipes than George", vis.length > 40 && vis.length < run("RECIPES.length"), vis.length);
     check("no slow cooker or Instant Pot", vis.every(([, ch, pal]) => pal || !["slow", "pressure"].includes(ch)));
+    check("no Low Carb chapter for GP", vis.every(([, ch]) => ch !== "lowcarb"));
     eq("all of GP's book included", vis.filter(v => v[2]).length, run("RECIPES.filter(r => r.palmer).length"));
     const buttery = run(`visibleRecipes().find(r => dairySwaps(r).some(x => x.key === "butter")).id`);
     run(`ui.open = ${JSON.stringify(buttery)}; renderSheet();`);
@@ -492,6 +493,28 @@ async function main() {
     check("draft started from the idea", /curry/i.test($("#cf-title").value));
     click($('[data-act="close"]'));
     click($('[data-act="ideas-toggle"]'));
+  });
+
+  test("low carb", () => {
+    const lc = run(`RECIPES.filter(r => r.chapter === "lowcarb").map(r => [r.id, methodOf(r), r.diet.includes("low-carb")])`);
+    eq("30 low-carb recipes", lc.length, 30);
+    check("all tagged low carb", lc.every(x => x[2]));
+    check("cooking methods read", lc.every(x => ["stovetop", "oven", "slow", "pressure"].includes(x[1])), lc.filter(x => !["stovetop", "oven", "slow", "pressure"].includes(x[1])));
+    const sc = lc.find(x => x[1] === "slow")[0];
+    eq("low-carb slow cooker goes in the slow cooker slot", run(`slotFor(BY_ID[${JSON.stringify(sc)}])`), "slow");
+    check("has a cooking time", run(`cookMinutes(BY_ID[${JSON.stringify(sc)}])`) > 200);
+    run("commit(s => { s.prefs = Object.assign({}, s.prefs, { lowCarb: true }); })");
+    for (const key of ["slow", "pressure", "quick"]) {
+      const picks = run(`(() => { const out = []; for (let i = 0; i < 15; i++) out.push(pickRandom(${JSON.stringify(key)})); return out.filter(Boolean); })()`);
+      check(`low-carb mode picks low carb for ${key}`, picks.length && picks.every(id => run(`isLowCarb(BY_ID[${JSON.stringify(id)}])`)), picks);
+    }
+    check("plan my week stays low carb", run("planWeek({ budget: 200, protein: 20, share: false }).rs.every(isLowCarb)"));
+    run("commit(s => { s.prefs = Object.assign({}, s.prefs, { lowCarb: undefined }); })");
+    click(document.querySelector('[data-tab="recipes"]'));
+    click($('[data-act="diet"][data-v="low-carb"]'));
+    check("low carb filter", run("filteredRecipes().length") >= 30 && run("filteredRecipes().every(isLowCarb)"));
+    click($('[data-act="diet"][data-v="low-carb"]'));
+    click(document.querySelector('[data-tab="week"]'));
   });
 
   test("profile", () => {

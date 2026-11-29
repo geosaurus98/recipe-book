@@ -31,6 +31,7 @@ CHAPTER_KEYS = {
     "Desserts": "desserts",
     "Baking & Breads": "baking",
     "Bread Maker": "breadmaker",
+    "Low Carb": "lowcarb",
 }
 
 # ─── LaTeX → plain text ─────────────────────────────────────────────────────
@@ -248,6 +249,8 @@ def parse_recipe(path):
     return {
         "texTitle": title,
         "tagOverrides": overrides,
+        # "% method: slow" says how a recipe outside the method chapters (e.g. Low Carb) is cooked.
+        "method": (re.findall(r"^\s*%\s*method:\s*(\w+)", raw, re.M | re.I) or [None])[0],
         "bookNutrition": book and [float(x) for x in book.groups()],
         "title": tex(title),
         "servings": tex(servings),
@@ -358,8 +361,9 @@ def tags(recipe):
 
 DIET_LABELS = {
     "freezes": "Freezer-friendly", "vegetarian": "Vegetarian", "dairy-free": "Dairy-free",
-    "quick": "Under 30 min", "leftovers": "Uses leftovers",
+    "quick": "Under 30 min", "leftovers": "Uses leftovers", "low-carb": "Low carb",
 }
+LOW_CARB = 15  # g carbs a serve or less
 NOT_VEGETARIAN = {"chicken-stock", "beef-stock", "fish-sauce", "oyster-sauce", "tuna", "prawns"}
 DAIRY = {"milk", "cream", "sour-cream", "cream-cheese", "cottage-cheese", "greek-yoghurt", "yoghurt",
          "butter", "cheese", "mozzarella", "parmesan", "feta", "halloumi", "ricotta", "milk-powder",
@@ -414,6 +418,13 @@ def diet_tags(recipe, overrides):
     mins = minutes(recipe["time"])
     if mins is not None and mins <= 30:
         found.add("quick")
+    # Low carb: the Low Carb chapter, or 15 g carbs or less a serve with carbs giving no
+    # more than a quarter of the calories (so a small biscuit doesn't count).
+    n = recipe.get("nutrition")
+    if recipe.get("chapter") == "lowcarb" or (
+            n and n["per"] == "serving" and n["carbs"] <= LOW_CARB and n["carbs"] * 4 <= n["kcal"] * 0.25
+            and recipe.get("chapter") not in ("baking", "breadmaker", "desserts")):
+        found.add("low-carb")
     if not NO_FREEZE.search(text) and (SAYS_FREEZES.search(text) or FREEZES_TITLE.search(recipe["title"])):
         found.add("freezes")
     if any(LEFTOVERS.search(s["raw"]) and not re.search(r"serve|serving", s["raw"], re.I) for s in needed):
