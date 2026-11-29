@@ -48694,6 +48694,190 @@
  },
  {
   "method": null,
+  "title": "Bacon & Egg Breakfast Plate (No Toast)",
+  "servings": "4",
+  "time": "20 min",
+  "intro": "The full cooked breakfast without the toast: lean bacon, eggs, mushrooms, tomatoes and greens.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "200 g lean shoulder bacon"
+     },
+     {
+      "text": "1 tsp oil"
+     },
+     {
+      "text": "250 g mushrooms, thickly sliced"
+     },
+     {
+      "text": "4 tomatoes, halved"
+     },
+     {
+      "text": "120 g baby spinach"
+     },
+     {
+      "text": "8 eggs"
+     },
+     {
+      "text": "Salt and pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Cook the bacon in a large frying pan over medium-high heat until crisp. Set aside and keep warm."
+     },
+     {
+      "text": "Add the oil and cook the mushrooms and tomatoes, cut side down, for 5 minutes until golden."
+     },
+     {
+      "text": "Push to one side and wilt the spinach."
+     },
+     {
+      "text": "Fry the eggs to your liking (in batches if needed)."
+     },
+     {
+      "text": "Divide everything between four plates and season."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Shoulder bacon is leaner than streaky. For less saturated fat, swap half the bacon for lean ham."
+     },
+     {
+      "text": "Add half an avocado each for extra healthy fats."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Bacon_Egg_Breakfast_Plate",
+  "file": "Breakfast/Bacon_Egg_Breakfast_Plate.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "200 g lean shoulder bacon",
+   "1 tsp oil",
+   "250 g mushrooms, thickly sliced",
+   "4 tomatoes, halved",
+   "120 g baby spinach",
+   "8 eggs",
+   "Salt and pepper"
+  ],
+  "shop": [
+   {
+    "key": "bacon",
+    "name": "Bacon",
+    "aisle": "Meat & fish",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g lean shoulder bacon",
+    "g": 200.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp oil",
+    "g": 4.5
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g mushrooms, thickly sliced",
+    "g": 250.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 tomatoes, halved",
+    "g": 480.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 120.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "120 g baby spinach",
+    "g": 120.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 eggs",
+    "g": 440.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   }
+  ],
+  "tags": [
+   "pork"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 25,
+   "carbs": 9,
+   "fat": 24,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [],
+  "minutes": 20,
+  "ahead": [],
+  "meat": "Bacon",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Banana Protein Pancakes",
   "servings": "3 (9 pancakes)",
   "time": "25 min",
@@ -48903,6 +49087,245 @@
   "minutes": 25,
   "ahead": [],
   "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Beef Mince & Egg Breakfast Skillet",
+  "servings": "4",
+  "time": "10 min prep + 20 min",
+  "intro": "Spiced beef mince with spinach and tomatoes, with eggs baked into the top. High protein and keeps you full all morning.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tsp oil"
+     },
+     {
+      "text": "500 g lean beef mince"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "1 tsp smoked paprika"
+     },
+     {
+      "text": "1 can (400 g) chopped tomatoes"
+     },
+     {
+      "text": "120 g baby spinach"
+     },
+     {
+      "text": "Salt and pepper"
+     },
+     {
+      "text": "4 eggs"
+     },
+     {
+      "text": "Chopped parsley, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oil in a large ovenproof frying pan over medium-high heat. Cook the mince and onion for 6–8 minutes, breaking up the mince, until browned."
+     },
+     {
+      "text": "Add the garlic and spices for 1 minute, then the tomatoes. Simmer for 5 minutes, then stir in the spinach until wilted. Season."
+     },
+     {
+      "text": "Make four hollows and crack in the eggs. Cover and cook for 4–6 minutes until the whites are set (or bake at 200 °C for 8 minutes)."
+     },
+     {
+      "text": "Scatter with parsley."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The mince keeps 4 days in the fridge; reheat and cook fresh eggs on top."
+     },
+     {
+      "text": "Pork or chicken mince works too."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Mince_Egg_Breakfast_Skillet",
+  "file": "Breakfast/Mince_Egg_Breakfast_Skillet.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "1 tsp oil",
+   "500 g lean beef mince",
+   "1 onion, diced",
+   "2 garlic cloves, crushed",
+   "1 tsp ground cumin",
+   "1 tsp smoked paprika",
+   "1 can (400 g) chopped tomatoes",
+   "120 g baby spinach",
+   "Salt and pepper",
+   "4 eggs",
+   "Chopped parsley, to serve"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp oil",
+    "g": 4.5
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g lean beef mince",
+    "g": 500.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp smoked paprika",
+    "g": 2.5
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 120.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "120 g baby spinach",
+    "g": 120.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs",
+    "g": 220.0
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chopped parsley, to serve"
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 380,
+   "protein": 34,
+   "carbs": 10,
+   "fat": 22,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The mince keeps 4 days in the fridge; reheat and cook fresh eggs on top."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Beef mince",
   "palmer": false
  },
  {
@@ -49146,6 +49569,615 @@
   "minutes": 25,
   "ahead": [],
   "meat": "Sausages",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Chicken & Cauliflower Breakfast Hash",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "A breakfast hash with crispy cauliflower instead of potatoes, leftover chicken, capsicum and fried eggs on top.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g cauliflower, cut into small pieces"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "1 capsicum, diced"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp smoked paprika"
+     },
+     {
+      "text": "300 g cooked chicken, shredded or diced"
+     },
+     {
+      "text": "Salt and pepper"
+     },
+     {
+      "text": "4 eggs"
+     },
+     {
+      "text": "Spring onions, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Microwave the cauliflower with a splash of water for 4 minutes to soften, then drain."
+     },
+     {
+      "text": "Heat the oil in a large frying pan over medium-high heat. Cook the onion and capsicum for 3 minutes."
+     },
+     {
+      "text": "Add the cauliflower and cook for 6–8 minutes, pressing it down, until golden in places. Stir in the garlic, paprika and chicken until hot. Season."
+     },
+     {
+      "text": "Make four hollows, crack in the eggs, cover and cook for 3–4 minutes until the whites are set."
+     },
+     {
+      "text": "Scatter with spring onions."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Leftover roast chicken or shredded slow cooker chicken is perfect."
+     },
+     {
+      "text": "The hash (without eggs) keeps 3 days in the fridge; fry fresh eggs to serve."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Chicken_Cauliflower_Breakfast_Hash",
+  "file": "Breakfast/Chicken_Cauliflower_Breakfast_Hash.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "500 g cauliflower, cut into small pieces",
+   "1 tbsp olive oil",
+   "1 onion, diced",
+   "1 capsicum, diced",
+   "2 garlic cloves, crushed",
+   "1 tsp smoked paprika",
+   "300 g cooked chicken, shredded or diced",
+   "Salt and pepper",
+   "4 eggs",
+   "Spring onions, to serve"
+  ],
+  "shop": [
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g cauliflower, cut into small pieces",
+    "g": 500.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 capsicum, diced",
+    "g": 160.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp smoked paprika",
+    "g": 2.5
+   },
+   {
+    "key": "chicken",
+    "name": "Chicken",
+    "aisle": "Meat & fish",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cooked chicken, shredded or diced",
+    "g": 300.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs",
+    "g": 220.0
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Spring onions, to serve"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 270,
+   "protein": 26,
+   "carbs": 14,
+   "fat": 13,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "leftovers",
+   "low-carb"
+  ],
+  "storage": [
+   "The hash (without eggs) keeps 3 days in the fridge; fry fresh eggs to serve."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Chicken",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Cottage Cheese Protein Pancakes",
+  "servings": "4 (12 pancakes)",
+  "time": "10 min prep + 15 min",
+  "intro": "Soft, fluffy pancakes made mostly from cottage cheese and eggs, with only a little oat flour.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "400 g low-fat cottage cheese"
+     },
+     {
+      "text": "6 eggs"
+     },
+     {
+      "text": "¼ cup rolled oats, blended to a flour"
+     },
+     {
+      "text": "1 tsp baking powder"
+     },
+     {
+      "text": "1 tsp cinnamon"
+     },
+     {
+      "text": "1 tsp vanilla essence"
+     },
+     {
+      "text": "Oil spray"
+     },
+     {
+      "group": "To serve"
+     },
+     {
+      "text": "200 g raspberries or strawberries"
+     },
+     {
+      "text": "Greek yoghurt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Blend the cottage cheese, eggs, oat flour, baking powder, cinnamon and vanilla until smooth. Rest for 5 minutes."
+     },
+     {
+      "text": "Heat a non-stick pan over medium-low heat and spray with oil. Pour in about ¼ cup batter per pancake."
+     },
+     {
+      "text": "Cook for 2–3 minutes until bubbles form and the edges set, then flip and cook 1–2 minutes more."
+     },
+     {
+      "text": "Serve with berries and a spoonful of yoghurt."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keep the heat low: these brown quickly."
+     },
+     {
+      "text": "Freeze cooked pancakes with baking paper between them; reheat in the toaster."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Cottage_Cheese_Protein_Pancakes",
+  "file": "Breakfast/Cottage_Cheese_Protein_Pancakes.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "400 g low-fat cottage cheese",
+   "6 eggs",
+   "¼ cup rolled oats, blended to a flour",
+   "1 tsp baking powder",
+   "1 tsp cinnamon",
+   "1 tsp vanilla essence",
+   "Oil spray",
+   "200 g raspberries or strawberries",
+   "Greek yoghurt"
+  ],
+  "shop": [
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g low-fat cottage cheese",
+    "g": 400.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 6.0,
+    "unit": "",
+    "optional": false,
+    "raw": "6 eggs",
+    "g": 330.0
+   },
+   {
+    "key": "oats",
+    "name": "Rolled oats",
+    "aisle": "Pasta, rice & grains",
+    "qty": 0.25,
+    "unit": "cup",
+    "optional": false,
+    "raw": "¼ cup rolled oats, blended to a flour",
+    "g": 22.5
+   },
+   {
+    "key": "baking-powder",
+    "name": "Baking powder",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp baking powder",
+    "g": 5.0
+   },
+   {
+    "key": "cinnamon",
+    "name": "Ground cinnamon",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp cinnamon",
+    "g": 2.5
+   },
+   {
+    "key": "vanilla",
+    "name": "Vanilla essence",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp vanilla essence",
+    "g": 5.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Oil spray"
+   },
+   {
+    "key": "berries",
+    "name": "Berries",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g raspberries or strawberries",
+    "g": 200.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Greek yoghurt"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 260,
+   "protein": 24,
+   "carbs": 13,
+   "fat": 12,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Freeze cooked pancakes with baking paper between them; reheat in the toaster."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Cottage Cheese Scrambled Eggs",
+  "servings": "4",
+  "time": "10 min",
+  "intro": "Extra-creamy scrambled eggs with cottage cheese stirred through for more protein, with spinach and tomatoes on the side.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "10 eggs"
+     },
+     {
+      "text": "300 g low-fat cottage cheese"
+     },
+     {
+      "text": "Salt and pepper"
+     },
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "120 g baby spinach"
+     },
+     {
+      "text": "250 g cherry tomatoes, halved"
+     },
+     {
+      "text": "Chives, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Whisk the eggs with salt and pepper, then stir in the cottage cheese."
+     },
+     {
+      "text": "Heat half the oil in a frying pan and wilt the spinach with the tomatoes for 2 minutes. Set aside."
+     },
+     {
+      "text": "Add the rest of the oil, turn the heat to medium-low, and pour in the eggs. Stir gently with a spatula until just set and creamy, about 3–4 minutes."
+     },
+     {
+      "text": "Serve with the spinach and tomatoes, topped with chives."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Take the eggs off the heat while they're still a little runny; they keep cooking."
+     },
+     {
+      "text": "Add diced ham or leftover chicken for even more protein."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Cottage_Cheese_Scrambled_Eggs",
+  "file": "Breakfast/Cottage_Cheese_Scrambled_Eggs.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "10 eggs",
+   "300 g low-fat cottage cheese",
+   "Salt and pepper",
+   "2 tsp olive oil",
+   "120 g baby spinach",
+   "250 g cherry tomatoes, halved",
+   "Chives, to serve"
+  ],
+  "shop": [
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 10.0,
+    "unit": "",
+    "optional": false,
+    "raw": "10 eggs",
+    "g": 550.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g low-fat cottage cheese",
+    "g": 300.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 120.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "120 g baby spinach",
+    "g": 120.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cherry tomatoes, halved",
+    "g": 250.0
+   },
+   {
+    "key": "chives",
+    "name": "Chives",
+    "aisle": null,
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chives, to serve"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 300,
+   "protein": 28,
+   "carbs": 7,
+   "fat": 18,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [],
+  "minutes": 10,
+  "ahead": [],
+  "meat": null,
   "palmer": false
  },
  {
@@ -49569,6 +50601,181 @@
   "minutes": 35,
   "ahead": [],
   "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Greek Yoghurt Protein Bowl",
+  "servings": "4",
+  "time": "5 min",
+  "intro": "Thick high-protein yoghurt with berries, nuts and seeds. No cooking, and quick to pack the night before.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g plain high-protein Greek yoghurt"
+     },
+     {
+      "text": "200 g frozen mixed berries or raspberries"
+     },
+     {
+      "text": "40 g almonds or walnuts, roughly chopped"
+     },
+     {
+      "text": "2 tbsp chia seeds"
+     },
+     {
+      "text": "2 tbsp pumpkin seeds"
+     },
+     {
+      "text": "1 tsp cinnamon"
+     },
+     {
+      "text": "1 tsp vanilla essence (optional)"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Stir the cinnamon and vanilla, if using, into the yoghurt."
+     },
+     {
+      "text": "Divide between four bowls or containers."
+     },
+     {
+      "text": "Top with the berries, nuts and seeds. Thawed berries make their own syrup overnight."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge; add the nuts on the day so they stay crunchy."
+     },
+     {
+      "text": "Raspberries have the fewest carbs of the berries."
+     },
+     {
+      "text": "Lactose-free high-protein yoghurt works the same."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Greek_Yoghurt_Protein_Bowl",
+  "file": "Breakfast/Greek_Yoghurt_Protein_Bowl.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "800 g plain high-protein Greek yoghurt",
+   "200 g frozen mixed berries or raspberries",
+   "40 g almonds or walnuts, roughly chopped",
+   "2 tbsp chia seeds",
+   "2 tbsp pumpkin seeds",
+   "1 tsp cinnamon",
+   "1 tsp vanilla essence (optional)"
+  ],
+  "shop": [
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g plain high-protein Greek yoghurt",
+    "g": 800.0
+   },
+   {
+    "key": "berries",
+    "name": "Berries",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen mixed berries or raspberries",
+    "g": 200.0
+   },
+   {
+    "key": "almonds",
+    "name": "Almonds",
+    "aisle": "Pantry: check first",
+    "qty": 40.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "40 g almonds or walnuts, roughly chopped",
+    "g": 40.0
+   },
+   {
+    "key": "chia",
+    "name": "Chia seeds",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp chia seeds",
+    "g": 24.0
+   },
+   {
+    "key": "seeds",
+    "name": "Seeds (linseed, sunflower)",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp pumpkin seeds",
+    "g": 18.0
+   },
+   {
+    "key": "cinnamon",
+    "name": "Ground cinnamon",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp cinnamon",
+    "g": 2.5
+   },
+   {
+    "key": "vanilla",
+    "name": "Vanilla essence",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": true,
+    "raw": "1 tsp vanilla essence (optional)",
+    "g": 5.0
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 23,
+   "carbs": 19,
+   "fat": 19,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge; add the nuts on the day so they stay crunchy."
+  ],
+  "minutes": 5,
+  "ahead": [
+   "Thawed berries make their own syrup overnight."
+  ],
+  "meat": null,
   "palmer": false
  },
  {
@@ -50137,6 +51344,818 @@
   "minutes": 10,
   "ahead": [],
   "meat": "Ham",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Shakshuka",
+  "servings": "4",
+  "time": "10 min prep + 20 min",
+  "intro": "Eggs gently poached in a spiced tomato and capsicum sauce. Great for a weekend brunch.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "2 capsicums, sliced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "½ tsp chilli flakes"
+     },
+     {
+      "text": "2 cans (400 g) chopped tomatoes"
+     },
+     {
+      "text": "Salt and pepper"
+     },
+     {
+      "text": "8 eggs"
+     },
+     {
+      "text": "50 g feta, crumbled"
+     },
+     {
+      "text": "Coriander or parsley, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oil in a large frying pan with a lid over medium heat. Cook the onion and capsicum for 6–8 minutes until soft."
+     },
+     {
+      "text": "Add the garlic and spices for 1 minute, then the tomatoes. Simmer for 8–10 minutes until thickened. Season."
+     },
+     {
+      "text": "Make 8 hollows and crack in the eggs. Cover and cook gently for 5–8 minutes, until the whites are set but the yolks still soft."
+     },
+     {
+      "text": "Scatter with feta and herbs and serve from the pan."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The sauce keeps 4 days in the fridge or 3 months frozen; reheat and add fresh eggs."
+     },
+     {
+      "text": "Dairy-free: leave off the feta."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Shakshuka",
+  "file": "Breakfast/Shakshuka.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "1 tbsp olive oil",
+   "1 onion, diced",
+   "2 capsicums, sliced",
+   "3 garlic cloves, crushed",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "½ tsp chilli flakes",
+   "2 cans (400 g) chopped tomatoes",
+   "Salt and pepper",
+   "8 eggs",
+   "50 g feta, crumbled",
+   "Coriander or parsley, to serve"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 capsicums, sliced",
+    "g": 320.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli flakes",
+    "g": 1.2
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "2 cans (400 g) chopped tomatoes",
+    "g": 800.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 eggs",
+    "g": 440.0
+   },
+   {
+    "key": "feta",
+    "name": "Feta",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 50.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "50 g feta, crumbled",
+    "g": 50.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander or parsley, to serve"
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander or parsley, to serve"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 310,
+   "protein": 20,
+   "carbs": 19,
+   "fat": 18,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The sauce keeps 4 days in the fridge or 3 months frozen; reheat and add fresh eggs."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Smoked Salmon, Avocado & Egg Plate",
+  "servings": "4",
+  "time": "15 min",
+  "intro": "Hot-smoked salmon, soft-boiled eggs, avocado and cucumber with a lemony cottage cheese. A no-toast brunch plate.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "8 eggs"
+     },
+     {
+      "text": "200 g hot-smoked salmon, flaked"
+     },
+     {
+      "text": "2 avocados, sliced"
+     },
+     {
+      "text": "1 telegraph cucumber, sliced"
+     },
+     {
+      "text": "200 g low-fat cottage cheese"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "Black pepper and dill"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Lower the eggs into boiling water and cook for 6–7 minutes for soft yolks, then cool in cold water and peel."
+     },
+     {
+      "text": "Mix the cottage cheese with the lemon juice and pepper."
+     },
+     {
+      "text": "Divide the salmon, avocado, cucumber, halved eggs and cottage cheese between four plates."
+     },
+     {
+      "text": "Finish with dill and more pepper."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Canned salmon or tuna is a cheaper swap."
+     },
+     {
+      "text": "Peeled boiled eggs keep 3 days in the fridge."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Smoked_Salmon_Avocado_Egg_Plate",
+  "file": "Breakfast/Smoked_Salmon_Avocado_Egg_Plate.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "8 eggs",
+   "200 g hot-smoked salmon, flaked",
+   "2 avocados, sliced",
+   "1 telegraph cucumber, sliced",
+   "200 g low-fat cottage cheese",
+   "1 tbsp lemon juice",
+   "Black pepper and dill"
+  ],
+  "shop": [
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 eggs",
+    "g": 440.0
+   },
+   {
+    "key": "salmon",
+    "name": "Salmon",
+    "aisle": "Meat & fish",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g hot-smoked salmon, flaked",
+    "g": 200.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 avocados, sliced",
+    "g": 300.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 telegraph cucumber, sliced",
+    "g": 300.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g low-fat cottage cheese",
+    "g": 200.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper and dill"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 430,
+   "protein": 32,
+   "carbs": 13,
+   "fat": 30,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Peeled boiled eggs keep 3 days in the fridge."
+  ],
+  "minutes": 15,
+  "ahead": [],
+  "meat": "Salmon",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Spinach, Mushroom & Feta Omelette",
+  "servings": "4",
+  "time": "20 min",
+  "intro": "A classic filled omelette: soft eggs folded over garlicky mushrooms, spinach and salty feta. Make one at a time.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 tsp olive oil"
+     },
+     {
+      "text": "250 g mushrooms, sliced"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     },
+     {
+      "text": "120 g baby spinach"
+     },
+     {
+      "text": "10 eggs"
+     },
+     {
+      "text": "Salt and pepper"
+     },
+     {
+      "text": "80 g feta, crumbled"
+     },
+     {
+      "text": "Chives or spring onion, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat half the oil in a non-stick frying pan over medium-high heat. Cook the mushrooms for 4–5 minutes until golden, add the garlic and spinach and stir until wilted. Tip into a bowl."
+     },
+     {
+      "text": "Beat the eggs with salt and pepper."
+     },
+     {
+      "text": "Heat a little of the remaining oil over medium heat. Pour in a quarter of the eggs and swirl. Pull the cooked edges into the middle as it sets, about 1–2 minutes."
+     },
+     {
+      "text": "When almost set, spoon a quarter of the filling and feta over one half, fold over and slide onto a plate."
+     },
+     {
+      "text": "Repeat to make four. Scatter with chives."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Swap the feta for grated tasty cheese, or ham for more protein."
+     },
+     {
+      "text": "Leftover filling keeps 2 days in the fridge."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Spinach_Mushroom_Feta_Omelette",
+  "file": "Breakfast/Spinach_Mushroom_Feta_Omelette.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "2 tsp olive oil",
+   "250 g mushrooms, sliced",
+   "1 garlic clove, crushed",
+   "120 g baby spinach",
+   "10 eggs",
+   "Salt and pepper",
+   "80 g feta, crumbled",
+   "Chives or spring onion, to serve"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp olive oil",
+    "g": 9.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g mushrooms, sliced",
+    "g": 250.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 120.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "120 g baby spinach",
+    "g": 120.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 10.0,
+    "unit": "",
+    "optional": false,
+    "raw": "10 eggs",
+    "g": 550.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "feta",
+    "name": "Feta",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 80.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "80 g feta, crumbled",
+    "g": 80.0
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chives or spring onion, to serve"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 290,
+   "protein": 23,
+   "carbs": 5,
+   "fat": 20,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Leftover filling keeps 2 days in the fridge."
+  ],
+  "minutes": 20,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Turkish Eggs",
+  "servings": "4",
+  "time": "15 min",
+  "intro": "Poached eggs on cool garlic yoghurt with a warm paprika and chilli oil.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g plain high-protein Greek yoghurt"
+     },
+     {
+      "text": "1 garlic clove, finely grated"
+     },
+     {
+      "text": "Pinch of salt"
+     },
+     {
+      "text": "8 eggs"
+     },
+     {
+      "text": "2 tbsp olive oil"
+     },
+     {
+      "text": "1 tsp paprika"
+     },
+     {
+      "text": "½ tsp chilli flakes"
+     },
+     {
+      "text": "Dill or parsley, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix the yoghurt, garlic and salt and spread over four plates. Let it come to room temperature."
+     },
+     {
+      "text": "Bring a deep pan of water to a gentle simmer. Poach the eggs in batches for 3 minutes, then lift out with a slotted spoon."
+     },
+     {
+      "text": "Warm the oil in a small pan with the paprika and chilli for 30 seconds."
+     },
+     {
+      "text": "Sit two eggs on each plate of yoghurt, spoon over the spiced oil and scatter with herbs."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "A splash of vinegar in the water helps the eggs hold together."
+     },
+     {
+      "text": "Traditionally made with butter; olive oil keeps it lighter."
+     }
+    ]
+   }
+  ],
+  "id": "Breakfast-Turkish_Eggs",
+  "file": "Breakfast/Turkish_Eggs.tex",
+  "chapter": "breakfast",
+  "chapterName": "Breakfast",
+  "group": null,
+  "ingredients": [
+   "500 g plain high-protein Greek yoghurt",
+   "1 garlic clove, finely grated",
+   "Pinch of salt",
+   "8 eggs",
+   "2 tbsp olive oil",
+   "1 tsp paprika",
+   "½ tsp chilli flakes",
+   "Dill or parsley, to serve"
+  ],
+  "shop": [
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g plain high-protein Greek yoghurt",
+    "g": 500.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, finely grated",
+    "g": 5.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Pinch of salt"
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 eggs",
+    "g": 440.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp olive oil",
+    "g": 27.0
+   },
+   {
+    "key": "paprika",
+    "name": "Paprika",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp paprika",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli flakes",
+    "g": 1.2
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Dill or parsley, to serve"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 25,
+   "carbs": 7,
+   "fat": 24,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [],
+  "minutes": 15,
+  "ahead": [],
+  "meat": null,
   "palmer": false
  },
  {
