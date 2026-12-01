@@ -158,6 +158,13 @@ the arrow keys. Steps that mention a time get a one-tap timer that beeps and
 vibrates, and the screen stays on while cooking mode is open (on browsers that
 support it). Timers stop if the app is closed.
 
+### Copy a recipe
+
+**Copy recipe** on any recipe copies it as plain text, ready to paste into a
+message or notes app: title, servings and time, ingredients at the chosen
+scale, the numbered method and the notes. In GP's planner it also lists his
+dairy-free swaps.
+
 ### Pantry
 
 Tap **Have it** on a shopping-list item you always keep at home and it moves

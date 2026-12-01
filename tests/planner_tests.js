@@ -38,6 +38,7 @@ async function gpMain() {
     const buttery = run(`visibleRecipes().find(r => dairySwaps(r).some(x => x.key === "butter")).id`);
     run(`ui.open = ${JSON.stringify(buttery)}; renderSheet();`);
     check("dairy-free swaps on the recipe", /margarine/.test($(".storage.dairy") && $(".storage.dairy").textContent), buttery);
+    check("copied recipe has GP's swaps", /Swaps:\n- Butter → dairy-free margarine/.test(run(`recipeAsText(BY_ID[${JSON.stringify(buttery)}])`)));
     run(`ui.open = "Italian-Lasagne"; renderSheet();`);
     check("GP's book already says dairy-free", !$(".storage.dairy") && /dairy-free margarine/.test($("#sheet-root").textContent));
     run(`ui.open = "Oven-Cheesy_Tuna_Pasta_Bake"; renderSheet();`);
@@ -112,6 +113,26 @@ async function main() {
         run(`ui.open = ${JSON.stringify(id)}; renderSheet();`);
         check(`sheet ${id}`, $("#sheet-title") && $("#sheet-title").textContent.trim().length > 0);
       } catch (e) { results.failed.push(`sheet ${id}: ${e}`); }
+    }
+    run("ui.open = null; renderSheet();");
+  });
+
+  test("copy recipe", () => {
+    const id = run(`RECIPES.find(r => r.title === "Thai Basil Beef").id`);
+    run(`ui.open = ${JSON.stringify(id)}; renderSheet();`);
+    check("copy button on the recipe", !!$('[data-act="copy-recipe"]'));
+    const text = run(`recipeAsText(BY_ID[${JSON.stringify(id)}])`);
+    check("title first", text.startsWith("Thai Basil Beef\nServes 4"), text.slice(0, 40));
+    check("ingredients as a list", /\n- 600 g lean beef mince\n/.test(text));
+    check("numbered method", /\n1\. Heat half the oil/.test(text) && /\n5\. Fry the eggs/.test(text));
+    check("notes included", /NOTES\n- The mince keeps/.test(text));
+    check("no markup left", !/[<>*\\]/.test(text), text.match(/[<>*\\].{0,20}/));
+    run(`state.scale[${JSON.stringify(id)}] = 2`);
+    check("scaled amounts", /\n- 1\.2 kg lean beef mince|\n- 1200 g lean beef mince/.test(run(`recipeAsText(BY_ID[${JSON.stringify(id)}])`)), run(`recipeAsText(BY_ID[${JSON.stringify(id)}])`).split("\n").find(l => /mince/.test(l)));
+    run(`delete state.scale[${JSON.stringify(id)}]`);
+    for (const rid of run("RECIPES.map(r => r.id)")) {
+      try { const t = run(`recipeAsText(BY_ID[${JSON.stringify(rid)}])`); if (t.length < 40) results.failed.push(`copy ${rid}: too short`); }
+      catch (e) { results.failed.push(`copy ${rid}: ${e}`); }
     }
     run("ui.open = null; renderSheet();");
   });

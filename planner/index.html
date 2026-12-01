@@ -1623,6 +1623,37 @@ ${c.notes.length ? `\n\\begin{notelist}\n${c.notes.map(s => `  \\item ${texEscap
 \\end{recipebox}
 `;
 }
+// The recipe as plain text for pasting into a message or notes app, with
+// ingredients at the chosen scale and the profile's dairy swaps.
+function recipeAsText(r) {
+  const f = scaleOf(r.id);
+  const out = [r.title, `Serves ${scaledServingsText(r)}${r.time !== "–" ? ` · ${r.time}` : ""}`];
+  if (r.intro) out.push("", plain(r.intro));
+  const sw = dairySwaps(r);
+  if (sw.length) out.push("", "Swaps:", ...sw.map(x => `- ${x.name} → ${x.swap.toLowerCase()}`));
+  const walk = (sections, scale) => {
+    for (const s of sections) {
+      out.push("");
+      if (s.heading) out.push(s.heading.toUpperCase());
+      if (s.kind === "text") { out.push(plain(s.text)); continue; }
+      if (s.kind === "variation") {
+        if (!s.heading) out.push("VARIATION");
+        if (s.text) out.push(plain(s.text));
+        walk(s.sections || [], 1);
+        continue;
+      }
+      let n = 0;
+      for (const it of s.items) {
+        if (it.group) { out.push(`${plain(it.group)}:`); continue; }
+        const lead = s.kind === "steps" ? `${++n}. ` : "- ";
+        out.push(lead + plain(scaleText(it.text, s.kind === "ingredients" ? scale : 1)));
+        for (const sub of it.sub || []) out.push(`   - ${plain(scaleText(sub, s.kind === "ingredients" ? scale : 1))}`);
+      }
+    }
+  };
+  walk(r.sections, f);
+  return out.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
+}
 async function copyText(text, done) {
   try { await navigator.clipboard.writeText(text); toast(done); }
   catch {
@@ -3023,7 +3054,7 @@ function renderSheet() {
         ${macroBlock(r)}
         ${costLine(r)}
         ${r.intro ? `<p class="intro">${md(r.intro)}</p>` : ""}
-        <div class="sheet-actions">${cookSteps(r).length ? `<button class="btn primary" data-act="cook-start" data-id="${r.id}">Start cooking</button>` : ""}${actions}${r.nutrition ? `<button class="btn" data-act="track-log" data-id="${r.id}">Log a ${r.nutrition.per === "serving" ? "serve" : esc(r.nutrition.per)}</button>` : ""}${MEAL_CHAPTERS.includes(methodOf(r)) ? `<button class="btn ghost" data-act="lo-add" data-id="${r.id}">+1 leftover portion</button>` : ""}${r.custom ? `<button class="btn ghost" data-act="custom-edit" data-id="${r.id}">Edit</button><button class="btn ghost" data-act="custom-tex" data-id="${r.id}">Copy for the book</button>` : ""}</div>
+        <div class="sheet-actions">${cookSteps(r).length ? `<button class="btn primary" data-act="cook-start" data-id="${r.id}">Start cooking</button>` : ""}${actions}${r.nutrition ? `<button class="btn" data-act="track-log" data-id="${r.id}">Log a ${r.nutrition.per === "serving" ? "serve" : esc(r.nutrition.per)}</button>` : ""}${MEAL_CHAPTERS.includes(methodOf(r)) ? `<button class="btn ghost" data-act="lo-add" data-id="${r.id}">+1 leftover portion</button>` : ""}<button class="btn ghost" data-act="copy-recipe" data-id="${r.id}">Copy recipe</button>${r.custom ? `<button class="btn ghost" data-act="custom-edit" data-id="${r.id}">Edit</button><button class="btn ghost" data-act="custom-tex" data-id="${r.id}">Copy for the book</button>` : ""}</div>
       </div>
       ${storageBox(r)}
       ${dairyBox(r)}
@@ -3213,6 +3244,7 @@ document.addEventListener("click", e => {
     case "fill-days": commit(fillDays); break;
     case "calendar": downloadCalendar(); break;
     case "copy-list": copyList(); break;
+    case "copy-recipe": copyText(recipeAsText(BY_ID[el.dataset.id]), "Recipe copied"); break;
     case "share-list": shareList(); break;
   }
 });
