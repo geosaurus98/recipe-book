@@ -50,7 +50,7 @@ NUTR = {
     "chicken-drumstick": n(130, 13, 0, 8, each=120),  # weighed with the bone
     "pork-shoulder": n(230, 17, 0, 18), "pork-loin": n(145, 21, 0, 6),
     # Used instead when the recipe says lean or trimmed (see lean_key)
-    "pork-mince-lean": n(150, 20.5, 0, 7.5), "pork-shoulder-lean": n(160, 20, 0, 9),
+    "beef-mince-lean": n(140, 21, 0, 6), "pork-mince-lean": n(150, 20.5, 0, 7.5), "pork-shoulder-lean": n(160, 20, 0, 9),
     "pork-leg": n(110, 16, 0, 5),  # bone-in, rind off: weighed with the bone
     "stewing-beef": n(150, 21, 0, 7), "steak": n(140, 22, 0, 5),
     "schnitzel": n(120, 22, 0, 3, each=150), "sausages": n(260, 13, 5, 21, each=70),
