@@ -40516,6 +40516,226 @@
  },
  {
   "method": "stovetop",
+  "title": "Asian Beef & Cabbage Stir-Fry",
+  "servings": "4",
+  "time": "10 min prep + 10 min",
+  "intro": "Mince, cabbage, mushrooms and edamame with garlic, ginger and soy. Cheap vegetables, one pan, and no rice or noodles needed.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp grated ginger"
+     },
+     {
+      "text": "Chilli flakes, to taste"
+     },
+     {
+      "text": "200 g mushrooms, sliced"
+     },
+     {
+      "text": "500 g cabbage, finely shredded"
+     },
+     {
+      "text": "250 g frozen shelled edamame"
+     },
+     {
+      "text": "3 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "2 tsp sesame oil"
+     },
+     {
+      "text": "1 tbsp rice vinegar or lemon juice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Brown the mince in a large frying pan or wok over high heat, breaking it up, until cooked through."
+     },
+     {
+      "text": "Add the garlic, ginger and chilli and fry for 1 minute."
+     },
+     {
+      "text": "Add the mushrooms, cabbage and edamame. Stir-fry for 5–8 minutes until the cabbage is tender and the edamame is hot."
+     },
+     {
+      "text": "Stir in the soy sauce, sesame oil and vinegar and serve."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months in the freezer."
+     },
+     {
+      "text": "Swap: pork or chicken mince; bok choy, broccoli or spinach for some of the cabbage."
+     },
+     {
+      "text": "Optional extra: a fried egg on top, or a spoonful of peanut butter stirred into the sauce."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Asian_Beef_Cabbage_Stir_Fry",
+  "file": "LowCarb/Asian_Beef_Cabbage_Stir_Fry.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "700 g lean beef mince",
+   "3 garlic cloves, crushed",
+   "2 tsp grated ginger",
+   "Chilli flakes, to taste",
+   "200 g mushrooms, sliced",
+   "500 g cabbage, finely shredded",
+   "250 g frozen shelled edamame",
+   "3 tbsp reduced-salt soy sauce",
+   "2 tsp sesame oil",
+   "1 tbsp rice vinegar or lemon juice"
+  ],
+  "shop": [
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp grated ginger",
+    "g": 4.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Chilli flakes, to taste"
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, sliced",
+    "g": 200.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g cabbage, finely shredded",
+    "g": 500.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g frozen shelled edamame",
+    "g": 250.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp reduced-salt soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp sesame oil",
+    "g": 9.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar or lemon juice",
+    "g": 15.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 480,
+   "protein": 47,
+   "carbs": 17,
+   "fat": 27,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months in the freezer."
+  ],
+  "minutes": 20,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
   "title": "Chicken & Egg Cauliflower Fried Rice",
   "servings": "4",
   "time": "10 min prep + 15 min",
@@ -41440,6 +41660,245 @@
  },
  {
   "method": "stovetop",
+  "title": "Thai Basil Beef",
+  "servings": "4",
+  "time": "10 min prep + 10 min",
+  "intro": "Pad kra pao made with beef mince, green beans and mushrooms, topped with a crispy fried egg. Serve on its own or over cauliflower rice.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "2 red chillies, sliced"
+     },
+     {
+      "text": "600 g lean beef mince"
+     },
+     {
+      "text": "250 g green beans, cut into 3 cm pieces"
+     },
+     {
+      "text": "200 g mushrooms, sliced"
+     },
+     {
+      "text": "2 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "1 tbsp oyster sauce"
+     },
+     {
+      "text": "1 tbsp fish sauce"
+     },
+     {
+      "text": "1 cup Thai or regular basil leaves"
+     },
+     {
+      "text": "4 eggs"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat half the oil in a wok over high heat. Fry the garlic and chilli for 30 seconds."
+     },
+     {
+      "text": "Add the mince and stir-fry, breaking it up, until browned."
+     },
+     {
+      "text": "Add the beans and mushrooms and stir-fry for 3–4 minutes until the beans are just tender."
+     },
+     {
+      "text": "Add the soy, oyster and fish sauces and toss. Take off the heat and stir through the basil."
+     },
+     {
+      "text": "Fry the eggs in the rest of the oil until the edges are crispy. Serve one on each bowl."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The mince keeps 3 days in the fridge; fry the eggs fresh."
+     },
+     {
+      "text": "Swap: pork or chicken mince is traditional."
+     },
+     {
+      "text": "Optional extra: 300 g cauliflower rice a serve adds about 5 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Thai_Basil_Beef",
+  "file": "LowCarb/Thai_Basil_Beef.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "1 tbsp oil",
+   "4 garlic cloves, crushed",
+   "2 red chillies, sliced",
+   "600 g lean beef mince",
+   "250 g green beans, cut into 3 cm pieces",
+   "200 g mushrooms, sliced",
+   "2 tbsp reduced-salt soy sauce",
+   "1 tbsp oyster sauce",
+   "1 tbsp fish sauce",
+   "1 cup Thai or regular basil leaves",
+   "4 eggs"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "chilli",
+    "name": "Fresh chilli",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 red chillies, sliced",
+    "g": 20.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g lean beef mince",
+    "g": 600.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g green beans, cut into 3 cm pieces",
+    "g": 250.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, sliced",
+    "g": 200.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp reduced-salt soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "oyster-sauce",
+    "name": "Oyster sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oyster sauce",
+    "g": 18.0
+   },
+   {
+    "key": "fish-sauce",
+    "name": "Fish sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp fish sauce",
+    "g": 18.0
+   },
+   {
+    "key": "basil",
+    "name": "Fresh basil",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup Thai or regular basil leaves",
+    "g": 240.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs",
+    "g": 220.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "fish",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 460,
+   "protein": 43,
+   "carbs": 13,
+   "fat": 27,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The mince keeps 3 days in the fridge; fry the eggs fresh."
+  ],
+  "minutes": 20,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
   "title": "Thai Basil Chicken & Green Beans",
   "servings": "4",
   "time": "10 min prep + 15 min",
@@ -41908,6 +42367,1079 @@
    "Freeze patties and vegetables for 3 months; make the sauce fresh."
   ],
   "minutes": 35,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Beef Keema with Cauliflower & Spinach",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "A spiced mince curry cooked with cauliflower and spinach instead of potato and peas. Finished with a little yoghurt.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "2 tsp garam masala"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "1 tsp turmeric"
+     },
+     {
+      "text": "½ tsp chilli powder"
+     },
+     {
+      "text": "400 g can chopped tomatoes"
+     },
+     {
+      "text": "500 g cauliflower, cut into small florets"
+     },
+     {
+      "text": "120 g baby spinach"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "Fresh coriander, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Cook the onion in the oil for 5 minutes. Add the garlic and ginger for 1 minute."
+     },
+     {
+      "text": "Add the mince and brown it, breaking it up. Stir in the spices for 1 minute."
+     },
+     {
+      "text": "Add the tomatoes, cauliflower and ½ cup water. Cover and simmer for 12–15 minutes until the cauliflower is tender."
+     },
+     {
+      "text": "Stir in the spinach until wilted. Take off the heat and swirl through the yoghurt. Top with coriander."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months in the freezer (add the yoghurt after reheating)."
+     },
+     {
+      "text": "Swap: lamb or chicken mince."
+     },
+     {
+      "text": "Optional extra: 100 g frozen peas adds about 5 g carbs a serve."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Keema_Cauliflower_Curry",
+  "file": "LowCarb/Keema_Cauliflower_Curry.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "1 tbsp oil",
+   "1 onion, finely diced",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "700 g lean beef mince",
+   "2 tsp garam masala",
+   "1 tsp ground cumin",
+   "1 tsp turmeric",
+   "½ tsp chilli powder",
+   "400 g can chopped tomatoes",
+   "500 g cauliflower, cut into small florets",
+   "120 g baby spinach",
+   "200 g high-protein Greek yoghurt",
+   "Fresh coriander, to serve"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp garam masala",
+    "g": 5.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "turmeric",
+    "name": "Turmeric",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp turmeric",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-powder",
+    "name": "Chilli powder",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli powder",
+    "g": 1.2
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g cauliflower, cut into small florets",
+    "g": 500.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 120.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "120 g baby spinach",
+    "g": 120.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander, to serve"
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 500,
+   "protein": 45,
+   "carbs": 19,
+   "fat": 28,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months in the freezer (add the yoghurt after reheating)."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "oven",
+  "title": "Cauliflower Cottage Pie",
+  "servings": "4",
+  "time": "20 min prep + 25 min",
+  "intro": "Savoury beef mince with mushrooms, celery and green beans under a cauliflower and cottage cheese mash.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "2 celery stalks, diced"
+     },
+     {
+      "text": "200 g mushrooms, chopped"
+     },
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "2 tbsp tomato paste"
+     },
+     {
+      "text": "2 tbsp Worcestershire sauce"
+     },
+     {
+      "text": "1 cup beef stock"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "150 g green beans, chopped"
+     },
+     {
+      "text": "800 g cauliflower, cut into florets"
+     },
+     {
+      "text": "200 g low-fat cottage cheese"
+     },
+     {
+      "text": "30 g tasty cheese, grated"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Preheat the oven to 200°C."
+     },
+     {
+      "text": "Boil or steam the cauliflower for 10–12 minutes until very soft. Drain well, then mash or blitz with the cottage cheese. Season."
+     },
+     {
+      "text": "Meanwhile, cook the onion and celery in the oil for 5 minutes. Add the mushrooms and mince and brown."
+     },
+     {
+      "text": "Stir in the tomato paste, Worcestershire, stock, thyme and beans. Simmer for 10 minutes until thick."
+     },
+     {
+      "text": "Spoon into a baking dish, spread the mash over and scatter with cheese. Bake for 20–25 minutes until golden."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge; freezes well for 3 months."
+     },
+     {
+      "text": "Swap: lamb mince makes it a shepherd's pie."
+     },
+     {
+      "text": "Optional extra: half cauliflower, half kumara mash adds about 10 g carbs a serve."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Cauliflower_Cottage_Pie",
+  "file": "LowCarb/Cauliflower_Cottage_Pie.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "1 tbsp olive oil",
+   "1 onion, finely diced",
+   "2 celery stalks, diced",
+   "200 g mushrooms, chopped",
+   "700 g lean beef mince",
+   "2 tbsp tomato paste",
+   "2 tbsp Worcestershire sauce",
+   "1 cup beef stock",
+   "1 tsp dried thyme",
+   "150 g green beans, chopped",
+   "800 g cauliflower, cut into florets",
+   "200 g low-fat cottage cheese",
+   "30 g tasty cheese, grated"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "celery",
+    "name": "Celery",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 celery stalks, diced",
+    "g": 80.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, chopped",
+    "g": 200.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp tomato paste",
+    "g": 32.0
+   },
+   {
+    "key": "worcestershire",
+    "name": "Worcestershire sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp Worcestershire sauce",
+    "g": 34.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup beef stock",
+    "g": 250.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g green beans, chopped",
+    "g": 150.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g cauliflower, cut into florets",
+    "g": 800.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g low-fat cottage cheese",
+    "g": 200.0
+   },
+   {
+    "key": "cheese",
+    "name": "Tasty cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 30.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "30 g tasty cheese, grated",
+    "g": 30.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 550,
+   "protein": 50,
+   "carbs": 24,
+   "fat": 30,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge; freezes well for 3 months."
+  ],
+  "minutes": 45,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Courgette Spaghetti Bolognese",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "A proper beef bolognese served over spiralised courgettes instead of pasta.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "1 carrot, finely diced"
+     },
+     {
+      "text": "1 celery stalk, finely diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "2 tbsp tomato paste"
+     },
+     {
+      "text": "400 g can chopped tomatoes"
+     },
+     {
+      "text": "½ cup beef stock"
+     },
+     {
+      "text": "2 tsp dried Italian herbs"
+     },
+     {
+      "text": "4 courgettes (about 800 g), spiralised"
+     },
+     {
+      "text": "30 g parmesan, finely grated"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oil in a large pan over medium heat. Cook the onion, carrot and celery for 5 minutes until soft. Add the garlic for 1 minute."
+     },
+     {
+      "text": "Turn up the heat, add the mince and brown it, breaking it up."
+     },
+     {
+      "text": "Stir in the tomato paste, tomatoes, stock and herbs. Simmer for 15–20 minutes until thick. Season."
+     },
+     {
+      "text": "Meanwhile, cook the courgette noodles in a dry frying pan for 2–3 minutes until just warm — any longer and they go watery."
+     },
+     {
+      "text": "Serve the sauce over the courgettes with parmesan."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The sauce keeps 4 days in the fridge or 3 months in the freezer; spiralise the courgettes fresh."
+     },
+     {
+      "text": "Swap: pork or half pork, half beef mince; a julienne peeler works if you have no spiraliser."
+     },
+     {
+      "text": "Optional extra: 200 g mushrooms in the sauce for more volume."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Courgette_Spaghetti_Bolognese",
+  "file": "LowCarb/Courgette_Spaghetti_Bolognese.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "1 tbsp olive oil",
+   "1 onion, finely diced",
+   "1 carrot, finely diced",
+   "1 celery stalk, finely diced",
+   "3 garlic cloves, crushed",
+   "700 g lean beef mince",
+   "2 tbsp tomato paste",
+   "400 g can chopped tomatoes",
+   "½ cup beef stock",
+   "2 tsp dried Italian herbs",
+   "4 courgettes (about 800 g), spiralised",
+   "30 g parmesan, finely grated"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 carrot, finely diced",
+    "g": 120.0
+   },
+   {
+    "key": "celery",
+    "name": "Celery",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 celery stalk, finely diced",
+    "g": 40.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp tomato paste",
+    "g": 32.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup beef stock",
+    "g": 125.0
+   },
+   {
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried Italian herbs",
+    "g": 5.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 courgettes (about 800 g), spiralised",
+    "g": 800.0
+   },
+   {
+    "key": "parmesan",
+    "name": "Parmesan",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 30.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "30 g parmesan, finely grated",
+    "g": 30.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 490,
+   "protein": 43,
+   "carbs": 19,
+   "fat": 28,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "The sauce keeps 4 days in the fridge or 3 months in the freezer; spiralise the courgettes fresh."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Greek Beef Koftas with Tzatziki",
+  "servings": "4",
+  "time": "15 min prep + 12 min",
+  "intro": "Spiced beef koftas with a crunchy cucumber and tomato salad and homemade tzatziki. No bread needed.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g lean beef mince"
+     },
+     {
+      "text": "1 small onion, grated"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp dried oregano"
+     },
+     {
+      "text": "1 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp olive oil"
+     },
+     {
+      "group": "Tzatziki and salad"
+     },
+     {
+      "text": "300 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "2 telegraph cucumbers"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "300 g tomatoes, chopped"
+     },
+     {
+      "text": "½ red onion, thinly sliced"
+     },
+     {
+      "text": "Fresh mint or dill"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix the mince, grated onion, garlic, spices and 1 tsp salt. Shape into 12 sausage shapes."
+     },
+     {
+      "text": "Grate half a cucumber, squeeze out the water and mix with the yoghurt, garlic, half the lemon juice and a pinch of salt."
+     },
+     {
+      "text": "Heat the oil in a large frying pan or grill pan over medium-high heat. Cook the koftas for 10–12 minutes, turning, until browned and cooked through."
+     },
+     {
+      "text": "Chop the rest of the cucumber and toss with the tomatoes, red onion, herbs and the rest of the lemon juice."
+     },
+     {
+      "text": "Serve the koftas with the salad and tzatziki."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Cooked koftas keep 3 days in the fridge or 3 months in the freezer; tzatziki keeps 3 days."
+     },
+     {
+      "text": "Swap: lamb mince is more traditional."
+     },
+     {
+      "text": "Optional extra: 30 g feta a serve on the salad."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Greek_Beef_Koftas_Tzatziki",
+  "file": "LowCarb/Greek_Beef_Koftas_Tzatziki.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "700 g lean beef mince",
+   "1 small onion, grated",
+   "2 garlic cloves, crushed",
+   "2 tsp ground cumin",
+   "2 tsp dried oregano",
+   "1 tsp smoked paprika",
+   "1 tsp olive oil",
+   "300 g high-protein Greek yoghurt",
+   "2 telegraph cucumbers",
+   "1 garlic clove, crushed",
+   "2 tbsp lemon juice",
+   "300 g tomatoes, chopped",
+   "½ red onion, thinly sliced",
+   "Fresh mint or dill"
+  ],
+  "shop": [
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lean beef mince",
+    "g": 700.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 small onion, grated",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried oregano",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp smoked paprika",
+    "g": 2.5
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp olive oil",
+    "g": 4.5
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g high-protein Greek yoghurt",
+    "g": 300.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 telegraph cucumbers",
+    "g": 600.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g tomatoes, chopped",
+    "g": 300.0
+   },
+   {
+    "key": "red-onion",
+    "name": "Red onion",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "½ red onion, thinly sliced",
+    "g": 75.0
+   },
+   {
+    "key": "mint",
+    "name": "Fresh mint",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Fresh mint or dill"
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 490,
+   "protein": 45,
+   "carbs": 20,
+   "fat": 27,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Cooked koftas keep 3 days in the fridge or 3 months in the freezer; tzatziki keeps 3 days."
+  ],
+  "minutes": 27,
   "ahead": [],
   "meat": "Beef mince",
   "palmer": false
@@ -42390,6 +43922,246 @@
   "minutes": 40,
   "ahead": [],
   "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "oven",
+  "title": "Low-Carb Courgette Lasagne",
+  "servings": "4",
+  "time": "20 min prep + 30 min",
+  "intro": "Layers of beef ragu, thin courgette slices and a cottage cheese topping in place of pasta and white sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "600 g lean beef mince"
+     },
+     {
+      "text": "2 tbsp tomato paste"
+     },
+     {
+      "text": "400 g can chopped tomatoes"
+     },
+     {
+      "text": "2 tsp dried Italian herbs"
+     },
+     {
+      "text": "3 courgettes (about 600 g), thinly sliced lengthways"
+     },
+     {
+      "text": "500 g low-fat cottage cheese"
+     },
+     {
+      "text": "1 egg"
+     },
+     {
+      "text": "50 g mozzarella, grated"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Preheat the oven to 190°C."
+     },
+     {
+      "text": "Cook the onion in the oil for 5 minutes, add the garlic, then brown the mince. Stir in the tomato paste, tomatoes and herbs and simmer for 10 minutes until thick. Season."
+     },
+     {
+      "text": "Salt the courgette slices and leave for 10 minutes, then pat dry so the lasagne isn't watery."
+     },
+     {
+      "text": "Mix the cottage cheese with the egg."
+     },
+     {
+      "text": "In a baking dish, layer half the mince, half the courgettes and half the cottage cheese. Repeat, then top with the mozzarella."
+     },
+     {
+      "text": "Bake for 30 minutes until golden and bubbling. Rest 10 minutes before cutting."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge; freezes well in portions for 3 months."
+     },
+     {
+      "text": "Swap: eggplant slices for some of the courgette."
+     },
+     {
+      "text": "Optional extra: a handful of spinach in each layer."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Low_Carb_Courgette_Lasagne",
+  "file": "LowCarb/Low_Carb_Courgette_Lasagne.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "1 tbsp olive oil",
+   "1 onion, finely diced",
+   "3 garlic cloves, crushed",
+   "600 g lean beef mince",
+   "2 tbsp tomato paste",
+   "400 g can chopped tomatoes",
+   "2 tsp dried Italian herbs",
+   "3 courgettes (about 600 g), thinly sliced lengthways",
+   "500 g low-fat cottage cheese",
+   "1 egg",
+   "50 g mozzarella, grated"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g lean beef mince",
+    "g": 600.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp tomato paste",
+    "g": 32.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried Italian herbs",
+    "g": 5.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 courgettes (about 600 g), thinly sliced lengthways",
+    "g": 600.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g low-fat cottage cheese",
+    "g": 500.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 egg",
+    "g": 55.0
+   },
+   {
+    "key": "mozzarella",
+    "name": "Mozzarella",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 50.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "50 g mozzarella, grated",
+    "g": 50.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 570,
+   "protein": 53,
+   "carbs": 20,
+   "fat": 31,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge; freezes well in portions for 3 months."
+  ],
+  "minutes": 50,
+  "ahead": [],
+  "meat": "Beef mince",
   "palmer": false
  },
  {

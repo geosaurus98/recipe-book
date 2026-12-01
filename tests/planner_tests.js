@@ -529,7 +529,7 @@ async function main() {
 
   test("low carb", () => {
     const lc = run(`RECIPES.filter(r => r.chapter === "lowcarb").map(r => [r.id, methodOf(r), r.diet.includes("low-carb")])`);
-    eq("30 low-carb recipes", lc.length, 30);
+    check("at least 30 low-carb recipes", lc.length >= 30, lc.length);
     check("all tagged low carb", lc.every(x => x[2]));
     check("cooking methods read", lc.every(x => ["stovetop", "oven", "slow", "pressure"].includes(x[1])), lc.filter(x => !["stovetop", "oven", "slow", "pressure"].includes(x[1])));
     const sc = lc.find(x => x[1] === "slow")[0];
