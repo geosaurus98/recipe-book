@@ -5961,9 +5961,9 @@
     "g": 28.0
    },
    {
-    "key": "milk",
-    "name": "Milk",
-    "aisle": "Dairy, eggs & chilled",
+    "key": "evaporated-milk",
+    "name": "Evaporated milk",
+    "aisle": "Cans, jars & pulses",
     "qty": 1.0,
     "unit": "can",
     "optional": false,
@@ -5993,9 +5993,9 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 430,
-   "protein": 19,
-   "carbs": 44,
+   "kcal": 440,
+   "protein": 20,
+   "carbs": 47,
    "fat": 19,
    "per": "serving",
    "count": 8
@@ -41194,6 +41194,251 @@
  },
  {
   "method": "stovetop",
+  "title": "Garlic Chicken & Broccoli Stir-Fry",
+  "servings": "4",
+  "time": "10 min prep + 10 min",
+  "intro": "Chicken, broccoli and snow peas in a quick garlic, ginger and soy sauce. No sugar or honey in the sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g chicken breast, thinly sliced"
+     },
+     {
+      "text": "1 tbsp cornflour"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "500 g broccoli, cut into small florets"
+     },
+     {
+      "text": "150 g snow peas"
+     },
+     {
+      "text": "3 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "1 tbsp oyster sauce"
+     },
+     {
+      "text": "1 tsp sesame oil"
+     },
+     {
+      "text": "Sesame seeds and spring onion, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Toss the chicken with the cornflour and a pinch of salt."
+     },
+     {
+      "text": "Stir-fry the chicken in half the oil over high heat in two batches, 3–4 minutes each, until cooked. Set aside."
+     },
+     {
+      "text": "Add the rest of the oil, broccoli and 3 tbsp water. Cover and steam-fry 3 minutes."
+     },
+     {
+      "text": "Add the garlic, ginger and snow peas for 1 minute."
+     },
+     {
+      "text": "Return the chicken with the soy, oyster sauce and sesame oil. Toss until glossy. Top with sesame and spring onion."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge."
+     },
+     {
+      "text": "Swap: thigh, pork or beef strips."
+     },
+     {
+      "text": "Optional extra: 300 g cauliflower rice a serve adds about 5 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Garlic_Chicken_Broccoli_Stir_Fry",
+  "file": "LowCarb/Garlic_Chicken_Broccoli_Stir_Fry.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "800 g chicken breast, thinly sliced",
+   "1 tbsp cornflour",
+   "1 tbsp oil",
+   "4 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "500 g broccoli, cut into small florets",
+   "150 g snow peas",
+   "3 tbsp reduced-salt soy sauce",
+   "1 tbsp oyster sauce",
+   "1 tsp sesame oil",
+   "Sesame seeds and spring onion, to serve"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g chicken breast, thinly sliced",
+    "g": 800.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp cornflour",
+    "g": 8.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g broccoli, cut into small florets",
+    "g": 500.0
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g snow peas",
+    "g": 150.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp reduced-salt soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "oyster-sauce",
+    "name": "Oyster sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oyster sauce",
+    "g": 18.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   },
+   {
+    "key": "sesame-seeds",
+    "name": "Sesame or poppy seeds",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Sesame seeds and spring onion, to serve"
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Sesame seeds and spring onion, to serve"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 360,
+   "protein": 53,
+   "carbs": 20,
+   "fat": 8,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge."
+  ],
+  "minutes": 20,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
   "title": "Ginger Pork & Bok Choy Stir-Fry",
   "servings": "4",
   "time": "10 min prep + 15 min",
@@ -42913,6 +43158,263 @@
  },
  {
   "method": "stovetop",
+  "title": "Chicken Laksa with Courgette Noodles",
+  "servings": "4",
+  "time": "10 min prep + 20 min",
+  "intro": "A spicy coconut laksa with poached chicken, bean sprouts and courgette noodles instead of rice noodles.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tsp oil"
+     },
+     {
+      "text": "3 tbsp laksa paste"
+     },
+     {
+      "text": "750 ml reduced-salt chicken stock"
+     },
+     {
+      "text": "270 ml can lite coconut milk"
+     },
+     {
+      "text": "800 g chicken breast"
+     },
+     {
+      "text": "1 tbsp fish sauce"
+     },
+     {
+      "text": "1 tbsp lime juice"
+     },
+     {
+      "text": "3 courgettes (about 600 g), spiralised"
+     },
+     {
+      "text": "200 g bean sprouts"
+     },
+     {
+      "text": "4 boiled eggs, halved"
+     },
+     {
+      "text": "Fresh coriander, mint and sliced chilli, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Fry the laksa paste in the oil for 1 minute until fragrant."
+     },
+     {
+      "text": "Add the stock and coconut milk and bring to a simmer."
+     },
+     {
+      "text": "Add the chicken and poach gently for 12–15 minutes until cooked. Lift out and shred."
+     },
+     {
+      "text": "Stir in the fish sauce and lime juice. Return the chicken."
+     },
+     {
+      "text": "Divide the raw courgette noodles between bowls and ladle the hot soup over — it softens them."
+     },
+     {
+      "text": "Top with sprouts, eggs and herbs."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The soup keeps 3 days in the fridge or 3 months frozen; add fresh courgettes and toppings when serving."
+     },
+     {
+      "text": "Swap: prawns for half the chicken."
+     },
+     {
+      "text": "Optional extra: tofu puffs or bok choy."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Chicken_Laksa_Courgette_Noodles",
+  "file": "LowCarb/Chicken_Laksa_Courgette_Noodles.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "1 tsp oil",
+   "3 tbsp laksa paste",
+   "750 ml reduced-salt chicken stock",
+   "270 ml can lite coconut milk",
+   "800 g chicken breast",
+   "1 tbsp fish sauce",
+   "1 tbsp lime juice",
+   "3 courgettes (about 600 g), spiralised",
+   "200 g bean sprouts",
+   "4 boiled eggs, halved",
+   "Fresh coriander, mint and sliced chilli, to serve"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp oil",
+    "g": 4.5
+   },
+   {
+    "key": "laksa-paste",
+    "name": "Laksa paste",
+    "aisle": null,
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp laksa paste"
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 750.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "750 ml reduced-salt chicken stock",
+    "g": 750.0
+   },
+   {
+    "key": "coconut-milk",
+    "name": "Coconut milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 0.5,
+    "unit": "can",
+    "optional": false,
+    "raw": "270 ml can lite coconut milk",
+    "g": 200.0
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g chicken breast",
+    "g": 800.0
+   },
+   {
+    "key": "fish-sauce",
+    "name": "Fish sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp fish sauce",
+    "g": 18.0
+   },
+   {
+    "key": "lime",
+    "name": "Limes",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lime juice",
+    "g": 20.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 courgettes (about 600 g), spiralised",
+    "g": 600.0
+   },
+   {
+    "key": "bean-sprouts",
+    "name": "Bean sprouts",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g bean sprouts",
+    "g": 200.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 boiled eggs, halved",
+    "g": 220.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander, mint and sliced chilli, to serve"
+   },
+   {
+    "key": "mint",
+    "name": "Fresh mint",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander, mint and sliced chilli, to serve"
+   },
+   {
+    "key": "chilli",
+    "name": "Fresh chilli",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander, mint and sliced chilli, to serve"
+   }
+  ],
+  "tags": [
+   "chicken",
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 440,
+   "protein": 58,
+   "carbs": 11,
+   "fat": 19,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The soup keeps 3 days in the fridge or 3 months frozen; add fresh courgettes and toppings when serving."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
   "title": "Courgette Spaghetti Bolognese",
   "servings": "4",
   "time": "10 min prep + 25 min",
@@ -43160,6 +43662,244 @@
   "minutes": 35,
   "ahead": [],
   "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Creamy Tuscan Chicken",
+  "servings": "4",
+  "time": "10 min prep + 20 min",
+  "intro": "Pan-fried chicken in a garlicky sun-dried tomato and spinach sauce. Lite evaporated milk and a little parmesan keep it creamy without much saturated fat.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g chicken breast, halved into thin steaks"
+     },
+     {
+      "text": "1 tsp dried Italian herbs"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "60 g sun-dried tomatoes, chopped"
+     },
+     {
+      "text": "200 g mushrooms, sliced"
+     },
+     {
+      "text": "375 ml can lite evaporated milk"
+     },
+     {
+      "text": "2 tsp cornflour"
+     },
+     {
+      "text": "30 g parmesan, finely grated"
+     },
+     {
+      "text": "120 g baby spinach"
+     },
+     {
+      "text": "300 g broccoli or green beans, steamed, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Season the chicken with the herbs, salt and pepper. Pan-fry in the oil over medium-high heat for 4–5 minutes each side until cooked. Set aside."
+     },
+     {
+      "text": "In the same pan, cook the mushrooms for 3 minutes, then the garlic and sun-dried tomatoes for 1 minute."
+     },
+     {
+      "text": "Mix the cornflour into the evaporated milk, pour in and simmer, stirring, until thickened."
+     },
+     {
+      "text": "Stir in the parmesan and spinach until wilted. Return the chicken and spoon the sauce over."
+     },
+     {
+      "text": "Serve with the greens."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge. Reheat gently so the sauce doesn't split."
+     },
+     {
+      "text": "Swap: boneless thighs for more flavour."
+     },
+     {
+      "text": "Optional extra: courgette noodles under the chicken."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Creamy_Tuscan_Chicken",
+  "file": "LowCarb/Creamy_Tuscan_Chicken.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "800 g chicken breast, halved into thin steaks",
+   "1 tsp dried Italian herbs",
+   "1 tbsp olive oil",
+   "3 garlic cloves, crushed",
+   "60 g sun-dried tomatoes, chopped",
+   "200 g mushrooms, sliced",
+   "375 ml can lite evaporated milk",
+   "2 tsp cornflour",
+   "30 g parmesan, finely grated",
+   "120 g baby spinach",
+   "300 g broccoli or green beans, steamed, to serve"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g chicken breast, halved into thin steaks",
+    "g": 800.0
+   },
+   {
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried Italian herbs",
+    "g": 2.5
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "sundried-tomatoes",
+    "name": "Sun-dried tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 60.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "60 g sun-dried tomatoes, chopped",
+    "g": 60.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, sliced",
+    "g": 200.0
+   },
+   {
+    "key": "evaporated-milk",
+    "name": "Evaporated milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 375.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "375 ml can lite evaporated milk",
+    "g": 375.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp cornflour",
+    "g": 6.0
+   },
+   {
+    "key": "parmesan",
+    "name": "Parmesan",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 30.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "30 g parmesan, finely grated",
+    "g": 30.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 120.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "120 g baby spinach",
+    "g": 120.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": true,
+    "raw": "300 g broccoli or green beans, steamed, to serve",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 420,
+   "protein": 59,
+   "carbs": 19,
+   "fat": 12,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge.",
+   "Reheat gently so the sauce doesn't split."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
   "palmer": false
  },
  {
@@ -43925,6 +44665,300 @@
   "palmer": false
  },
  {
+  "method": "stovetop",
+  "title": "Lighter Butter Chicken & Cauliflower Rice",
+  "servings": "4",
+  "time": "15 min prep + 25 min",
+  "intro": "Butter chicken made with yoghurt and lite evaporated milk instead of cream and lots of butter, served over cauliflower rice.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g chicken thighs, skin off, cut into pieces"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "2 tsp garam masala"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "1 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp turmeric"
+     },
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "3 tbsp tomato paste"
+     },
+     {
+      "text": "400 g can crushed tomatoes"
+     },
+     {
+      "text": "200 ml lite evaporated milk"
+     },
+     {
+      "text": "800 g cauliflower"
+     },
+     {
+      "text": "Fresh coriander, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix the chicken with half the yoghurt and half the spices. Leave 10 minutes or overnight."
+     },
+     {
+      "text": "Heat the oil in a large pan. Brown the chicken in batches and set aside."
+     },
+     {
+      "text": "Cook the onion for 5 minutes, add the garlic, ginger and the rest of the spices for 1 minute."
+     },
+     {
+      "text": "Stir in the tomato paste and tomatoes. Simmer 5 minutes, then blend smooth if you like."
+     },
+     {
+      "text": "Return the chicken, add the evaporated milk and simmer 10 minutes until cooked through. Stir in the rest of the yoghurt off the heat."
+     },
+     {
+      "text": "Meanwhile, grate or blitz the cauliflower into rice and microwave covered for 4–5 minutes. Serve with coriander."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The curry keeps 4 days in the fridge or 3 months in the freezer; make the cauliflower rice fresh."
+     },
+     {
+      "text": "Swap: chicken breast for even less fat."
+     },
+     {
+      "text": "Optional extra: 100 g spinach stirred in at the end."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Butter_Chicken_Cauliflower_Rice",
+  "file": "LowCarb/Butter_Chicken_Cauliflower_Rice.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "800 g chicken thighs, skin off, cut into pieces",
+   "200 g high-protein Greek yoghurt",
+   "2 tsp garam masala",
+   "1 tsp ground cumin",
+   "1 tsp smoked paprika",
+   "1 tsp turmeric",
+   "2 tsp oil",
+   "1 onion, finely diced",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "3 tbsp tomato paste",
+   "400 g can crushed tomatoes",
+   "200 ml lite evaporated milk",
+   "800 g cauliflower",
+   "Fresh coriander, to serve"
+  ],
+  "shop": [
+   {
+    "key": "chicken-thigh",
+    "name": "Chicken thighs",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g chicken thighs, skin off, cut into pieces",
+    "g": 800.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp garam masala",
+    "g": 5.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp smoked paprika",
+    "g": 2.5
+   },
+   {
+    "key": "turmeric",
+    "name": "Turmeric",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp turmeric",
+    "g": 2.5
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp tomato paste",
+    "g": 48.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can crushed tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "evaporated-milk",
+    "name": "Evaporated milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 200.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "200 ml lite evaporated milk",
+    "g": 200.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g cauliflower",
+    "g": 800.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander, to serve"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 520,
+   "protein": 53,
+   "carbs": 29,
+   "fat": 23,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "The curry keeps 4 days in the fridge or 3 months in the freezer; make the cauliflower rice fresh."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Chicken thighs",
+  "palmer": false
+ },
+ {
   "method": "oven",
   "title": "Low-Carb Courgette Lasagne",
   "servings": "4",
@@ -44401,6 +45435,243 @@
   "palmer": false
  },
  {
+  "method": "oven",
+  "title": "Peri-Peri Chicken Thighs & Slaw",
+  "servings": "4",
+  "time": "15 min prep + 30 min",
+  "intro": "Spicy roast chicken thighs with a crunchy cabbage slaw and a yoghurt lime dressing.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 kg boneless chicken thighs, skin off"
+     },
+     {
+      "text": "2 tbsp peri-peri seasoning"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "group": "Slaw"
+     },
+     {
+      "text": "400 g cabbage, finely shredded"
+     },
+     {
+      "text": "1 carrot, grated"
+     },
+     {
+      "text": "1 red capsicum, thinly sliced"
+     },
+     {
+      "text": "2 spring onions, sliced"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "2 tbsp lime or lemon juice"
+     },
+     {
+      "text": "1 tsp Dijon mustard"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Preheat the oven to 220°C. Line a tray with baking paper."
+     },
+     {
+      "text": "Toss the chicken with the seasoning, lemon juice and oil. Spread on the tray."
+     },
+     {
+      "text": "Roast for 25–30 minutes until cooked and charred at the edges."
+     },
+     {
+      "text": "Mix the yoghurt, lime juice and mustard. Toss through the vegetables."
+     },
+     {
+      "text": "Slice the chicken and serve with the slaw."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Chicken keeps 4 days in the fridge or 3 months in the freezer; dress the slaw on the day."
+     },
+     {
+      "text": "Swap: drumsticks (roast 40 minutes) are cheaper."
+     },
+     {
+      "text": "Optional extra: half an avocado a serve."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Peri_Peri_Chicken_Slaw",
+  "file": "LowCarb/Peri_Peri_Chicken_Slaw.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "1 kg boneless chicken thighs, skin off",
+   "2 tbsp peri-peri seasoning",
+   "1 tbsp lemon juice",
+   "1 tbsp olive oil",
+   "400 g cabbage, finely shredded",
+   "1 carrot, grated",
+   "1 red capsicum, thinly sliced",
+   "2 spring onions, sliced",
+   "200 g high-protein Greek yoghurt",
+   "2 tbsp lime or lemon juice",
+   "1 tsp Dijon mustard"
+  ],
+  "shop": [
+   {
+    "key": "chicken-thigh",
+    "name": "Chicken thighs",
+    "aisle": "Meat & fish",
+    "qty": 1000.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "1 kg boneless chicken thighs, skin off",
+    "g": 1000.0
+   },
+   {
+    "key": "peri-peri-seasoning",
+    "name": "Peri-peri seasoning",
+    "aisle": null,
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp peri-peri seasoning"
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cabbage, finely shredded",
+    "g": 400.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 carrot, grated",
+    "g": 120.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red capsicum, thinly sliced",
+    "g": 160.0
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 spring onions, sliced",
+    "g": 30.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lime or lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp Dijon mustard",
+    "g": 5.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 510,
+   "protein": 54,
+   "carbs": 15,
+   "fat": 26,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Chicken keeps 4 days in the fridge or 3 months in the freezer; dress the slaw on the day."
+  ],
+  "minutes": 45,
+  "ahead": [],
+  "meat": "Chicken thighs",
+  "palmer": false
+ },
+ {
   "method": "stovetop",
   "title": "Steak with Cauliflower Mash & Greens",
   "servings": "4",
@@ -44866,6 +46137,241 @@
   "minutes": 435,
   "ahead": [],
   "meat": "Stewing beef",
+  "palmer": false
+ },
+ {
+  "method": "slow",
+  "title": "Slow Cooker Chicken Cacciatore",
+  "servings": "4",
+  "time": "15 min prep + 4–6 hours",
+  "intro": "Italian hunter's chicken: thighs slow-cooked with tomatoes, capsicum, mushrooms, olives and herbs. Serve with greens or courgette noodles.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 kg boneless chicken thighs, skin off"
+     },
+     {
+      "text": "1 onion, sliced"
+     },
+     {
+      "text": "2 capsicums, sliced"
+     },
+     {
+      "text": "250 g mushrooms, halved"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "400 g can chopped tomatoes"
+     },
+     {
+      "text": "2 tbsp tomato paste"
+     },
+     {
+      "text": "½ cup reduced-salt chicken stock"
+     },
+     {
+      "text": "2 tsp dried Italian herbs"
+     },
+     {
+      "text": "50 g pitted black olives"
+     },
+     {
+      "text": "Fresh parsley, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Put the onion, capsicums, mushrooms and garlic in the slow cooker."
+     },
+     {
+      "text": "Season the chicken and lay it on top."
+     },
+     {
+      "text": "Mix the tomatoes, tomato paste, stock and herbs and pour over."
+     },
+     {
+      "text": "Cook on low for 5–6 hours or high for 3–4 hours, until the chicken is tender."
+     },
+     {
+      "text": "Stir in the olives and scatter with parsley."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months in the freezer."
+     },
+     {
+      "text": "Swap: chicken drumsticks; brown them first for more flavour."
+     },
+     {
+      "text": "Optional extra: serve over cauliflower mash."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Slow_Cooker_Chicken_Cacciatore",
+  "file": "LowCarb/Slow_Cooker_Chicken_Cacciatore.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Slow cooker",
+  "ingredients": [
+   "1 kg boneless chicken thighs, skin off",
+   "1 onion, sliced",
+   "2 capsicums, sliced",
+   "250 g mushrooms, halved",
+   "3 garlic cloves, crushed",
+   "400 g can chopped tomatoes",
+   "2 tbsp tomato paste",
+   "½ cup reduced-salt chicken stock",
+   "2 tsp dried Italian herbs",
+   "50 g pitted black olives",
+   "Fresh parsley, to serve"
+  ],
+  "shop": [
+   {
+    "key": "chicken-thigh",
+    "name": "Chicken thighs",
+    "aisle": "Meat & fish",
+    "qty": 1000.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "1 kg boneless chicken thighs, skin off",
+    "g": 1000.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 capsicums, sliced",
+    "g": 320.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g mushrooms, halved",
+    "g": 250.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp tomato paste",
+    "g": 32.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup reduced-salt chicken stock",
+    "g": 125.0
+   },
+   {
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried Italian herbs",
+    "g": 5.0
+   },
+   {
+    "key": "olives",
+    "name": "Olives",
+    "aisle": "Cans, jars & pulses",
+    "qty": 50.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "50 g pitted black olives",
+    "g": 50.0
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh parsley, to serve"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 490,
+   "protein": 53,
+   "carbs": 17,
+   "fat": 23,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months in the freezer."
+  ],
+  "minutes": 375,
+  "ahead": [],
+  "meat": "Chicken thighs",
   "palmer": false
  },
  {
@@ -45587,6 +47093,255 @@
   "minutes": 45,
   "ahead": [],
   "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "pressure",
+  "title": "Instant Pot Chicken Tikka Masala",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "A lighter tikka masala made with yoghurt instead of cream, with cauliflower and spinach cooked in the sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "3 tbsp tikka masala paste"
+     },
+     {
+      "text": "400 g can crushed tomatoes"
+     },
+     {
+      "text": "½ cup reduced-salt chicken stock"
+     },
+     {
+      "text": "800 g chicken breast, cut into large chunks"
+     },
+     {
+      "text": "400 g cauliflower, cut into florets"
+     },
+     {
+      "text": "100 g spinach"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "Fresh coriander, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "On Sauté, cook the onion in the oil for 4 minutes. Add the garlic, ginger and paste for 1 minute."
+     },
+     {
+      "text": "Pour in the stock and scrape the base clean. Add the chicken, then the tomatoes on top. Don't stir."
+     },
+     {
+      "text": "Pressure cook on High for 7 minutes, then a 5-minute natural release; release the rest carefully."
+     },
+     {
+      "text": "Add the cauliflower and simmer on Sauté for 6–8 minutes until tender. Stir in the spinach."
+     },
+     {
+      "text": "Turn off and stir through the yoghurt. Top with coriander."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen; add the yoghurt after reheating."
+     },
+     {
+      "text": "Swap: thighs, with 9 minutes pressure time."
+     },
+     {
+      "text": "Optional extra: 30 g red lentils a serve adds about 4 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-IP_Chicken_Tikka_Masala",
+  "file": "LowCarb/IP_Chicken_Tikka_Masala.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Instant Pot",
+  "ingredients": [
+   "2 tsp oil",
+   "1 onion, diced",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "3 tbsp tikka masala paste",
+   "400 g can crushed tomatoes",
+   "½ cup reduced-salt chicken stock",
+   "800 g chicken breast, cut into large chunks",
+   "400 g cauliflower, cut into florets",
+   "100 g spinach",
+   "200 g high-protein Greek yoghurt",
+   "Fresh coriander, to serve"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "curry-paste",
+    "name": "Curry paste",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp tikka masala paste",
+    "g": 45.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can crushed tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup reduced-salt chicken stock",
+    "g": 125.0
+   },
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g chicken breast, cut into large chunks",
+    "g": 800.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cauliflower, cut into florets",
+    "g": 400.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g spinach",
+    "g": 100.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander, to serve"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 380,
+   "protein": 55,
+   "carbs": 18,
+   "fat": 10,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen; add the yoghurt after reheating."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
   "palmer": false
  },
  {
