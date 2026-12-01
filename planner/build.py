@@ -367,7 +367,7 @@ LOW_CARB = 15  # g carbs a serve or less
 NOT_VEGETARIAN = {"chicken-stock", "beef-stock", "fish-sauce", "oyster-sauce", "tuna", "prawns"}
 DAIRY = {"milk", "cream", "sour-cream", "cream-cheese", "cottage-cheese", "greek-yoghurt", "yoghurt",
          "butter", "cheese", "mozzarella", "parmesan", "feta", "halloumi", "ricotta", "milk-powder",
-         "protein-powder"}
+         "protein-powder", "evaporated-milk"}
 # Dishes that freeze well even when the recipe doesn't say so
 FREEZES_TITLE = re.compile(
     r"stew|curry|soup|chilli|bolognese|ragu|keema|congee|adobo|pulled|shredded|taco filling|"

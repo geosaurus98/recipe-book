@@ -49,6 +49,8 @@ NUTR = {
     "chicken-thigh": n(150, 19, 0, 8, each=120),
     "chicken-drumstick": n(130, 13, 0, 8, each=120),  # weighed with the bone
     "pork-shoulder": n(230, 17, 0, 18), "pork-loin": n(145, 21, 0, 6),
+    # Used instead when the recipe says lean or trimmed (see lean_key)
+    "pork-mince-lean": n(150, 20.5, 0, 7.5), "pork-shoulder-lean": n(160, 20, 0, 9),
     "pork-leg": n(110, 16, 0, 5),  # bone-in, rind off: weighed with the bone
     "stewing-beef": n(150, 21, 0, 7), "steak": n(140, 22, 0, 5),
     "schnitzel": n(120, 22, 0, 3, each=150), "sausages": n(260, 13, 5, 21, each=70),
@@ -269,6 +271,14 @@ def mid(m):
     return (lo + int(m.group(2))) / 2 if m.group(2) else lo
 
 
+def lean_key(item):
+    """'lean pork mince' or 'pork shoulder, fat trimmed' count as the leaner cut."""
+    lean = item["key"] + "-lean"
+    if lean in NUTR and re.search(r"\blean\b|trimmed", item["raw"], re.I):
+        return lean
+    return item["key"]
+
+
 def estimate(shop, servings_text):
     """Per-serving kcal, protein, carbs and fat for a recipe, or None.
 
@@ -285,7 +295,7 @@ def estimate(shop, servings_text):
         if g is None:
             missing.append(item["raw"])
             continue
-        key = "lentils-canned" if item["key"] == "lentils" and item["unit"] == "can" else item["key"]
+        key = "lentils-canned" if item["key"] == "lentils" and item["unit"] == "can" else lean_key(item)
         for i, v in enumerate(NUTR[key][:4]):
             total[i] += v * g / 100
     kcal, protein, carbs, fat = (x / count for x in total)
