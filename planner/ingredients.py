@@ -153,6 +153,8 @@ CANON = [
     (r"frozen (mixed )?berr|berries", "berries", "Berries", FROZEN),
     # Cans and pulses
     (r"coconut milk", "coconut-milk", "Coconut milk", CANS),
+    (r"evaporated milk", "evaporated-milk", "Evaporated milk", CANS),
+    (r"sun-?dried tomato", "sundried-tomatoes", "Sun-dried tomatoes", CANS),
     (r"coconut cream", "coconut-cream", "Coconut cream", CANS),
     (r"black beans", "black-beans", "Black beans", CANS),
     (r"kidney beans", "kidney-beans", "Kidney beans", CANS),

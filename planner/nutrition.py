@@ -69,6 +69,8 @@ NUTR = {
     "passata": n(30, 1.4, 5, 0.2, can=400, cup=250),
     "tomato-paste": n(85, 4.5, 15, 0.5, tsp=5, tbsp=16, can=140, each=140),
     "coconut-milk": n(170, 1.7, 3, 17, can=400, cup=240, each=400),
+    "evaporated-milk": n(80, 7.5, 10.5, 1.6, tbsp=15, cup=250, can=375, each=375),  # lite
+    "sundried-tomatoes": n(210, 5, 23, 14, tbsp=10, cup=110, each=10),  # in oil, drained
     "coconut-cream": n(230, 2, 4, 23, can=400, cup=240),
     "salsa": n(35, 1.5, 7, 0.2, jar=300, cup=250),
     "pasta-sauce": n(60, 1.7, 9, 2, jar=500, cup=250),

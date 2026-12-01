@@ -19,7 +19,7 @@ PRICES = {
     "black-beans": 6, "kidney-beans": 6, "cannellini": 6, "chickpeas": 6,
     "baked-beans": 4.5, "lentils": 6, "red-lentils": 5, "split-peas": 4,
     "canned-tomatoes": 3.25, "passata": 4, "tomato-paste": 8.5,
-    "coconut-milk": 5, "coconut-cream": 6, "salsa": 13, "pasta-sauce": 7,
+    "coconut-milk": 5, "evaporated-milk": 8, "sundried-tomatoes": 30, "coconut-cream": 6, "salsa": 13, "pasta-sauce": 7,
     "corn": 5, "edamame": 10,
     # Pasta, rice and grains
     "rice": 3, "basmati-rice": 4, "jasmine-rice": 3.5, "brown-rice": 4,
