@@ -51,6 +51,8 @@ NUTR = {
     "pork-shoulder": n(230, 17, 0, 18), "pork-loin": n(145, 21, 0, 6),
     # Used instead when the recipe says lean or trimmed (see lean_key)
     "beef-mince-lean": n(140, 21, 0, 6), "pork-mince-lean": n(150, 20.5, 0, 7.5), "pork-shoulder-lean": n(160, 20, 0, 9),
+    "lamb-mince": n(250, 17, 0, 20), "lamb-leg": n(150, 21, 0, 7),  # leg steaks, fat trimmed
+    "lamb-shoulder": n(250, 17, 0, 20), "lamb-shoulder-lean": n(180, 20, 0, 11),
     "pork-leg": n(110, 16, 0, 5),  # bone-in, rind off: weighed with the bone
     "stewing-beef": n(150, 21, 0, 7), "steak": n(140, 22, 0, 5),
     "schnitzel": n(120, 22, 0, 3, each=150), "sausages": n(260, 13, 5, 21, each=70),
