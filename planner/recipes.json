@@ -5534,6 +5534,275 @@
  },
  {
   "method": null,
+  "title": "Instant Pot Chicken & Chickpea Coconut Curry",
+  "servings": "4",
+  "time": "5 min prep + 25 min",
+  "intro": "Dairy-free, batch-friendly curry from pantry and freezer staples.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g chicken breast, diced"
+     },
+     {
+      "text": "400 g can chickpeas, drained and rinsed"
+     },
+     {
+      "text": "400 ml coconut cream"
+     },
+     {
+      "text": "1 cup frozen peas"
+     },
+     {
+      "text": "1 cup frozen spinach"
+     },
+     {
+      "text": "2 tbsp curry powder or garam masala"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "½ tsp ground turmeric"
+     },
+     {
+      "text": "1 tbsp chicken stock powder"
+     },
+     {
+      "text": "200 ml water"
+     },
+     {
+      "text": "3 garlic cloves, crushed (optional)"
+     },
+     {
+      "text": "1 onion, diced (optional)"
+     },
+     {
+      "text": "½ tsp salt"
+     },
+     {
+      "text": "1 tbsp soy sauce"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Sauté the aromatics.** Set the Instant Pot to Sauté. Cook the onion and garlic in a little oil for 3 minutes, then stir in the curry powder, cumin and turmeric for 30 seconds until fragrant. If you have no onion or garlic, just toast the spices."
+     },
+     {
+      "text": "**Add everything but the veg.** Add the chicken, chickpeas, coconut cream, water, stock powder, soy sauce and salt. Stir, scraping the bottom so nothing sticks."
+     },
+     {
+      "text": "**Pressure cook.** Seal and cook on High for 8 minutes, then natural release for 5 minutes before venting."
+     },
+     {
+      "text": "**Finish with the veg.** Stir in the peas and spinach on Sauté for 3–4 minutes until hot and the spinach has melted in. Shred the chicken lightly if you like, and adjust the salt."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Serve with rice, or on its own for a lower-carb meal."
+     },
+     {
+      "text": "Freezes well for up to 3 months."
+     },
+     {
+      "text": "Finish with a squeeze of lemon, or a spoon of yoghurt on your own plate (not the dairy-free portions). Add chilli flakes for more heat."
+     },
+     {
+      "text": "For less saturated fat, use lite coconut milk instead of coconut cream."
+     }
+    ]
+   }
+  ],
+  "id": "InstantPot-Chicken_Chickpea_Coconut_Curry",
+  "file": "InstantPot/Chicken_Chickpea_Coconut_Curry.tex",
+  "chapter": "pressure",
+  "chapterName": "Instant Pot & Pressure Cooker",
+  "group": null,
+  "ingredients": [
+   "600 g chicken breast, diced",
+   "400 g can chickpeas, drained and rinsed",
+   "400 ml coconut cream",
+   "1 cup frozen peas",
+   "1 cup frozen spinach",
+   "2 tbsp curry powder or garam masala",
+   "1 tsp ground cumin",
+   "½ tsp ground turmeric",
+   "1 tbsp chicken stock powder",
+   "200 ml water",
+   "3 garlic cloves, crushed (optional)",
+   "1 onion, diced (optional)",
+   "½ tsp salt",
+   "1 tbsp soy sauce"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g chicken breast, diced",
+    "g": 600.0
+   },
+   {
+    "key": "chickpeas",
+    "name": "Chickpeas",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chickpeas, drained and rinsed",
+    "g": 240.0
+   },
+   {
+    "key": "coconut-cream",
+    "name": "Coconut cream",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 ml coconut cream",
+    "g": 400.0
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup frozen peas",
+    "g": 140.0
+   },
+   {
+    "key": "frozen-spinach",
+    "name": "Frozen spinach",
+    "aisle": "Frozen",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup frozen spinach",
+    "g": 150.0
+   },
+   {
+    "key": "curry-powder",
+    "name": "Curry powder",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp curry powder or garam masala",
+    "g": 14.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "turmeric",
+    "name": "Turmeric",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp ground turmeric",
+    "g": 1.2
+   },
+   {
+    "key": "stock-powder",
+    "name": "Stock powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp chicken stock powder",
+    "g": 8.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": true,
+    "raw": "3 garlic cloves, crushed (optional)",
+    "g": 15.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": true,
+    "raw": "1 onion, diced (optional)",
+    "g": 150.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp salt",
+    "g": 2.5
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp soy sauce",
+    "g": 18.0
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 530,
+   "protein": 45,
+   "carbs": 24,
+   "fat": 28,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick"
+  ],
+  "storage": [
+   "Freezes well for up to 3 months."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Lentil Coconut Curry",
   "servings": "6",
   "time": "Prep 10 min, cook 12 min pressure + 10 min natural release",
