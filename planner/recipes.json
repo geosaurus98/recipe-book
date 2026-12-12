@@ -41463,6 +41463,263 @@
  },
  {
   "method": "stovetop",
+  "title": "Cumin Lamb Stir-Fry",
+  "servings": "4",
+  "time": "15 min prep + 10 min",
+  "intro": "Xinjiang-style lamb: thin strips seared with lots of cumin, chilli, capsicum and onion. Fast, punchy and naturally low in carbs.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g lamb leg steaks, fat trimmed, thinly sliced"
+     },
+     {
+      "text": "2 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "2 tsp cornflour"
+     },
+     {
+      "text": "1 tbsp ground cumin"
+     },
+     {
+      "text": "1 tsp chilli flakes"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 red onion, sliced"
+     },
+     {
+      "text": "2 capsicums, sliced"
+     },
+     {
+      "text": "300 g green beans, halved"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     },
+     {
+      "text": "Fresh coriander and spring onion, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Toss the lamb with half the soy, the cornflour, cumin and chilli."
+     },
+     {
+      "text": "Heat half the oil in a wok until smoking. Stir-fry the lamb in two batches for 2 minutes each until browned. Set aside."
+     },
+     {
+      "text": "Add the rest of the oil, the onion, capsicums and beans with 2 tbsp water. Stir-fry 3–4 minutes."
+     },
+     {
+      "text": "Add the garlic for 30 seconds, then return the lamb with the rest of the soy and the vinegar. Toss and serve with coriander and spring onion."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge."
+     },
+     {
+      "text": "Swap: beef rump strips."
+     },
+     {
+      "text": "Optional extra: 300 g cauliflower rice a serve adds about 5 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Cumin_Lamb_Stir_Fry",
+  "file": "LowCarb/Cumin_Lamb_Stir_Fry.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "800 g lamb leg steaks, fat trimmed, thinly sliced",
+   "2 tbsp reduced-salt soy sauce",
+   "2 tsp cornflour",
+   "1 tbsp ground cumin",
+   "1 tsp chilli flakes",
+   "1 tbsp oil",
+   "1 red onion, sliced",
+   "2 capsicums, sliced",
+   "300 g green beans, halved",
+   "3 garlic cloves, crushed",
+   "1 tbsp rice vinegar",
+   "Fresh coriander and spring onion, to serve"
+  ],
+  "shop": [
+   {
+    "key": "lamb-leg",
+    "name": "Lamb leg steaks or diced leg",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g lamb leg steaks, fat trimmed, thinly sliced",
+    "g": 800.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp reduced-salt soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp cornflour",
+    "g": 6.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp ground cumin",
+    "g": 7.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp chilli flakes",
+    "g": 2.5
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "red-onion",
+    "name": "Red onion",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red onion, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 capsicums, sliced",
+    "g": 320.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g green beans, halved",
+    "g": 300.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander and spring onion, to serve"
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander and spring onion, to serve"
+   }
+  ],
+  "tags": [
+   "beef",
+   "lamb"
+  ],
+  "nutrition": {
+   "kcal": 420,
+   "protein": 46,
+   "carbs": 18,
+   "fat": 18,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Lamb leg steaks or diced leg",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
   "title": "Garlic Chicken & Broccoli Stir-Fry",
   "servings": "4",
   "time": "10 min prep + 10 min",
@@ -44965,6 +45222,1183 @@
  },
  {
   "method": "oven",
+  "title": "Lamb & Eggplant Moussaka Bake",
+  "servings": "4",
+  "time": "25 min prep + 35 min",
+  "intro": "A lighter moussaka: cinnamon-spiced lamb and beef in tomato sauce, layered with roasted eggplant, topped with a cottage cheese and egg custard instead of béchamel.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 large eggplants (about 800 g), sliced 1 cm thick"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "300 g lamb mince"
+     },
+     {
+      "text": "300 g lean beef mince"
+     },
+     {
+      "text": "1 tsp ground cinnamon"
+     },
+     {
+      "text": "2 tsp dried oregano"
+     },
+     {
+      "text": "400 g can chopped tomatoes"
+     },
+     {
+      "text": "2 tbsp tomato paste"
+     },
+     {
+      "text": "400 g low-fat cottage cheese"
+     },
+     {
+      "text": "2 eggs"
+     },
+     {
+      "text": "30 g parmesan, finely grated"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Preheat the oven to 220°C. Brush the eggplant with the oil, lay on lined trays and roast for 15–20 minutes until soft and golden."
+     },
+     {
+      "text": "Meanwhile, cook the onion in a pan for 5 minutes, add the garlic and both minces and brown. Pour off the fat."
+     },
+     {
+      "text": "Stir in the cinnamon, oregano, tomatoes and tomato paste. Simmer 10 minutes until thick. Season."
+     },
+     {
+      "text": "Blend or whisk the cottage cheese with the eggs and half the parmesan."
+     },
+     {
+      "text": "Turn the oven down to 190°C. Layer half the eggplant, the lamb, then the rest of the eggplant in a baking dish. Spread the topping over and scatter with the rest of the parmesan."
+     },
+     {
+      "text": "Bake for 30–35 minutes until set and golden. Rest 10 minutes before cutting."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge; freezes well in portions for 3 months."
+     },
+     {
+      "text": "Swap: all lamb mince for a richer moussaka (about 8 g more fat a serve)."
+     },
+     {
+      "text": "Optional extra: a big green salad on the side."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Lamb_Eggplant_Moussaka_Bake",
+  "file": "LowCarb/Lamb_Eggplant_Moussaka_Bake.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "2 large eggplants (about 800 g), sliced 1 cm thick",
+   "1 tbsp olive oil",
+   "1 onion, finely diced",
+   "3 garlic cloves, crushed",
+   "300 g lamb mince",
+   "300 g lean beef mince",
+   "1 tsp ground cinnamon",
+   "2 tsp dried oregano",
+   "400 g can chopped tomatoes",
+   "2 tbsp tomato paste",
+   "400 g low-fat cottage cheese",
+   "2 eggs",
+   "30 g parmesan, finely grated"
+  ],
+  "shop": [
+   {
+    "key": "eggplant",
+    "name": "Eggplant",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 large eggplants (about 800 g), sliced 1 cm thick",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "lamb-mince",
+    "name": "Lamb mince",
+    "aisle": "Meat & fish",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lamb mince",
+    "g": 300.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lean beef mince",
+    "g": 300.0
+   },
+   {
+    "key": "cinnamon",
+    "name": "Ground cinnamon",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cinnamon",
+    "g": 2.5
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried oregano",
+    "g": 5.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp tomato paste",
+    "g": 32.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g low-fat cottage cheese",
+    "g": 400.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 eggs",
+    "g": 110.0
+   },
+   {
+    "key": "parmesan",
+    "name": "Parmesan",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 30.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "30 g parmesan, finely grated",
+    "g": 30.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "lamb",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 580,
+   "protein": 51,
+   "carbs": 25,
+   "fat": 32,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge; freezes well in portions for 3 months."
+  ],
+  "minutes": 60,
+  "ahead": [],
+  "meat": "Lamb mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Lamb Koftas with Cauliflower Tabbouleh",
+  "servings": "4",
+  "time": "20 min prep + 12 min",
+  "intro": "Spiced lamb koftas with a herby cauliflower “tabbouleh” and a garlicky yoghurt sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "300 g lamb mince"
+     },
+     {
+      "text": "300 g lean beef mince"
+     },
+     {
+      "text": "1 small onion, grated"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "1 tsp ground coriander"
+     },
+     {
+      "text": "1 tsp smoked paprika"
+     },
+     {
+      "text": "½ tsp ground cinnamon"
+     },
+     {
+      "group": "Tabbouleh and sauce"
+     },
+     {
+      "text": "500 g cauliflower"
+     },
+     {
+      "text": "1 large bunch flat-leaf parsley, chopped"
+     },
+     {
+      "text": "Handful of mint, chopped"
+     },
+     {
+      "text": "250 g cherry tomatoes, quartered"
+     },
+     {
+      "text": "1 telegraph cucumber, diced"
+     },
+     {
+      "text": "3 tbsp lemon juice"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "250 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix both minces, the onion, garlic, spices and 1 tsp salt. Shape into 12 sausage shapes."
+     },
+     {
+      "text": "Blitz or grate the cauliflower into rice. Microwave covered for 3 minutes, then spread out to cool."
+     },
+     {
+      "text": "Toss the cauliflower with the herbs, tomatoes, cucumber, 2 tbsp lemon juice, the oil and salt."
+     },
+     {
+      "text": "Mix the yoghurt with the garlic, the rest of the lemon juice and a pinch of salt."
+     },
+     {
+      "text": "Cook the koftas in a dry non-stick pan or grill pan over medium-high heat for 10–12 minutes, turning, until browned and cooked through. Serve with the tabbouleh and sauce."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Cooked koftas keep 3 days in the fridge or 3 months frozen; the tabbouleh keeps 2 days."
+     },
+     {
+      "text": "Swap: all lamb mince for a richer kofta (about 10 g more fat a serve)."
+     },
+     {
+      "text": "Optional extra: 30 g feta a serve on the tabbouleh."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Lamb_Koftas_Cauliflower_Tabbouleh",
+  "file": "LowCarb/Lamb_Koftas_Cauliflower_Tabbouleh.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "300 g lamb mince",
+   "300 g lean beef mince",
+   "1 small onion, grated",
+   "2 garlic cloves, crushed",
+   "2 tsp ground cumin",
+   "1 tsp ground coriander",
+   "1 tsp smoked paprika",
+   "½ tsp ground cinnamon",
+   "500 g cauliflower",
+   "1 large bunch flat-leaf parsley, chopped",
+   "Handful of mint, chopped",
+   "250 g cherry tomatoes, quartered",
+   "1 telegraph cucumber, diced",
+   "3 tbsp lemon juice",
+   "1 tbsp olive oil",
+   "250 g high-protein Greek yoghurt",
+   "1 garlic clove, crushed"
+  ],
+  "shop": [
+   {
+    "key": "lamb-mince",
+    "name": "Lamb mince",
+    "aisle": "Meat & fish",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lamb mince",
+    "g": 300.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lean beef mince",
+    "g": 300.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 small onion, grated",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground coriander",
+    "g": 2.5
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp smoked paprika",
+    "g": 2.5
+   },
+   {
+    "key": "cinnamon",
+    "name": "Ground cinnamon",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp ground cinnamon",
+    "g": 1.2
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g cauliflower",
+    "g": 500.0
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 large bunch flat-leaf parsley, chopped",
+    "g": 20.0
+   },
+   {
+    "key": "mint",
+    "name": "Fresh mint",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Handful of mint, chopped"
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cherry tomatoes, quartered",
+    "g": 250.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 telegraph cucumber, diced",
+    "g": 300.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.5,
+    "unit": "",
+    "optional": false,
+    "raw": "3 tbsp lemon juice",
+    "g": 60.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g high-protein Greek yoghurt",
+    "g": 250.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   }
+  ],
+  "tags": [
+   "beef",
+   "lamb",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 470,
+   "protein": 39,
+   "carbs": 21,
+   "fat": 27,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "low-carb"
+  ],
+  "storage": [
+   "Cooked koftas keep 3 days in the fridge or 3 months frozen; the tabbouleh keeps 2 days."
+  ],
+  "minutes": 32,
+  "ahead": [],
+  "meat": "Lamb mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Lamb Rogan Josh with Cauliflower Rice",
+  "servings": "4",
+  "time": "15 min prep + 1 hour",
+  "intro": "A rich Kashmiri-style curry of lean lamb simmered in tomato and warm spices until tender, finished with yoghurt and served over cauliflower rice.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g diced lamb leg, fat trimmed"
+     },
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp ground coriander"
+     },
+     {
+      "text": "2 tsp sweet paprika"
+     },
+     {
+      "text": "1 tsp garam masala"
+     },
+     {
+      "text": "½ tsp chilli powder"
+     },
+     {
+      "text": "1 cinnamon stick"
+     },
+     {
+      "text": "400 g can chopped tomatoes"
+     },
+     {
+      "text": "1 cup reduced-salt beef stock"
+     },
+     {
+      "text": "150 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "800 g cauliflower"
+     },
+     {
+      "text": "Fresh coriander, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Brown the lamb in the oil in a heavy pot over high heat, in two batches. Set aside."
+     },
+     {
+      "text": "Lower the heat, cook the onion for 5 minutes, then the garlic, ginger and spices for 1 minute."
+     },
+     {
+      "text": "Add the tomatoes, stock and lamb. Cover and simmer gently for 50–60 minutes until the lamb is tender."
+     },
+     {
+      "text": "Take off the heat and stir through the yoghurt a spoonful at a time."
+     },
+     {
+      "text": "Grate or blitz the cauliflower into rice and microwave covered for 4–5 minutes. Serve the curry over it with coriander."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The curry keeps 4 days in the fridge or 3 months frozen (add the yoghurt after reheating)."
+     },
+     {
+      "text": "Swap: Instant Pot on High for 20 minutes with a 10-minute natural release."
+     },
+     {
+      "text": "Optional extra: 100 g spinach stirred in at the end."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Lamb_Rogan_Josh_Cauliflower",
+  "file": "LowCarb/Lamb_Rogan_Josh_Cauliflower.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "800 g diced lamb leg, fat trimmed",
+   "2 tsp oil",
+   "1 onion, finely diced",
+   "4 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "2 tsp ground cumin",
+   "2 tsp ground coriander",
+   "2 tsp sweet paprika",
+   "1 tsp garam masala",
+   "½ tsp chilli powder",
+   "1 cinnamon stick",
+   "400 g can chopped tomatoes",
+   "1 cup reduced-salt beef stock",
+   "150 g high-protein Greek yoghurt",
+   "800 g cauliflower",
+   "Fresh coriander, to serve"
+  ],
+  "shop": [
+   {
+    "key": "lamb-leg",
+    "name": "Lamb leg steaks or diced leg",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g diced lamb leg, fat trimmed",
+    "g": 800.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground coriander",
+    "g": 5.0
+   },
+   {
+    "key": "paprika",
+    "name": "Paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp sweet paprika",
+    "g": 5.0
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garam masala",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-powder",
+    "name": "Chilli powder",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli powder",
+    "g": 1.2
+   },
+   {
+    "key": "cinnamon",
+    "name": "Ground cinnamon",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 cinnamon stick",
+    "g": 1.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup reduced-salt beef stock",
+    "g": 250.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g high-protein Greek yoghurt",
+    "g": 150.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g cauliflower",
+    "g": 800.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander, to serve"
+   }
+  ],
+  "tags": [
+   "lamb"
+  ],
+  "nutrition": {
+   "kcal": 470,
+   "protein": 52,
+   "carbs": 23,
+   "fat": 20,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "The curry keeps 4 days in the fridge or 3 months frozen (add the yoghurt after reheating)."
+  ],
+  "minutes": 75,
+  "ahead": [],
+  "meat": "Lamb leg steaks or diced leg",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Lamb Souvlaki with Greek Salad",
+  "servings": "4",
+  "time": "15 min prep + 10 min (plus 15 min marinating)",
+  "intro": "Lemon, garlic and oregano lamb, seared hot, with a chunky Greek salad and tzatziki instead of pita.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g lamb leg steaks, fat trimmed, cut into 3 cm pieces"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp dried oregano"
+     },
+     {
+      "group": "Salad and tzatziki"
+     },
+     {
+      "text": "2 telegraph cucumbers"
+     },
+     {
+      "text": "400 g tomatoes, chopped"
+     },
+     {
+      "text": "1 red onion, thinly sliced"
+     },
+     {
+      "text": "1 green capsicum, chopped"
+     },
+     {
+      "text": "50 g Kalamata olives"
+     },
+     {
+      "text": "60 g feta, crumbled"
+     },
+     {
+      "text": "250 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     },
+     {
+      "text": "Fresh mint or dill"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Toss the lamb with the lemon juice, oil, garlic, oregano and 1 tsp salt. Leave 15 minutes, or overnight in the fridge. Thread onto skewers if you like."
+     },
+     {
+      "text": "Grate half a cucumber, squeeze out the water and mix with the yoghurt, garlic, herbs and a pinch of salt."
+     },
+     {
+      "text": "Chop the rest of the cucumber and toss with the tomatoes, onion, capsicum and olives. Top with feta."
+     },
+     {
+      "text": "Sear the lamb in a very hot frying pan, grill pan or barbecue for 6–8 minutes, turning, until browned outside and pink inside."
+     },
+     {
+      "text": "Serve with the salad and tzatziki."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Cooked lamb keeps 3 days in the fridge; the salad is best on the day."
+     },
+     {
+      "text": "Swap: chicken thighs or pork loin, cooked through."
+     },
+     {
+      "text": "Optional extra: one small wholemeal pita a serve adds about 25 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Lamb_Souvlaki_Greek_Salad",
+  "file": "LowCarb/Lamb_Souvlaki_Greek_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "800 g lamb leg steaks, fat trimmed, cut into 3 cm pieces",
+   "2 tbsp lemon juice",
+   "1 tbsp olive oil",
+   "3 garlic cloves, crushed",
+   "2 tsp dried oregano",
+   "2 telegraph cucumbers",
+   "400 g tomatoes, chopped",
+   "1 red onion, thinly sliced",
+   "1 green capsicum, chopped",
+   "50 g Kalamata olives",
+   "60 g feta, crumbled",
+   "250 g high-protein Greek yoghurt",
+   "1 garlic clove, crushed",
+   "Fresh mint or dill"
+  ],
+  "shop": [
+   {
+    "key": "lamb-leg",
+    "name": "Lamb leg steaks or diced leg",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g lamb leg steaks, fat trimmed, cut into 3 cm pieces",
+    "g": 800.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp dried oregano",
+    "g": 5.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 telegraph cucumbers",
+    "g": 600.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g tomatoes, chopped",
+    "g": 400.0
+   },
+   {
+    "key": "red-onion",
+    "name": "Red onion",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red onion, thinly sliced",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 green capsicum, chopped",
+    "g": 160.0
+   },
+   {
+    "key": "olives",
+    "name": "Olives",
+    "aisle": "Cans, jars & pulses",
+    "qty": 50.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "50 g Kalamata olives",
+    "g": 50.0
+   },
+   {
+    "key": "feta",
+    "name": "Feta",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 60.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "60 g feta, crumbled",
+    "g": 60.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g high-protein Greek yoghurt",
+    "g": 250.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   },
+   {
+    "key": "mint",
+    "name": "Fresh mint",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Fresh mint or dill"
+   }
+  ],
+  "tags": [
+   "beef",
+   "lamb"
+  ],
+  "nutrition": {
+   "kcal": 530,
+   "protein": 53,
+   "carbs": 21,
+   "fat": 26,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Cooked lamb keeps 3 days in the fridge; the salad is best on the day."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Lamb leg steaks or diced leg",
+  "palmer": false
+ },
+ {
+  "method": "oven",
   "title": "Lemon & Herb Chicken Tray Bake",
   "servings": "4",
   "time": "10 min prep + 30 min",
@@ -48373,6 +49807,277 @@
   "palmer": false
  },
  {
+  "method": "slow",
+  "title": "Slow Cooker Moroccan Lamb Tagine",
+  "servings": "4",
+  "time": "15 min prep + 6–8 hours",
+  "intro": "Lamb slow-cooked with ras el hanout, tomatoes, courgettes, capsicum and olives until meltingly tender. Serve with cauliflower couscous.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "900 g diced lamb leg, fat trimmed"
+     },
+     {
+      "text": "2 tbsp ras el hanout or Moroccan seasoning"
+     },
+     {
+      "text": "1 onion, sliced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "400 g can chopped tomatoes"
+     },
+     {
+      "text": "1 cup reduced-salt chicken stock"
+     },
+     {
+      "text": "2 courgettes, cut into chunks"
+     },
+     {
+      "text": "1 red capsicum, cut into chunks"
+     },
+     {
+      "text": "50 g green olives"
+     },
+     {
+      "text": "1 lemon, zest and juice"
+     },
+     {
+      "text": "600 g cauliflower, to serve"
+     },
+     {
+      "text": "Fresh coriander and parsley, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Toss the lamb with the spice mix and 1 tsp salt. Put the onion, garlic and ginger in the slow cooker and the lamb on top."
+     },
+     {
+      "text": "Pour over the tomatoes and stock."
+     },
+     {
+      "text": "Cook on low for 6–7 hours or high for 4 hours."
+     },
+     {
+      "text": "Add the courgettes and capsicum for the last 1 hour (or 30 minutes on high)."
+     },
+     {
+      "text": "Stir in the olives, lemon zest and juice. Serve over grated, microwaved cauliflower with herbs."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months in the freezer."
+     },
+     {
+      "text": "Swap: boneless lamb shoulder, fat trimmed, for a richer stew."
+     },
+     {
+      "text": "Optional extra: 100 g chickpeas a serve adds about 15 g carbs."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Slow_Cooker_Moroccan_Lamb_Tagine",
+  "file": "LowCarb/Slow_Cooker_Moroccan_Lamb_Tagine.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Slow cooker",
+  "ingredients": [
+   "900 g diced lamb leg, fat trimmed",
+   "2 tbsp ras el hanout or Moroccan seasoning",
+   "1 onion, sliced",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "400 g can chopped tomatoes",
+   "1 cup reduced-salt chicken stock",
+   "2 courgettes, cut into chunks",
+   "1 red capsicum, cut into chunks",
+   "50 g green olives",
+   "1 lemon, zest and juice",
+   "600 g cauliflower, to serve",
+   "Fresh coriander and parsley, to serve"
+  ],
+  "shop": [
+   {
+    "key": "lamb-leg",
+    "name": "Lamb leg steaks or diced leg",
+    "aisle": "Meat & fish",
+    "qty": 900.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "900 g diced lamb leg, fat trimmed",
+    "g": 900.0
+   },
+   {
+    "key": "ras-el-hanout-or-moroccan-seasoning",
+    "name": "Ras el hanout or moroccan seasoning",
+    "aisle": null,
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp ras el hanout or Moroccan seasoning"
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 g can chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup reduced-salt chicken stock",
+    "g": 250.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 courgettes, cut into chunks",
+    "g": 400.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red capsicum, cut into chunks",
+    "g": 160.0
+   },
+   {
+    "key": "olives",
+    "name": "Olives",
+    "aisle": "Cans, jars & pulses",
+    "qty": 50.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "50 g green olives",
+    "g": 50.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 lemon, zest and juice",
+    "g": 40.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": true,
+    "raw": "600 g cauliflower, to serve",
+    "g": 600.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander and parsley, to serve"
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander and parsley, to serve"
+   }
+  ],
+  "tags": [
+   "lamb"
+  ],
+  "nutrition": {
+   "kcal": 430,
+   "protein": 51,
+   "carbs": 15,
+   "fat": 18,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months in the freezer."
+  ],
+  "minutes": 495,
+  "ahead": [],
+  "meat": "Lamb leg steaks or diced leg",
+  "palmer": false
+ },
+ {
   "method": "pressure",
   "title": "Instant Pot Beef & Cabbage Chilli",
   "servings": "4",
@@ -49133,6 +50838,241 @@
   "minutes": 45,
   "ahead": [],
   "meat": "Pork shoulder",
+  "palmer": false
+ },
+ {
+  "method": "pressure",
+  "title": "Instant Pot Rosemary & Garlic Lamb with Cauliflower Mash",
+  "servings": "4",
+  "time": "15 min prep + 1 hour",
+  "intro": "Boneless lamb shoulder pressure-cooked with rosemary, garlic and a little red wine vinegar until it falls apart. Served with cauliflower mash and the cooking juices.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "800 g lamb shoulder, boneless, fat trimmed, cut into 4 pieces"
+     },
+     {
+      "text": "2 tsp oil"
+     },
+     {
+      "text": "6 garlic cloves, sliced"
+     },
+     {
+      "text": "2 tbsp chopped fresh rosemary (or 2 tsp dried)"
+     },
+     {
+      "text": "1 onion, sliced"
+     },
+     {
+      "text": "1 cup reduced-salt beef stock"
+     },
+     {
+      "text": "1 tbsp red wine vinegar"
+     },
+     {
+      "text": "1 tbsp Dijon mustard"
+     },
+     {
+      "text": "800 g cauliflower, cut into florets"
+     },
+     {
+      "text": "150 g low-fat cottage cheese"
+     },
+     {
+      "text": "300 g green beans, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Season the lamb with salt and pepper. On Sauté, brown it well in the oil. Set aside."
+     },
+     {
+      "text": "Cook the onion, garlic and rosemary for 2 minutes. Pour in the stock and vinegar and scrape the base clean. Stir in the mustard."
+     },
+     {
+      "text": "Return the lamb. Pressure cook on High for 50 minutes, then a 15-minute natural release."
+     },
+     {
+      "text": "Meanwhile, steam the cauliflower until very soft, then mash or blitz with the cottage cheese. Steam the beans."
+     },
+     {
+      "text": "Shred the lamb. Skim the fat off the juices and simmer on Sauté for 5 minutes to reduce. Spoon over the lamb and mash."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge or 3 months frozen with the juices."
+     },
+     {
+      "text": "Swap: slow cooker on low for 8 hours."
+     },
+     {
+      "text": "Optional extra: a squeeze of lemon and chopped mint over the top."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-IP_Rosemary_Garlic_Lamb_Shoulder",
+  "file": "LowCarb/IP_Rosemary_Garlic_Lamb_Shoulder.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Instant Pot",
+  "ingredients": [
+   "800 g lamb shoulder, boneless, fat trimmed, cut into 4 pieces",
+   "2 tsp oil",
+   "6 garlic cloves, sliced",
+   "2 tbsp chopped fresh rosemary (or 2 tsp dried)",
+   "1 onion, sliced",
+   "1 cup reduced-salt beef stock",
+   "1 tbsp red wine vinegar",
+   "1 tbsp Dijon mustard",
+   "800 g cauliflower, cut into florets",
+   "150 g low-fat cottage cheese",
+   "300 g green beans, to serve"
+  ],
+  "shop": [
+   {
+    "key": "lamb-shoulder",
+    "name": "Lamb shoulder",
+    "aisle": "Meat & fish",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g lamb shoulder, boneless, fat trimmed, cut into 4 pieces",
+    "g": 800.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp oil",
+    "g": 9.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 6.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "6 garlic cloves, sliced",
+    "g": 30.0
+   },
+   {
+    "key": "rosemary",
+    "name": "Rosemary",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp chopped fresh rosemary (or 2 tsp dried)",
+    "g": 14.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup reduced-salt beef stock",
+    "g": 250.0
+   },
+   {
+    "key": "wine",
+    "name": "Wine (for cooking)",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp red wine vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp Dijon mustard",
+    "g": 15.0
+   },
+   {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aisle": "Fruit & veg",
+    "qty": 800.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "800 g cauliflower, cut into florets",
+    "g": 800.0
+   },
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g low-fat cottage cheese",
+    "g": 150.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": true,
+    "raw": "300 g green beans, to serve",
+    "g": 300.0
+   }
+  ],
+  "tags": [
+   "lamb"
+  ],
+  "nutrition": {
+   "kcal": 510,
+   "protein": 50,
+   "carbs": 20,
+   "fat": 27,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge or 3 months frozen with the juices."
+  ],
+  "minutes": 75,
+  "ahead": [],
+  "meat": "Lamb shoulder",
   "palmer": false
  },
  {
