@@ -58,7 +58,7 @@ NUTR = {
     "schnitzel": n(120, 22, 0, 3, each=150), "sausages": n(260, 13, 5, 21, each=70),
     "bacon": n(270, 15, 1, 23, each=30), "ham": n(120, 18, 2, 4, slice=20),
     "chorizo": n(455, 24, 2, 38), "salmon": n(200, 20, 0, 13, each=150),
-    "tuna": n(110, 25, 0, 1, can=150), "prawns": n(70, 16, 0, 1),
+    "tuna": n(110, 25, 0, 1, can=150), "tinned-salmon": n(150, 23, 0, 6, can=210), "prawns": n(70, 16, 0, 1),
     # Cans and pulses (beans drained; lentils and split peas dry)
     "black-beans": n(115, 7.5, 16, 0.5, can=240, cup=170),
     "kidney-beans": n(105, 7, 14, 0.5, can=240, cup=170),

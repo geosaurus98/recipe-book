@@ -364,7 +364,7 @@ DIET_LABELS = {
     "quick": "Under 30 min", "leftovers": "Uses leftovers", "low-carb": "Low carb",
 }
 LOW_CARB = 15  # g carbs a serve or less
-NOT_VEGETARIAN = {"chicken-stock", "beef-stock", "fish-sauce", "oyster-sauce", "tuna", "prawns"}
+NOT_VEGETARIAN = {"chicken-stock", "beef-stock", "fish-sauce", "oyster-sauce", "tuna", "tinned-salmon", "prawns"}
 DAIRY = {"milk", "cream", "sour-cream", "cream-cheese", "cottage-cheese", "greek-yoghurt", "yoghurt",
          "butter", "cheese", "mozzarella", "parmesan", "feta", "halloumi", "ricotta", "milk-powder",
          "protein-powder", "evaporated-milk"}
