@@ -23150,7 +23150,7 @@
   "method": null,
   "title": "Creamy Garlic & Herb Chicken with Mushrooms & Spinach",
   "servings": "2",
-  "time": "15 min prep + 25 min (plus 15–30 min marinating)",
+  "time": "15 min prep + 25 min",
   "intro": "A rich, creamy chicken skillet with golden mushrooms, melted mozzarella, Italian-style herbs and a subtle mustard kick. High in protein, lower in carbs and made without ordinary cream.",
   "sections": [
    {
@@ -23233,7 +23233,7 @@
     "heading": "Method",
     "items": [
      {
-      "text": "**Season the chicken.** Mix the chicken with the paprika, herbs, chilli, salt, pepper and oil. Marinate in the fridge for 15–30 minutes while you prepare everything else."
+      "text": "**Season the chicken.** Mix the chicken with the paprika, herbs, chilli, salt, pepper and oil. You can cook it straight away. Optional, for more flavour: leave it in the fridge for 15–30 minutes while you prepare everything else."
      },
      {
       "text": "**Cook the chicken.** Heat half the butter in a large frying pan over medium-high heat. Fry the chicken for 5–7 minutes, turning, until golden. Set aside — it finishes cooking in the sauce."
@@ -23525,7 +23525,7 @@
    "Refrigerate within two hours of cooking and eat within 3 days.",
    "Reheat gently in the microwave, stirring halfway, until steaming hot."
   ],
-  "minutes": 70,
+  "minutes": 40,
   "ahead": [],
   "meat": "Chicken breast or tenderloins",
   "palmer": false
@@ -42106,7 +42106,7 @@
   "method": "stovetop",
   "title": "Garlic & Ginger Beef Schnitzel Stir-Fry",
   "servings": "4",
-  "time": "10 min prep + 20 min (plus 30–60 min marinating)",
+  "time": "10 min prep + 20 min",
   "intro": "A high-protein, low-carb Chinese-style stir-fry with tender beef, plenty of vegetables and a savoury garlic and oyster sauce. Naturally lactose-free.",
   "sections": [
    {
@@ -42114,7 +42114,7 @@
     "heading": "Ingredients",
     "items": [
      {
-      "group": "Beef marinade"
+      "group": "Beef seasoning"
      },
      {
       "text": "500 g beef schnitzel, sliced into strips"
@@ -42204,7 +42204,7 @@
     "heading": "Method",
     "items": [
      {
-      "text": "**Marinate the beef.** Slice the schnitzel against the grain into strips 1–2 cm wide. Mix with all the marinade ingredients. Cover and refrigerate for 30–60 minutes, or several hours if you haven't added baking soda."
+      "text": "**Season the beef.** Slice the schnitzel against the grain into strips 1–2 cm wide and mix with all the seasoning ingredients. You can cook it straight away. Optional, for more flavour and more tender beef: cover and refrigerate for 30–60 minutes, or several hours if you haven't added baking soda."
      },
      {
       "text": "**Make the sauce.** Stir all the sauce ingredients together in a small bowl until the cornflour and stock powder dissolve. If cooking rice for others, start it now."
@@ -42227,6 +42227,9 @@
     "kind": "notes",
     "heading": "Notes",
     "items": [
+     {
+      "text": "Marinating is optional: the beef is good cooked straight away, but 30–60 minutes in the fridge gives deeper flavour and more tender strips."
+     },
      {
       "text": "About 320–390 kcal, 33–40 g protein and 10–16 g digestible carbs a serve, depending on your vegetable mix and sauces."
      },
@@ -42534,12 +42537,14 @@
   },
   "diet": [
    "dairy-free",
+   "quick",
    "low-carb"
   ],
   "storage": [
+   "Marinating is optional: the beef is good cooked straight away, but 30–60 minutes in the fridge gives deeper flavour and more tender strips.",
    "Keeps 3 days in the fridge or 3 months frozen (the vegetables soften)."
   ],
-  "minutes": 90,
+  "minutes": 30,
   "ahead": [],
   "meat": "Beef schnitzel",
   "palmer": false
@@ -46947,7 +46952,7 @@
   "method": "stovetop",
   "title": "Lamb Souvlaki with Greek Salad",
   "servings": "4",
-  "time": "15 min prep + 10 min (plus 15 min marinating)",
+  "time": "15 min prep + 10 min",
   "intro": "Lemon, garlic and oregano lamb, seared hot, with a chunky Greek salad and tzatziki instead of pita.",
   "sections": [
    {
@@ -47006,7 +47011,7 @@
     "heading": "Method",
     "items": [
      {
-      "text": "Toss the lamb with the lemon juice, oil, garlic, oregano and 1 tsp salt. Leave 15 minutes, or overnight in the fridge. Thread onto skewers if you like."
+      "text": "Toss the lamb with the lemon juice, oil, garlic, oregano and 1 tsp salt. You can cook it straight away. Optional, for more flavour: leave it 15 minutes, or overnight in the fridge. Thread onto skewers if you like."
      },
      {
       "text": "Grate half a cucumber, squeeze out the water and mix with the yoghurt, garlic, herbs and a pinch of salt."
@@ -47213,12 +47218,13 @@
    "count": 4
   },
   "diet": [
+   "quick",
    "low-carb"
   ],
   "storage": [
    "Cooked lamb keeps 3 days in the fridge; the salad is best on the day."
   ],
-  "minutes": 40,
+  "minutes": 25,
   "ahead": [],
   "meat": "Lamb leg steaks or diced leg",
   "palmer": false
