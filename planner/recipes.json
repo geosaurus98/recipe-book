@@ -23148,6 +23148,390 @@
  },
  {
   "method": null,
+  "title": "Creamy Garlic & Herb Chicken with Mushrooms & Spinach",
+  "servings": "2",
+  "time": "15 min prep + 25 min (plus 15–30 min marinating)",
+  "intro": "A rich, creamy chicken skillet with golden mushrooms, melted mozzarella, Italian-style herbs and a subtle mustard kick. High in protein, lower in carbs and made without ordinary cream.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "group": "Chicken and seasoning"
+     },
+     {
+      "text": "500 g chicken breast, diced"
+     },
+     {
+      "text": "2 tsp paprika"
+     },
+     {
+      "text": "1 tsp mixed herbs"
+     },
+     {
+      "text": "½ tsp dried thyme"
+     },
+     {
+      "text": "½ tsp dried basil"
+     },
+     {
+      "text": "¼ tsp chilli flakes"
+     },
+     {
+      "text": "½ tsp salt"
+     },
+     {
+      "text": "½ tsp cracked black pepper"
+     },
+     {
+      "text": "1 tsp olive oil"
+     },
+     {
+      "group": "Creamy mushroom sauce"
+     },
+     {
+      "text": "300–400 g mushrooms, sliced"
+     },
+     {
+      "text": "375 ml can evaporated milk"
+     },
+     {
+      "text": "60–80 g mozzarella, grated"
+     },
+     {
+      "text": "5–6 garlic cloves, crushed"
+     },
+     {
+      "text": "100 g frozen spinach"
+     },
+     {
+      "text": "10 g butter"
+     },
+     {
+      "text": "1 tsp chicken stock powder"
+     },
+     {
+      "text": "½ tsp hot English mustard"
+     },
+     {
+      "text": "1 tsp Worcestershire sauce"
+     },
+     {
+      "text": "½ tsp dried parsley"
+     },
+     {
+      "text": "Small pinch of nutmeg"
+     },
+     {
+      "text": "Cracked black pepper, to taste"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Season the chicken.** Mix the chicken with the paprika, herbs, chilli, salt, pepper and oil. Marinate in the fridge for 15–30 minutes while you prepare everything else."
+     },
+     {
+      "text": "**Cook the chicken.** Heat half the butter in a large frying pan over medium-high heat. Fry the chicken for 5–7 minutes, turning, until golden. Set aside — it finishes cooking in the sauce."
+     },
+     {
+      "text": "**Cook the mushrooms.** Add the rest of the butter to the unwashed pan. Fry the mushrooms for 5–7 minutes until golden and most of their liquid has evaporated. Add the garlic for 30–60 seconds."
+     },
+     {
+      "text": "**Make the sauce.** Turn to medium-low and add the evaporated milk, stock powder, mustard, Worcestershire, parsley, nutmeg and pepper. Stir, scraping up the browned bits. Don't add water to the stock powder. Simmer uncovered for 5–10 minutes to thicken."
+     },
+     {
+      "text": "**Combine.** Return the chicken and add the frozen spinach. Simmer gently for 5–7 minutes, stirring now and then, until the spinach is hot, the sauce has thickened and the chicken reaches 75°C inside."
+     },
+     {
+      "text": "**Add the mozzarella.** Turn the heat to low and stir in the mozzarella gradually until melted. Don't let it boil once the cheese is in. Taste and adjust the mustard, pepper, salt or chilli."
+     },
+     {
+      "text": "**Serve.** Divide into two. Eat on its own or with steamed broccoli, green beans or cauliflower."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "About 650–730 kcal, 75–85 g protein, 24–30 g digestible carbs and 25–32 g fat a serve, depending on the evaporated milk and mozzarella."
+     },
+     {
+      "text": "Refrigerate within two hours of cooking and eat within 3 days. Reheat gently in the microwave, stirring halfway, until steaming hot."
+     },
+     {
+      "text": "Stricter low-carb version: use about 200 ml reduced cream instead of the evaporated milk, or 150 ml evaporated milk and less sauce. The full can takes it over a 15 g carb target."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Creamy_Garlic_Herb_Chicken_Mushroom",
+  "file": "Stovetop/Creamy_Garlic_Herb_Chicken_Mushroom.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "500 g chicken breast, diced",
+   "2 tsp paprika",
+   "1 tsp mixed herbs",
+   "½ tsp dried thyme",
+   "½ tsp dried basil",
+   "¼ tsp chilli flakes",
+   "½ tsp salt",
+   "½ tsp cracked black pepper",
+   "1 tsp olive oil",
+   "300–400 g mushrooms, sliced",
+   "375 ml can evaporated milk",
+   "60–80 g mozzarella, grated",
+   "5–6 garlic cloves, crushed",
+   "100 g frozen spinach",
+   "10 g butter",
+   "1 tsp chicken stock powder",
+   "½ tsp hot English mustard",
+   "1 tsp Worcestershire sauce",
+   "½ tsp dried parsley",
+   "Small pinch of nutmeg",
+   "Cracked black pepper, to taste"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g chicken breast, diced",
+    "g": 500.0
+   },
+   {
+    "key": "paprika",
+    "name": "Paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp paprika",
+    "g": 5.0
+   },
+   {
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp mixed herbs",
+    "g": 2.5
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp dried thyme",
+    "g": 1.2
+   },
+   {
+    "key": "basil",
+    "name": "Fresh basil",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp dried basil",
+    "g": 0.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 0.25,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "¼ tsp chilli flakes",
+    "g": 0.6
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp salt",
+    "g": 2.5
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp cracked black pepper",
+    "g": 2.5
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp olive oil",
+    "g": 4.5
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300–400 g mushrooms, sliced",
+    "g": 400.0
+   },
+   {
+    "key": "evaporated-milk",
+    "name": "Evaporated milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 375.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "375 ml can evaporated milk",
+    "g": 375.0
+   },
+   {
+    "key": "mozzarella",
+    "name": "Mozzarella",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 80.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "60–80 g mozzarella, grated",
+    "g": 80.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 6.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "5–6 garlic cloves, crushed",
+    "g": 30.0
+   },
+   {
+    "key": "frozen-spinach",
+    "name": "Frozen spinach",
+    "aisle": "Frozen",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g frozen spinach",
+    "g": 100.0
+   },
+   {
+    "key": "butter",
+    "name": "Butter",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 10.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "10 g butter",
+    "g": 10.0
+   },
+   {
+    "key": "stock-powder",
+    "name": "Stock powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp chicken stock powder",
+    "g": 3.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp hot English mustard",
+    "g": 2.5
+   },
+   {
+    "key": "worcestershire",
+    "name": "Worcestershire sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp Worcestershire sauce",
+    "g": 6.0
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp dried parsley",
+    "g": 0.5
+   },
+   {
+    "key": "nutmeg",
+    "name": "Nutmeg",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Small pinch of nutmeg"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Cracked black pepper, to taste"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 700,
+   "protein": 90,
+   "carbs": 37,
+   "fat": 23,
+   "per": "serving",
+   "count": 2
+  },
+  "diet": [],
+  "storage": [
+   "Refrigerate within two hours of cooking and eat within 3 days.",
+   "Reheat gently in the microwave, stirring halfway, until steaming hot."
+  ],
+  "minutes": 70,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Creamy Garlic Chicken Pasta",
   "servings": "4",
   "time": "30 min",
@@ -41716,6 +42100,448 @@
   "minutes": 25,
   "ahead": [],
   "meat": "Lamb leg steaks or diced leg",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Garlic & Ginger Beef Schnitzel Stir-Fry",
+  "servings": "4",
+  "time": "10 min prep + 20 min (plus 30–60 min marinating)",
+  "intro": "A high-protein, low-carb Chinese-style stir-fry with tender beef, plenty of vegetables and a savoury garlic and oyster sauce. Naturally lactose-free.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "group": "Beef marinade"
+     },
+     {
+      "text": "500 g beef schnitzel, sliced into strips"
+     },
+     {
+      "text": "1 tbsp soy sauce"
+     },
+     {
+      "text": "1 tsp oyster sauce"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp grated ginger"
+     },
+     {
+      "text": "1 tsp cornflour"
+     },
+     {
+      "text": "1 tsp oil"
+     },
+     {
+      "text": "½ tsp black pepper"
+     },
+     {
+      "text": "¼ tsp baking soda (optional)"
+     },
+     {
+      "group": "Vegetables"
+     },
+     {
+      "text": "750 g–1 kg frozen stir-fry vegetable mix"
+     },
+     {
+      "text": "200 g frozen shelled edamame"
+     },
+     {
+      "text": "250 g mushrooms, sliced (optional)"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "group": "Stir-fry sauce"
+     },
+     {
+      "text": "2 tbsp soy sauce"
+     },
+     {
+      "text": "2 tbsp oyster sauce"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp grated ginger"
+     },
+     {
+      "text": "½ tsp beef stock powder (optional)"
+     },
+     {
+      "text": "½ tsp chilli flakes"
+     },
+     {
+      "text": "30–50 ml water"
+     },
+     {
+      "text": "1 tsp cornflour"
+     },
+     {
+      "text": "1 tsp sesame oil (optional)"
+     },
+     {
+      "group": "To serve"
+     },
+     {
+      "text": "Sesame seeds and spring onions (optional)"
+     },
+     {
+      "text": "Rice or noodles for anyone not eating low-carb (optional)"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Marinate the beef.** Slice the schnitzel against the grain into strips 1–2 cm wide. Mix with all the marinade ingredients. Cover and refrigerate for 30–60 minutes, or several hours if you haven't added baking soda."
+     },
+     {
+      "text": "**Make the sauce.** Stir all the sauce ingredients together in a small bowl until the cornflour and stock powder dissolve. If cooking rice for others, start it now."
+     },
+     {
+      "text": "**Sear the beef (3–5 minutes).** Heat a wok or large frying pan over high heat with half the oil. Stir-fry the beef in two batches for 1–2 minutes each until browned. Set aside on a plate — it finishes cooking later."
+     },
+     {
+      "text": "**Cook the vegetables (7–10 minutes).** Add the rest of the oil. If using mushrooms, fry them for 2–3 minutes first. Add the stir-fry vegetables straight from frozen and cook uncovered over high heat, stirring often. Add the edamame and cook as the packet says. Let any excess water evaporate before moving on; cook in batches if your pan is small."
+     },
+     {
+      "text": "**Combine (2–3 minutes).** Return the beef and its juices. Stir the sauce again and pour it in. Toss until the sauce thickens, the vegetables are coated and the beef is cooked through. Add a tablespoon of water at a time if it's too thick."
+     },
+     {
+      "text": "**Taste and serve.** More oyster sauce for savouriness, chilli flakes for heat, a splash of vinegar or lemon for freshness, or sesame oil for richness. Divide into four and serve yours without rice or noodles."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "About 320–390 kcal, 33–40 g protein and 10–16 g digestible carbs a serve, depending on your vegetable mix and sauces."
+     },
+     {
+      "text": "Keeps 3 days in the fridge or 3 months frozen (the vegetables soften). Microwave until steaming hot."
+     },
+     {
+      "text": "Don't defrost the vegetables first, don't overcrowd the pan, and don't add the beef back until the vegetables are ready. Taste before adding salt."
+     },
+     {
+      "text": "Use a wok or big frying pan rather than the Instant Pot: high heat and cooking the beef and vegetables separately keep the beef tender and the sauce from going watery."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Garlic_Ginger_Beef_Schnitzel_Stir_Fry",
+  "file": "LowCarb/Garlic_Ginger_Beef_Schnitzel_Stir_Fry.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "500 g beef schnitzel, sliced into strips",
+   "1 tbsp soy sauce",
+   "1 tsp oyster sauce",
+   "2 garlic cloves, crushed",
+   "1 tsp grated ginger",
+   "1 tsp cornflour",
+   "1 tsp oil",
+   "½ tsp black pepper",
+   "¼ tsp baking soda (optional)",
+   "750 g–1 kg frozen stir-fry vegetable mix",
+   "200 g frozen shelled edamame",
+   "250 g mushrooms, sliced (optional)",
+   "1 tbsp oil",
+   "2 tbsp soy sauce",
+   "2 tbsp oyster sauce",
+   "2 garlic cloves, crushed",
+   "1 tsp grated ginger",
+   "½ tsp beef stock powder (optional)",
+   "½ tsp chilli flakes",
+   "30–50 ml water",
+   "1 tsp cornflour",
+   "1 tsp sesame oil (optional)",
+   "Sesame seeds and spring onions (optional)",
+   "Rice or noodles for anyone not eating low-carb (optional)"
+  ],
+  "shop": [
+   {
+    "key": "schnitzel",
+    "name": "Beef schnitzel",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g beef schnitzel, sliced into strips",
+    "g": 500.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp soy sauce",
+    "g": 18.0
+   },
+   {
+    "key": "oyster-sauce",
+    "name": "Oyster sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp oyster sauce",
+    "g": 6.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp grated ginger",
+    "g": 2.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp cornflour",
+    "g": 3.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp oil",
+    "g": 4.5
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp black pepper",
+    "g": 2.5
+   },
+   {
+    "key": "baking-soda",
+    "name": "Baking soda",
+    "aisle": "Baking",
+    "qty": 0.25,
+    "unit": "tsp",
+    "optional": true,
+    "raw": "¼ tsp baking soda (optional)",
+    "g": 1.2
+   },
+   {
+    "key": "frozen-stir-fry",
+    "name": "Frozen stir-fry vegetables",
+    "aisle": "Frozen",
+    "qty": 750.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "750 g–1 kg frozen stir-fry vegetable mix",
+    "g": 750.0
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g frozen shelled edamame",
+    "g": 200.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": true,
+    "raw": "250 g mushrooms, sliced (optional)",
+    "g": 250.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp soy sauce",
+    "g": 36.0
+   },
+   {
+    "key": "oyster-sauce",
+    "name": "Oyster sauce",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp oyster sauce",
+    "g": 36.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp grated ginger",
+    "g": 2.0
+   },
+   {
+    "key": "stock-powder",
+    "name": "Stock powder",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": true,
+    "raw": "½ tsp beef stock powder (optional)",
+    "g": 1.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli flakes",
+    "g": 1.2
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp cornflour",
+    "g": 3.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": true,
+    "raw": "1 tsp sesame oil (optional)",
+    "g": 4.5
+   },
+   {
+    "key": "sesame-seeds",
+    "name": "Sesame or poppy seeds",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Sesame seeds and spring onions (optional)"
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Sesame seeds and spring onions (optional)"
+   },
+   {
+    "key": "rice",
+    "name": "Rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Rice or noodles for anyone not eating low-carb (optional)"
+   },
+   {
+    "key": "noodles",
+    "name": "Noodles",
+    "aisle": "Pasta, rice & grains",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Rice or noodles for anyone not eating low-carb (optional)"
+   }
+  ],
+  "tags": [
+   "beef"
+  ],
+  "nutrition": {
+   "kcal": 350,
+   "protein": 39,
+   "carbs": 22,
+   "fat": 11,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge or 3 months frozen (the vegetables soften)."
+  ],
+  "minutes": 90,
+  "ahead": [],
+  "meat": "Beef schnitzel",
   "palmer": false
  },
  {
