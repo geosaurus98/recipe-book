@@ -139,6 +139,7 @@ CANON = [
     (r"bacon|guanciale", "bacon", "Bacon", MEAT),
     (r"\bham\b", "ham", "Ham", MEAT),
     (r"chorizo", "chorizo", "Chorizo", MEAT),
+    (r"tinned salmon|canned salmon", "tinned-salmon", "Tinned salmon", CANS),
     (r"salmon", "salmon", "Salmon", MEAT),
     (r"tuna", "tuna", "Tuna", CANS),
     (r"prawn", "prawns", "Prawns", MEAT),

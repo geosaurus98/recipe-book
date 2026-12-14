@@ -40695,6 +40695,550 @@
   "palmer": false
  },
  {
+  "method": "stovetop",
+  "title": "Salmon Edamame Rainbow Bowl",
+  "servings": "4",
+  "time": "15 min prep + 10 min",
+  "intro": "Flaked pan-fried salmon on crunchy cabbage, cucumber, edamame and avocado with a soy, ginger and sesame dressing.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g salmon fillets, in 4 pieces"
+     },
+     {
+      "text": "1 tsp oil"
+     },
+     {
+      "text": "250 g frozen shelled edamame"
+     },
+     {
+      "text": "300 g red or green cabbage, finely shredded"
+     },
+     {
+      "text": "250 g cucumber, sliced"
+     },
+     {
+      "text": "1 carrot, grated"
+     },
+     {
+      "text": "1 avocado (about 100 g flesh), sliced"
+     },
+     {
+      "text": "1 tbsp sesame seeds"
+     },
+     {
+      "group": "Dressing"
+     },
+     {
+      "text": "3 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "2 tbsp rice vinegar"
+     },
+     {
+      "text": "2 tsp sesame oil"
+     },
+     {
+      "text": "2 tsp grated ginger"
+     },
+     {
+      "text": "1 tsp honey"
+     },
+     {
+      "text": "1 tbsp lime or lemon juice"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Cook the edamame as the packet says, then cool under cold water."
+     },
+     {
+      "text": "Whisk the dressing ingredients together."
+     },
+     {
+      "text": "Pat the salmon dry and cook in the oil over medium-high heat, 4 minutes on the first side and 2–3 on the other. Flake into large pieces."
+     },
+     {
+      "text": "Divide the cabbage, cucumber, carrot and edamame between four bowls. Top with the salmon and avocado, drizzle with the dressing and sprinkle with sesame seeds."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The salmon, vegetables and dressing keep separately for 2 days; add the avocado just before eating."
+     },
+     {
+      "text": "Swap: tinned salmon, drained, for a cheaper and quicker bowl."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Salmon_Edamame_Rainbow_Bowl",
+  "file": "LowCarb/Salmon_Edamame_Rainbow_Bowl.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g salmon fillets, in 4 pieces",
+   "1 tsp oil",
+   "250 g frozen shelled edamame",
+   "300 g red or green cabbage, finely shredded",
+   "250 g cucumber, sliced",
+   "1 carrot, grated",
+   "1 avocado (about 100 g flesh), sliced",
+   "1 tbsp sesame seeds",
+   "3 tbsp reduced-salt soy sauce",
+   "2 tbsp rice vinegar",
+   "2 tsp sesame oil",
+   "2 tsp grated ginger",
+   "1 tsp honey",
+   "1 tbsp lime or lemon juice"
+  ],
+  "shop": [
+   {
+    "key": "salmon",
+    "name": "Salmon",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g salmon fillets, in 4 pieces",
+    "g": 700.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp oil",
+    "g": 4.5
+   },
+   {
+    "key": "edamame",
+    "name": "Frozen edamame",
+    "aisle": "Frozen",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g frozen shelled edamame",
+    "g": 250.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g red or green cabbage, finely shredded",
+    "g": 300.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cucumber, sliced",
+    "g": 250.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 carrot, grated",
+    "g": 120.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 avocado (about 100 g flesh), sliced",
+    "g": 150.0
+   },
+   {
+    "key": "sesame-seeds",
+    "name": "Sesame or poppy seeds",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp sesame seeds",
+    "g": 9.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp reduced-salt soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp rice vinegar",
+    "g": 30.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp sesame oil",
+    "g": 9.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp grated ginger",
+    "g": 4.0
+   },
+   {
+    "key": "honey",
+    "name": "Honey",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp honey",
+    "g": 7.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lime or lemon juice",
+    "g": 20.0
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 590,
+   "protein": 46,
+   "carbs": 22,
+   "fat": 36,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Salmon",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Salmon Nicoise-Style Salad",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "Seared salmon, soft-boiled eggs, green beans and olives with a mustard-lemon dressing and no potatoes.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g salmon fillets, in 4 pieces"
+     },
+     {
+      "text": "1 tsp olive oil"
+     },
+     {
+      "text": "4 eggs"
+     },
+     {
+      "text": "300 g green beans, trimmed"
+     },
+     {
+      "text": "300 g lettuce"
+     },
+     {
+      "text": "250 g cherry tomatoes, halved"
+     },
+     {
+      "text": "50 g Kalamata olives"
+     },
+     {
+      "text": "½ red onion, thinly sliced"
+     },
+     {
+      "group": "Dressing"
+     },
+     {
+      "text": "2 tbsp olive oil"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "2 tsp Dijon mustard"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Boil the eggs for 7–8 minutes, then cool in cold water and peel. In the same water, boil the beans for 3 minutes, then drain and rinse."
+     },
+     {
+      "text": "Whisk the dressing ingredients together."
+     },
+     {
+      "text": "Season the salmon and cook in the oil over medium-high heat, 4 minutes on the first side and 2–3 on the other. Flake or slice."
+     },
+     {
+      "text": "Arrange the lettuce, beans, tomatoes, olives and onion on four plates. Add the halved eggs and salmon and spoon over the dressing."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Serve warm or cold. The parts keep separately for 2 days in the fridge."
+     },
+     {
+      "text": "Swap: drained tinned salmon or tuna for a cheaper version."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Salmon_Nicoise_Salad",
+  "file": "LowCarb/Salmon_Nicoise_Salad.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Salads & cold bowls",
+  "ingredients": [
+   "700 g salmon fillets, in 4 pieces",
+   "1 tsp olive oil",
+   "4 eggs",
+   "300 g green beans, trimmed",
+   "300 g lettuce",
+   "250 g cherry tomatoes, halved",
+   "50 g Kalamata olives",
+   "½ red onion, thinly sliced",
+   "2 tbsp olive oil",
+   "2 tbsp lemon juice",
+   "2 tsp Dijon mustard",
+   "1 garlic clove, crushed",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "salmon",
+    "name": "Salmon",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g salmon fillets, in 4 pieces",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp olive oil",
+    "g": 4.5
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 eggs",
+    "g": 220.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g green beans, trimmed",
+    "g": 300.0
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lettuce",
+    "g": 300.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cherry tomatoes, halved",
+    "g": 250.0
+   },
+   {
+    "key": "olives",
+    "name": "Olives",
+    "aisle": "Cans, jars & pulses",
+    "qty": 50.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "50 g Kalamata olives",
+    "g": 50.0
+   },
+   {
+    "key": "red-onion",
+    "name": "Red onion",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "½ red onion, thinly sliced",
+    "g": 75.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp olive oil",
+    "g": 27.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp Dijon mustard",
+    "g": 10.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 570,
+   "protein": 45,
+   "carbs": 14,
+   "fat": 38,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "The parts keep separately for 2 days in the fridge."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "Salmon",
+  "palmer": false
+ },
+ {
   "method": "oven",
   "title": "Tandoori Chicken & Cucumber Salad",
   "servings": "4",
@@ -43570,6 +44114,268 @@
  },
  {
   "method": "stovetop",
+  "title": "Soy Ginger Salmon & Broccoli Stir-Fry",
+  "servings": "4",
+  "time": "15 min prep + 12 min",
+  "intro": "Chunks of salmon seared first and tossed through a quick garlic and ginger stir-fry, so they stay in big flakes.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g skinless salmon fillets, cut into 3 cm chunks"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "500 g broccoli, cut into small florets"
+     },
+     {
+      "text": "150 g snow peas"
+     },
+     {
+      "text": "1 red capsicum, sliced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "group": "Sauce"
+     },
+     {
+      "text": "3 tbsp reduced-salt soy sauce"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     },
+     {
+      "text": "2 tsp honey"
+     },
+     {
+      "text": "1 tsp sesame oil"
+     },
+     {
+      "text": "Sesame seeds and spring onion, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix the soy sauce, vinegar, honey and sesame oil. You can cook the salmon straight away. Optional, for more flavour: toss the chunks with a spoonful of the sauce and leave them 15 minutes, no longer."
+     },
+     {
+      "text": "Heat half the oil in a large frying pan or wok over high heat. Sear the salmon for 1–2 minutes on each side, until just cooked. Put it on a plate."
+     },
+     {
+      "text": "Add the rest of the oil and the broccoli with 3 tbsp water. Cover and cook for 3 minutes."
+     },
+     {
+      "text": "Add the capsicum, snow peas, garlic and ginger and stir-fry for 2 minutes."
+     },
+     {
+      "text": "Pour in the sauce, return the salmon and turn gently once or twice. Top with sesame seeds and spring onion."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best fresh; leftovers keep 2 days in the fridge."
+     },
+     {
+      "text": "Stir gently so the salmon stays in chunks."
+     },
+     {
+      "text": "Swap: chicken breast or prawns."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Soy_Ginger_Salmon_Broccoli_Stir_Fry",
+  "file": "LowCarb/Soy_Ginger_Salmon_Broccoli_Stir_Fry.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Stir-fries",
+  "ingredients": [
+   "700 g skinless salmon fillets, cut into 3 cm chunks",
+   "1 tbsp oil",
+   "500 g broccoli, cut into small florets",
+   "150 g snow peas",
+   "1 red capsicum, sliced",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "3 tbsp reduced-salt soy sauce",
+   "1 tbsp rice vinegar",
+   "2 tsp honey",
+   "1 tsp sesame oil",
+   "Sesame seeds and spring onion, to serve"
+  ],
+  "shop": [
+   {
+    "key": "salmon",
+    "name": "Salmon",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g skinless salmon fillets, cut into 3 cm chunks",
+    "g": 700.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g broccoli, cut into small florets",
+    "g": 500.0
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g snow peas",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red capsicum, sliced",
+    "g": 160.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp reduced-salt soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "honey",
+    "name": "Honey",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp honey",
+    "g": 14.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   },
+   {
+    "key": "sesame-seeds",
+    "name": "Sesame or poppy seeds",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Sesame seeds and spring onion, to serve"
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Sesame seeds and spring onion, to serve"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 500,
+   "protein": 42,
+   "carbs": 22,
+   "fat": 28,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Best fresh; leftovers keep 2 days in the fridge."
+  ],
+  "minutes": 27,
+  "ahead": [],
+  "meat": "Salmon",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
   "title": "Thai Basil Beef",
   "servings": "4",
   "time": "10 min prep + 10 min",
@@ -45327,6 +46133,251 @@
   "minutes": 35,
   "ahead": [],
   "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Creamy Garlic Salmon with Spinach",
+  "servings": "4",
+  "time": "5 min prep + 15 min",
+  "intro": "Pan-seared salmon in a light garlic and mustard sauce with mushrooms and spinach, made with lite evaporated milk instead of cream.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g salmon fillets, in 4 pieces"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "250 g mushrooms, sliced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "200 ml lite evaporated milk"
+     },
+     {
+      "text": "1 tsp cornflour"
+     },
+     {
+      "text": "1 tbsp wholegrain mustard"
+     },
+     {
+      "text": "2 tbsp lemon juice"
+     },
+     {
+      "text": "200 g baby spinach"
+     },
+     {
+      "text": "400 g broccoli, cut into florets"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Season the salmon with salt and pepper. Heat half the oil in a large frying pan over medium-high heat and cook the salmon 4 minutes on the first side, then 2–3 minutes on the other. Move to a plate."
+     },
+     {
+      "text": "Add the rest of the oil and the mushrooms and cook for 4 minutes until golden. Add the garlic for 1 minute."
+     },
+     {
+      "text": "Mix the cornflour into the evaporated milk and pour into the pan with the mustard. Simmer for 2 minutes until thickened."
+     },
+     {
+      "text": "Stir in the spinach and lemon juice until wilted. Steam the broccoli for 4–5 minutes while the sauce cooks."
+     },
+     {
+      "text": "Return the salmon and any juices to the pan and spoon the sauce over. Serve with the broccoli."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge. Reheat gently so the salmon doesn't dry out."
+     },
+     {
+      "text": "Swap: chicken breast (cook it through) or white fish."
+     },
+     {
+      "text": "Keep the milk below a hard boil so it doesn't split."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Creamy_Garlic_Salmon_Spinach",
+  "file": "LowCarb/Creamy_Garlic_Salmon_Spinach.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "700 g salmon fillets, in 4 pieces",
+   "1 tbsp olive oil",
+   "250 g mushrooms, sliced",
+   "3 garlic cloves, crushed",
+   "200 ml lite evaporated milk",
+   "1 tsp cornflour",
+   "1 tbsp wholegrain mustard",
+   "2 tbsp lemon juice",
+   "200 g baby spinach",
+   "400 g broccoli, cut into florets",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "salmon",
+    "name": "Salmon",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g salmon fillets, in 4 pieces",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g mushrooms, sliced",
+    "g": 250.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "evaporated-milk",
+    "name": "Evaporated milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 200.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "200 ml lite evaporated milk",
+    "g": 200.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp cornflour",
+    "g": 3.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp wholegrain mustard",
+    "g": 15.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g baby spinach",
+    "g": 200.0
+   },
+   {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g broccoli, cut into florets",
+    "g": 400.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 490,
+   "protein": 45,
+   "carbs": 19,
+   "fat": 28,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge.",
+   "Reheat gently so the salmon doesn't dry out."
+  ],
+  "minutes": 20,
+  "ahead": [],
+  "meat": "Salmon",
   "palmer": false
  },
  {
@@ -47508,6 +48559,264 @@
   "palmer": false
  },
  {
+  "method": "oven",
+  "title": "Lemon Dill Salmon Tray Bake",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "Salmon and green veg roasted on one tray, with a cool dill yoghurt sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g salmon fillets (skin on or off), in 4 pieces"
+     },
+     {
+      "text": "500 g broccoli, cut into florets"
+     },
+     {
+      "text": "300 g green beans, trimmed"
+     },
+     {
+      "text": "2 courgettes (courgette), sliced"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 lemon (half sliced, half juiced)"
+     },
+     {
+      "text": "2 tbsp chopped fresh dill"
+     },
+     {
+      "text": "Salt and black pepper"
+     },
+     {
+      "group": "Dill yoghurt"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "1 tbsp chopped fresh dill"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Heat the oven to 200 °C. Toss the broccoli, beans and courgettes on a large tray with half the oil, the garlic and a pinch of salt. Roast for 10 minutes."
+     },
+     {
+      "text": "Rub the salmon with the rest of the oil, the lemon juice, dill and pepper. Push the vegetables aside and add the salmon, topped with the lemon slices."
+     },
+     {
+      "text": "Roast for 12–15 minutes, until the salmon flakes easily with a fork."
+     },
+     {
+      "text": "Stir the yoghurt, lemon juice and dill together with a pinch of salt. Serve with the salmon and vegetables."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best eaten the day it is made. Leftover salmon keeps 2 days in the fridge and is good cold in a salad."
+     },
+     {
+      "text": "Swap: ocean trout, or frozen salmon thawed overnight in the fridge."
+     },
+     {
+      "text": "Thick fillets need a few more minutes; thin tail pieces need fewer."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Lemon_Dill_Salmon_Tray_Bake",
+  "file": "LowCarb/Lemon_Dill_Salmon_Tray_Bake.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "700 g salmon fillets (skin on or off), in 4 pieces",
+   "500 g broccoli, cut into florets",
+   "300 g green beans, trimmed",
+   "2 courgettes (courgette), sliced",
+   "1 tbsp olive oil",
+   "3 garlic cloves, crushed",
+   "1 lemon (half sliced, half juiced)",
+   "2 tbsp chopped fresh dill",
+   "Salt and black pepper",
+   "200 g high-protein Greek yoghurt",
+   "1 tbsp lemon juice",
+   "1 tbsp chopped fresh dill"
+  ],
+  "shop": [
+   {
+    "key": "salmon",
+    "name": "Salmon",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g salmon fillets (skin on or off), in 4 pieces",
+    "g": 700.0
+   },
+   {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g broccoli, cut into florets",
+    "g": 500.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g green beans, trimmed",
+    "g": 300.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 courgettes (courgette), sliced",
+    "g": 400.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 lemon (half sliced, half juiced)",
+    "g": 40.0
+   },
+   {
+    "key": "chopped-fresh-dill",
+    "name": "Chopped fresh dill",
+    "aisle": null,
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp chopped fresh dill"
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "chopped-fresh-dill",
+    "name": "Chopped fresh dill",
+    "aisle": null,
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp chopped fresh dill"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 520,
+   "protein": 46,
+   "carbs": 21,
+   "fat": 30,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "low-carb"
+  ],
+  "storage": [
+   "Leftover salmon keeps 2 days in the fridge and is good cold in a salad.",
+   "Swap: ocean trout, or frozen salmon thawed overnight in the fridge."
+  ],
+  "minutes": 35,
+  "ahead": [
+   "Swap: ocean trout, or frozen salmon thawed overnight in the fridge."
+  ],
+  "meat": "Salmon",
+  "palmer": false
+ },
+ {
   "method": "stovetop",
   "title": "Lighter Butter Chicken & Cauliflower Rice",
   "servings": "4",
@@ -49268,6 +50577,312 @@
   "minutes": 40,
   "ahead": [],
   "meat": "Pork mince",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Salmon Cakes with Dill Yoghurt",
+  "servings": "4",
+  "time": "15 min prep + 10 min",
+  "intro": "Cheap tinned-salmon patties held together with egg and a little oats, served with a crisp salad and cool dill yoghurt.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "3 cans (210 g each) tinned salmon, drained"
+     },
+     {
+      "text": "3 eggs"
+     },
+     {
+      "text": "40 g rolled oats"
+     },
+     {
+      "text": "1 courgette (about 150 g), grated and squeezed dry"
+     },
+     {
+      "text": "3 spring onions, finely sliced"
+     },
+     {
+      "text": "2 tbsp chopped fresh dill or parsley"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "1 tsp Dijon mustard"
+     },
+     {
+      "text": "1 tbsp oil, for frying"
+     },
+     {
+      "text": "Black pepper"
+     },
+     {
+      "group": "Dill yoghurt and salad"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "1 tbsp lemon juice"
+     },
+     {
+      "text": "1 tbsp chopped fresh dill"
+     },
+     {
+      "text": "200 g rocket or lettuce"
+     },
+     {
+      "text": "250 g cucumber, sliced"
+     },
+     {
+      "text": "200 g tomatoes, sliced"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mash the salmon in a bowl, bones and all (they are soft and add calcium). Mix in the eggs, oats, courgette, spring onion, dill, lemon juice, mustard and pepper."
+     },
+     {
+      "text": "Shape into 8 patties and rest them for 5 minutes so the oats soften."
+     },
+     {
+      "text": "Fry in the oil over medium heat for 3–4 minutes each side until golden and firm. Cook in two batches."
+     },
+     {
+      "text": "Stir the yoghurt, lemon juice and dill together. Serve the cakes over the salad with the yoghurt."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge, or freeze the cooked cakes for 2 months. Reheat in a frying pan or air fryer."
+     },
+     {
+      "text": "Swap: tinned tuna."
+     },
+     {
+      "text": "For an even lower-carb version, leave out the oats and add 1 more egg."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Salmon_Cakes_Dill_Yoghurt",
+  "file": "LowCarb/Salmon_Cakes_Dill_Yoghurt.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Hot meat & veg",
+  "ingredients": [
+   "3 cans (210 g each) tinned salmon, drained",
+   "3 eggs",
+   "40 g rolled oats",
+   "1 courgette (about 150 g), grated and squeezed dry",
+   "3 spring onions, finely sliced",
+   "2 tbsp chopped fresh dill or parsley",
+   "1 tbsp lemon juice",
+   "1 tsp Dijon mustard",
+   "1 tbsp oil, for frying",
+   "Black pepper",
+   "200 g high-protein Greek yoghurt",
+   "1 tbsp lemon juice",
+   "1 tbsp chopped fresh dill",
+   "200 g rocket or lettuce",
+   "250 g cucumber, sliced",
+   "200 g tomatoes, sliced"
+  ],
+  "shop": [
+   {
+    "key": "tinned-salmon",
+    "name": "Tinned salmon",
+    "aisle": "Cans, jars & pulses",
+    "qty": 3.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "3 cans (210 g each) tinned salmon, drained",
+    "g": 630.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 eggs",
+    "g": 165.0
+   },
+   {
+    "key": "oats",
+    "name": "Rolled oats",
+    "aisle": "Pasta, rice & grains",
+    "qty": 40.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "40 g rolled oats",
+    "g": 40.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 courgette (about 150 g), grated and squeezed dry",
+    "g": 200.0
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 spring onions, finely sliced",
+    "g": 45.0
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp chopped fresh dill or parsley",
+    "g": 4.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp Dijon mustard",
+    "g": 5.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil, for frying",
+    "g": 13.5
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Black pepper"
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "1 tbsp lemon juice",
+    "g": 20.0
+   },
+   {
+    "key": "chopped-fresh-dill",
+    "name": "Chopped fresh dill",
+    "aisle": null,
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp chopped fresh dill"
+   },
+   {
+    "key": "lettuce",
+    "name": "Lettuce or salad leaves",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g rocket or lettuce",
+    "g": 200.0
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aisle": "Fruit & veg",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g cucumber, sliced",
+    "g": 250.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g tomatoes, sliced",
+    "g": 200.0
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 450,
+   "protein": 50,
+   "carbs": 17,
+   "fat": 21,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge, or freeze the cooked cakes for 2 months.",
+   "Reheat in a frying pan or air fryer."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": null,
   "palmer": false
  },
  {
@@ -52683,6 +54298,262 @@
   "minutes": 40,
   "ahead": [],
   "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": "stovetop",
+  "title": "Cajun Salmon with Avocado Slaw",
+  "servings": "4",
+  "time": "10 min prep + 8 min",
+  "intro": "Spiced salmon with a creamy lime and avocado slaw, ready in about 18 minutes.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g salmon fillets, in 4 pieces"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "½ tsp chilli flakes"
+     },
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "group": "Avocado slaw"
+     },
+     {
+      "text": "400 g cabbage, finely shredded"
+     },
+     {
+      "text": "1 avocado (about 100 g flesh), diced"
+     },
+     {
+      "text": "150 g tomatoes, diced"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "2 tbsp lime or lemon juice"
+     },
+     {
+      "text": "Fresh coriander and salt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "Mix the paprika, garlic powder, thyme, chilli flakes and a pinch of salt and press onto the salmon."
+     },
+     {
+      "text": "Heat the oil in a large frying pan over medium-high heat. Cook the salmon for 4 minutes on the first side and 2–3 on the other, until cooked through."
+     },
+     {
+      "text": "Meanwhile, toss the cabbage, avocado, tomatoes, yoghurt, lime juice, coriander and a pinch of salt."
+     },
+     {
+      "text": "Serve the salmon on the slaw."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best fresh. Leftover salmon keeps 2 days and is good cold in a salad."
+     },
+     {
+      "text": "Swap: chicken tenderloins or white fish."
+     },
+     {
+      "text": "Use less chilli if you don't like heat."
+     }
+    ]
+   }
+  ],
+  "id": "LowCarb-Cajun_Salmon_Avocado_Slaw",
+  "file": "LowCarb/Cajun_Salmon_Avocado_Slaw.tex",
+  "chapter": "lowcarb",
+  "chapterName": "Low Carb",
+  "group": "Quick (under 20 min)",
+  "ingredients": [
+   "700 g salmon fillets, in 4 pieces",
+   "2 tsp smoked paprika",
+   "1 tsp garlic powder",
+   "1 tsp dried thyme",
+   "½ tsp chilli flakes",
+   "1 tbsp olive oil",
+   "400 g cabbage, finely shredded",
+   "1 avocado (about 100 g flesh), diced",
+   "150 g tomatoes, diced",
+   "200 g high-protein Greek yoghurt",
+   "2 tbsp lime or lemon juice",
+   "Fresh coriander and salt"
+  ],
+  "shop": [
+   {
+    "key": "salmon",
+    "name": "Salmon",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g salmon fillets, in 4 pieces",
+    "g": 700.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli flakes",
+    "g": 1.2
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g cabbage, finely shredded",
+    "g": 400.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 avocado (about 100 g flesh), diced",
+    "g": 150.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g tomatoes, diced",
+    "g": 150.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 tbsp lime or lemon juice",
+    "g": 40.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander and salt"
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh coriander and salt"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 530,
+   "protein": 42,
+   "carbs": 15,
+   "fat": 35,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "quick",
+   "low-carb"
+  ],
+  "storage": [],
+  "minutes": 18,
+  "ahead": [],
+  "meat": "Salmon",
   "palmer": false
  },
  {
