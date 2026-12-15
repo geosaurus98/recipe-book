@@ -13683,6 +13683,291 @@
  },
  {
   "method": null,
+  "title": "Lamb & Chickpea Curry",
+  "servings": "4",
+  "time": "15 min prep + 6–8 hours",
+  "intro": "Tender lamb shoulder and chickpeas in a mild spiced tomato sauce. Serve with rice and a spoonful of yoghurt.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g lamb shoulder, trimmed and cut into 3 cm pieces"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "2 tbsp curry powder"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "1 can (400 g) chopped tomatoes"
+     },
+     {
+      "text": "2 cans (400 g each) chickpeas, drained"
+     },
+     {
+      "text": "2 carrots, sliced"
+     },
+     {
+      "text": "1 cup chicken stock"
+     },
+     {
+      "text": "200 g baby spinach"
+     },
+     {
+      "text": "½ cup Greek yoghurt, to serve"
+     },
+     {
+      "text": "1½ cups rice, to serve"
+     },
+     {
+      "text": "Salt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Brown** the lamb in the oil in a hot pan for 5 minutes (optional but tastier). Tip into the slow cooker."
+     },
+     {
+      "text": "**Cook.** Add the onion, garlic, ginger, spices, tomatoes, chickpeas, carrots and stock. Stir and cook on Low for 7–8 hours or High for 4–5 hours, until the lamb is very tender."
+     },
+     {
+      "text": "**Finish.** Stir in the spinach until wilted and season with salt. Skim any fat from the top."
+     },
+     {
+      "text": "**Serve** with rice and yoghurt."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge and freezes well for 3 months."
+     },
+     {
+      "text": "Swap: beef chuck, or chicken thighs (cook on Low for 5 hours)."
+     }
+    ]
+   }
+  ],
+  "id": "SlowCooker-Lamb_Chickpea_Curry",
+  "file": "SlowCooker/Lamb_Chickpea_Curry.tex",
+  "chapter": "slow",
+  "chapterName": "Slow Cooker",
+  "group": null,
+  "ingredients": [
+   "700 g lamb shoulder, trimmed and cut into 3 cm pieces",
+   "1 tbsp oil",
+   "1 onion, diced",
+   "4 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "2 tbsp curry powder",
+   "1 tsp ground cumin",
+   "1 can (400 g) chopped tomatoes",
+   "2 cans (400 g each) chickpeas, drained",
+   "2 carrots, sliced",
+   "1 cup chicken stock",
+   "200 g baby spinach",
+   "½ cup Greek yoghurt, to serve",
+   "1½ cups rice, to serve",
+   "Salt"
+  ],
+  "shop": [
+   {
+    "key": "lamb-shoulder",
+    "name": "Lamb shoulder",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g lamb shoulder, trimmed and cut into 3 cm pieces",
+    "g": 700.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "curry-powder",
+    "name": "Curry powder",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp curry powder",
+    "g": 14.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "chickpeas",
+    "name": "Chickpeas",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "2 cans (400 g each) chickpeas, drained",
+    "g": 480.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 carrots, sliced",
+    "g": 240.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup chicken stock",
+    "g": 250.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g baby spinach",
+    "g": 200.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": true,
+    "raw": "½ cup Greek yoghurt, to serve",
+    "g": 125.0
+   },
+   {
+    "key": "rice",
+    "name": "Rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": 1.5,
+    "unit": "cup",
+    "optional": true,
+    "raw": "1½ cups rice, to serve",
+    "g": 277.5
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Salt"
+   }
+  ],
+  "tags": [
+   "lamb"
+  ],
+  "nutrition": {
+   "kcal": 600,
+   "protein": 48,
+   "carbs": 39,
+   "fat": 27,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge and freezes well for 3 months."
+  ],
+  "minutes": 495,
+  "ahead": [],
+  "meat": "Lamb shoulder",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Mexican Salsa Chicken",
   "servings": "6",
   "time": "10 min prep + 6–8 hours (low)",
@@ -16188,6 +16473,299 @@
    "Dice the onion and defrost the chicken in the fridge the night before."
   ],
   "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Sausage & Bean Casserole",
+  "servings": "4",
+  "time": "15 min prep + 6 hours",
+  "intro": "Beef sausages, chicken and white beans in a smoky tomato sauce with vegetables. A cheap winter dinner.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "6 beef sausages"
+     },
+     {
+      "text": "400 g chicken thighs, diced"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "2 carrots, sliced"
+     },
+     {
+      "text": "2 celery stalks, sliced"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "2 cans (400 g each) cannellini or white beans, drained"
+     },
+     {
+      "text": "1 can (400 g) chopped tomatoes"
+     },
+     {
+      "text": "2 tbsp tomato paste"
+     },
+     {
+      "text": "1 cup beef stock"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "150 g baby spinach"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Brown** the sausages and chicken in the oil in a hot pan for 5 minutes. Cut each sausage into three. (Optional but they look better.)"
+     },
+     {
+      "text": "**Cook.** Put the sausages, chicken, onion, carrots, celery, garlic, beans, tomatoes, tomato paste, stock, paprika and thyme in the slow cooker. Stir. Cook on Low for 6 hours or High for 3–4 hours."
+     },
+     {
+      "text": "**Finish.** Stir in the spinach until wilted and season to taste."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge and freezes for 3 months."
+     },
+     {
+      "text": "Swap: chicken sausages or diced bacon."
+     }
+    ]
+   }
+  ],
+  "id": "SlowCooker-Sausage_Bean_Casserole",
+  "file": "SlowCooker/Sausage_Bean_Casserole.tex",
+  "chapter": "slow",
+  "chapterName": "Slow Cooker",
+  "group": null,
+  "ingredients": [
+   "6 beef sausages",
+   "400 g chicken thighs, diced",
+   "1 tbsp oil",
+   "1 onion, diced",
+   "2 carrots, sliced",
+   "2 celery stalks, sliced",
+   "4 garlic cloves, crushed",
+   "2 cans (400 g each) cannellini or white beans, drained",
+   "1 can (400 g) chopped tomatoes",
+   "2 tbsp tomato paste",
+   "1 cup beef stock",
+   "2 tsp smoked paprika",
+   "1 tsp dried thyme",
+   "150 g baby spinach",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "sausages",
+    "name": "Sausages",
+    "aisle": "Meat & fish",
+    "qty": 6.0,
+    "unit": "",
+    "optional": false,
+    "raw": "6 beef sausages",
+    "g": 420.0
+   },
+   {
+    "key": "chicken-thigh",
+    "name": "Chicken thighs",
+    "aisle": "Meat & fish",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g chicken thighs, diced",
+    "g": 400.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 carrots, sliced",
+    "g": 240.0
+   },
+   {
+    "key": "celery",
+    "name": "Celery",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 celery stalks, sliced",
+    "g": 80.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "cannellini",
+    "name": "Cannellini or butter beans",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "2 cans (400 g each) cannellini or white beans, drained",
+    "g": 480.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp tomato paste",
+    "g": 32.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup beef stock",
+    "g": 250.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g baby spinach",
+    "g": 150.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "beef",
+   "pork",
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 660,
+   "protein": 45,
+   "carbs": 40,
+   "fat": 35,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge and freezes for 3 months."
+  ],
+  "minutes": 375,
+  "ahead": [],
+  "meat": "Sausages",
   "palmer": false
  },
  {
@@ -21045,6 +21623,480 @@
  },
  {
   "method": null,
+  "title": "Chicken & Pea Risotto",
+  "servings": "4",
+  "time": "10 min prep + 30 min",
+  "intro": "A creamy risotto with chicken, peas and lemon, finished with parmesan.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g chicken breast or thighs, diced"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1½ cups arborio rice"
+     },
+     {
+      "text": "1½ litres low-sodium chicken stock, kept hot"
+     },
+     {
+      "text": "1½ cups frozen peas"
+     },
+     {
+      "text": "150 g mushrooms, sliced"
+     },
+     {
+      "text": "Zest and juice of 1 lemon"
+     },
+     {
+      "text": "½ cup grated parmesan"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Chicken.** Season the chicken with salt and pepper. Heat half the oil in a large deep pan over medium-high heat and brown for 5 minutes. Put it on a plate."
+     },
+     {
+      "text": "**Base.** Add the rest of the oil, the onion and mushrooms and cook for 5 minutes. Add the garlic and rice and stir for 1 minute."
+     },
+     {
+      "text": "**Stock.** Add the hot stock a ladleful at a time, stirring often and letting each ladle absorb before adding the next. This takes about 20 minutes, until the rice is creamy and just tender."
+     },
+     {
+      "text": "**Finish.** Stir in the chicken, peas, lemon juice and zest and cook 3 minutes. Take off the heat and stir through the parmesan."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best fresh; keeps 2 days in the fridge, with a splash of water or stock added when reheating."
+     },
+     {
+      "text": "Swap: prawns (add at the end), bacon or leftover roast chicken."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Chicken_Pea_Risotto",
+  "file": "Stovetop/Chicken_Pea_Risotto.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "500 g chicken breast or thighs, diced",
+   "1 tbsp oil",
+   "1 onion, diced",
+   "3 garlic cloves, crushed",
+   "1½ cups arborio rice",
+   "1½ litres low-sodium chicken stock, kept hot",
+   "1½ cups frozen peas",
+   "150 g mushrooms, sliced",
+   "Zest and juice of 1 lemon",
+   "½ cup grated parmesan",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g chicken breast or thighs, diced",
+    "g": 500.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "rice",
+    "name": "Rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": 1.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1½ cups arborio rice",
+    "g": 277.5
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 1500.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "1½ litres low-sodium chicken stock, kept hot",
+    "g": 1500.0
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 1.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1½ cups frozen peas",
+    "g": 210.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g mushrooms, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "Zest and juice of 1 lemon",
+    "g": 40.0
+   },
+   {
+    "key": "parmesan",
+    "name": "Parmesan",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup grated parmesan",
+    "g": 45.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 550,
+   "protein": 44,
+   "carbs": 70,
+   "fat": 10,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [],
+  "storage": [
+   "Best fresh; keeps 2 days in the fridge, with a splash of water or stock added when reheating."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Chicken & Sweetcorn Soup",
+  "servings": "4",
+  "time": "5 min prep + 20 min",
+  "intro": "A takeaway-style soup with shredded chicken, sweetcorn and silky ribbons of egg.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g chicken breast"
+     },
+     {
+      "text": "1 L low-sodium chicken stock"
+     },
+     {
+      "text": "2 cups water"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "1 can (400 g) creamed sweetcorn"
+     },
+     {
+      "text": "1 cup frozen corn kernels"
+     },
+     {
+      "text": "3 tbsp soy sauce"
+     },
+     {
+      "text": "2 tbsp cornflour mixed with 3 tbsp water"
+     },
+     {
+      "text": "3 eggs, beaten"
+     },
+     {
+      "text": "3 spring onions, sliced"
+     },
+     {
+      "text": "1 tsp sesame oil"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Chicken.** Put the chicken, stock, water, ginger and garlic in a large pot. Bring to the boil, then simmer gently for 12–15 minutes until cooked through. Lift out and shred with two forks."
+     },
+     {
+      "text": "**Corn.** Add the creamed corn, corn kernels and soy sauce to the pot and simmer for 3 minutes."
+     },
+     {
+      "text": "**Thicken.** Stir in the cornflour mixture and simmer for 1 minute until slightly thickened."
+     },
+     {
+      "text": "**Egg.** Turn the heat to low. Pour the eggs slowly into the soup in a thin stream while stirring gently, so they form ribbons."
+     },
+     {
+      "text": "**Finish.** Return the chicken and add the spring onion and sesame oil."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge. Reheat gently and don't boil hard."
+     },
+     {
+      "text": "Swap: leftover roast chicken, or pork mince fried first for a cheaper version."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Chicken_Sweetcorn_Soup",
+  "file": "Stovetop/Chicken_Sweetcorn_Soup.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "500 g chicken breast",
+   "1 L low-sodium chicken stock",
+   "2 cups water",
+   "1 tbsp grated ginger",
+   "2 garlic cloves, crushed",
+   "1 can (400 g) creamed sweetcorn",
+   "1 cup frozen corn kernels",
+   "3 tbsp soy sauce",
+   "2 tbsp cornflour mixed with 3 tbsp water",
+   "3 eggs, beaten",
+   "3 spring onions, sliced",
+   "1 tsp sesame oil"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g chicken breast",
+    "g": 500.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 1000.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "1 L low-sodium chicken stock",
+    "g": 1000.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "creamed-sweetcorn",
+    "name": "Creamed sweetcorn",
+    "aisle": null,
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) creamed sweetcorn"
+   },
+   {
+    "key": "corn",
+    "name": "Corn (frozen or canned)",
+    "aisle": "Frozen",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup frozen corn kernels",
+    "g": 160.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp cornflour mixed with 3 tbsp water",
+    "g": 16.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 eggs, beaten",
+    "g": 165.0
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 spring onions, sliced",
+    "g": 45.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 280,
+   "protein": 38,
+   "carbs": 14,
+   "fat": 8,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick",
+   "low-carb"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge.",
+   "Reheat gently and don't boil hard."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Chicken & Veg Stir-Fry Bowl",
   "servings": "2",
   "time": "30 min",
@@ -21612,6 +22664,275 @@
   "ahead": [],
   "meat": "Chicken breast or tenderloins",
   "palmer": true
+ },
+ {
+  "method": null,
+  "title": "Chicken Noodle Soup",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "A big pot of chicken, vegetables and noodles in a savoury stock. Good to freeze in portions.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g chicken breast or thighs"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "2 carrots, sliced"
+     },
+     {
+      "text": "2 celery stalks, sliced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "1.5 L low-sodium chicken stock"
+     },
+     {
+      "text": "1 L water"
+     },
+     {
+      "text": "150 g egg noodles or small pasta"
+     },
+     {
+      "text": "150 g frozen peas"
+     },
+     {
+      "text": "Juice of ½ lemon"
+     },
+     {
+      "text": "Salt, pepper and chopped parsley"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Soften.** Heat the oil in a large pot over medium heat. Cook the onion, carrots and celery for 5 minutes. Add the garlic and thyme for 1 minute."
+     },
+     {
+      "text": "**Simmer.** Add the stock, water and whole chicken. Bring to the boil, then simmer gently for 15 minutes until the chicken is cooked through."
+     },
+     {
+      "text": "**Shred.** Lift out the chicken and shred it with two forks."
+     },
+     {
+      "text": "**Noodles.** Add the noodles to the pot and cook as the packet says. Add the peas for the last 2 minutes."
+     },
+     {
+      "text": "**Finish.** Return the chicken, add the lemon juice, season to taste and scatter with parsley."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge. Freeze without the noodles for 3 months, and add fresh noodles when reheating."
+     },
+     {
+      "text": "Swap: pasta shapes, rice or leave the noodles out for a lower-carb soup."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Chicken_Noodle_Soup",
+  "file": "Stovetop/Chicken_Noodle_Soup.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "600 g chicken breast or thighs",
+   "1 tbsp oil",
+   "1 onion, diced",
+   "2 carrots, sliced",
+   "2 celery stalks, sliced",
+   "3 garlic cloves, crushed",
+   "1 tsp dried thyme",
+   "1.5 L low-sodium chicken stock",
+   "1 L water",
+   "150 g egg noodles or small pasta",
+   "150 g frozen peas",
+   "Juice of ½ lemon",
+   "Salt, pepper and chopped parsley"
+  ],
+  "shop": [
+   {
+    "key": "chicken-breast",
+    "name": "Chicken breast or tenderloins",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g chicken breast or thighs",
+    "g": 600.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 carrots, sliced",
+    "g": 240.0
+   },
+   {
+    "key": "celery",
+    "name": "Celery",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 celery stalks, sliced",
+    "g": 80.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 1500.0,
+    "unit": "ml",
+    "optional": false,
+    "raw": "1.5 L low-sodium chicken stock",
+    "g": 1500.0
+   },
+   {
+    "key": "noodles",
+    "name": "Noodles",
+    "aisle": "Pasta, rice & grains",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g egg noodles or small pasta",
+    "g": 150.0
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g frozen peas",
+    "g": 150.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "Juice of ½ lemon",
+    "g": 20.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   }
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "nutrition": {
+   "kcal": 430,
+   "protein": 45,
+   "carbs": 45,
+   "fat": 8,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge.",
+   "Freeze without the noodles for 3 months, and add fresh noodles when reheating."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "Chicken breast or tenderloins",
+  "palmer": false
  },
  {
   "method": null,
@@ -22617,6 +23938,266 @@
    "Defrost the chicken overnight."
   ],
   "meat": "Chicken breast or tenderloins",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Chilli Lime Prawn Tacos",
+  "servings": "4",
+  "time": "15 min prep + 5 min",
+  "intro": "Spiced prawns in warm tortillas with a crunchy lime slaw and avocado.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g raw peeled prawns"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp ground cumin"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "½ tsp chilli flakes"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "8 small tortillas"
+     },
+     {
+      "text": "1 avocado, sliced"
+     },
+     {
+      "group": "Lime slaw"
+     },
+     {
+      "text": "300 g cabbage, finely shredded"
+     },
+     {
+      "text": "2 limes (juice of 2, wedges of the rest)"
+     },
+     {
+      "text": "¼ cup coriander leaves"
+     },
+     {
+      "text": "½ cup Greek yoghurt"
+     },
+     {
+      "text": "Salt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Slaw.** Toss the cabbage with the lime juice, coriander, a pinch of salt and half the yoghurt."
+     },
+     {
+      "text": "**Prawns.** Toss the prawns with the paprika, cumin, garlic powder, chilli and oil. Cook in a very hot pan for 1–2 minutes each side until pink."
+     },
+     {
+      "text": "**Warm** the tortillas in a dry pan or the microwave."
+     },
+     {
+      "text": "**Serve.** Fill the tortillas with slaw, prawns and avocado. Drizzle with the rest of the yoghurt and add a squeeze of lime."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best eaten straight away. The slaw keeps 1 day in the fridge."
+     },
+     {
+      "text": "Swap: fish pieces, chicken strips or fried tofu."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Chilli_Lime_Prawn_Tacos",
+  "file": "Stovetop/Chilli_Lime_Prawn_Tacos.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "600 g raw peeled prawns",
+   "2 tsp smoked paprika",
+   "1 tsp ground cumin",
+   "1 tsp garlic powder",
+   "½ tsp chilli flakes",
+   "1 tbsp oil",
+   "8 small tortillas",
+   "1 avocado, sliced",
+   "300 g cabbage, finely shredded",
+   "2 limes (juice of 2, wedges of the rest)",
+   "¼ cup coriander leaves",
+   "½ cup Greek yoghurt",
+   "Salt"
+  ],
+  "shop": [
+   {
+    "key": "prawns",
+    "name": "Prawns",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g raw peeled prawns",
+    "g": 600.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground cumin",
+    "g": 2.5
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli flakes",
+    "g": 1.2
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "tortillas",
+    "name": "Tortillas or wraps",
+    "aisle": "Bread & wraps",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 small tortillas",
+    "g": 320.0
+   },
+   {
+    "key": "avocado",
+    "name": "Avocado",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 avocado, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cabbage, finely shredded",
+    "g": 300.0
+   },
+   {
+    "key": "lime",
+    "name": "Limes",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 limes (juice of 2, wedges of the rest)",
+    "g": 80.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": 0.25,
+    "unit": "cup",
+    "optional": false,
+    "raw": "¼ cup coriander leaves",
+    "g": 60.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup Greek yoghurt",
+    "g": 125.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Salt"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 500,
+   "protein": 36,
+   "carbs": 53,
+   "fat": 18,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "quick"
+  ],
+  "storage": [
+   "The slaw keeps 1 day in the fridge."
+  ],
+  "minutes": 20,
+  "ahead": [],
+  "meat": "Prawns",
   "palmer": false
  },
  {
@@ -24884,6 +26465,236 @@
  },
  {
   "method": null,
+  "title": "Garlic Chilli Prawn Spaghetti",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "Garlic and chilli prawns tossed through spaghetti with spinach and lemon. About 20 minutes from start to finish.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "300 g spaghetti"
+     },
+     {
+      "text": "600 g raw peeled prawns"
+     },
+     {
+      "text": "2 tbsp olive oil"
+     },
+     {
+      "text": "5 garlic cloves, sliced"
+     },
+     {
+      "text": "½–1 tsp chilli flakes"
+     },
+     {
+      "text": "200 g baby spinach"
+     },
+     {
+      "text": "150 g cherry tomatoes, halved"
+     },
+     {
+      "text": "Juice and zest of 1 lemon"
+     },
+     {
+      "text": "¼ cup chopped parsley"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Pasta.** Cook the spaghetti in well-salted water as the packet says. Keep a cup of the cooking water, then drain."
+     },
+     {
+      "text": "**Prawns.** Pat the prawns dry and season with salt and pepper. Heat 1 tbsp oil in a large frying pan over high heat and cook the prawns for 1–2 minutes each side, until pink and curled. Put them on a plate."
+     },
+     {
+      "text": "**Sauce.** Lower the heat, add the rest of the oil, garlic and chilli and cook for 30 seconds. Add the tomatoes for 2 minutes, then the spinach until wilted."
+     },
+     {
+      "text": "**Toss.** Add the spaghetti, prawns, lemon juice and zest and a splash of the pasta water. Toss for 1 minute and scatter with parsley."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best eaten straight away; leftovers keep 1 day in the fridge."
+     },
+     {
+      "text": "Don't overcook the prawns; they go rubbery. Frozen prawns are fine: thaw them in the fridge overnight and dry well."
+     },
+     {
+      "text": "Swap: chicken breast strips, or use wholemeal spaghetti for extra fibre."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Garlic_Chilli_Prawn_Spaghetti",
+  "file": "Stovetop/Garlic_Chilli_Prawn_Spaghetti.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "300 g spaghetti",
+   "600 g raw peeled prawns",
+   "2 tbsp olive oil",
+   "5 garlic cloves, sliced",
+   "½–1 tsp chilli flakes",
+   "200 g baby spinach",
+   "150 g cherry tomatoes, halved",
+   "Juice and zest of 1 lemon",
+   "¼ cup chopped parsley",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "spaghetti",
+    "name": "Spaghetti",
+    "aisle": "Pasta, rice & grains",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g spaghetti",
+    "g": 300.0
+   },
+   {
+    "key": "prawns",
+    "name": "Prawns",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g raw peeled prawns",
+    "g": 600.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp olive oil",
+    "g": 27.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 5.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "5 garlic cloves, sliced",
+    "g": 25.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½–1 tsp chilli flakes",
+    "g": 2.5
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g baby spinach",
+    "g": 200.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g cherry tomatoes, halved",
+    "g": 150.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Juice and zest of 1 lemon"
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": 0.25,
+    "unit": "cup",
+    "optional": false,
+    "raw": "¼ cup chopped parsley",
+    "g": 60.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 460,
+   "protein": 36,
+   "carbs": 60,
+   "fat": 10,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick"
+  ],
+  "storage": [
+   "Best eaten straight away; leftovers keep 1 day in the fridge.",
+   "Frozen prawns are fine: thaw them in the fridge overnight and dry well."
+  ],
+  "minutes": 25,
+  "ahead": [
+   "Frozen prawns are fine: thaw them in the fridge overnight and dry well."
+  ],
+  "meat": "Prawns",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Gnocchi alla Sorrentina",
   "servings": "4",
   "time": "90 min",
@@ -25876,6 +27687,284 @@
   "minutes": 20,
   "ahead": [],
   "meat": "Ham",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Honey Garlic Prawn Stir-Fry",
+  "servings": "4",
+  "time": "10 min prep + 10 min",
+  "intro": "Sticky honey, soy and garlic prawns with broccoli and capsicum, served over rice.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g raw peeled prawns"
+     },
+     {
+      "text": "1 tbsp cornflour"
+     },
+     {
+      "text": "2 tbsp oil"
+     },
+     {
+      "text": "400 g broccoli, cut into small florets"
+     },
+     {
+      "text": "1 red capsicum, sliced"
+     },
+     {
+      "text": "150 g snow peas"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "1½ cups jasmine rice"
+     },
+     {
+      "group": "Sauce"
+     },
+     {
+      "text": "3 tbsp soy sauce"
+     },
+     {
+      "text": "2 tbsp honey"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     },
+     {
+      "text": "1 tsp sesame oil"
+     },
+     {
+      "text": "2 spring onions, sliced, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Rice.** Cook the rice in a rice cooker or as the packet says."
+     },
+     {
+      "text": "**Prep.** Whisk the sauce ingredients. Pat the prawns dry and toss with the cornflour."
+     },
+     {
+      "text": "**Prawns.** Heat half the oil in a wok or large pan over high heat. Cook the prawns for 1–2 minutes each side until pink. Put them on a plate."
+     },
+     {
+      "text": "**Veg.** Add the rest of the oil and the broccoli with 3 tbsp water, cover for 2 minutes. Add the capsicum, snow peas, garlic and ginger and stir-fry 2 minutes."
+     },
+     {
+      "text": "**Sauce.** Pour in the sauce and bubble for 1 minute. Return the prawns, toss to coat and serve over rice with spring onion."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best fresh; leftovers keep 1 day in the fridge."
+     },
+     {
+      "text": "Swap: chicken thighs or salmon chunks."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Honey_Garlic_Prawn_Stir_Fry",
+  "file": "Stovetop/Honey_Garlic_Prawn_Stir_Fry.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "600 g raw peeled prawns",
+   "1 tbsp cornflour",
+   "2 tbsp oil",
+   "400 g broccoli, cut into small florets",
+   "1 red capsicum, sliced",
+   "150 g snow peas",
+   "4 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "1½ cups jasmine rice",
+   "3 tbsp soy sauce",
+   "2 tbsp honey",
+   "1 tbsp rice vinegar",
+   "1 tsp sesame oil",
+   "2 spring onions, sliced, to serve"
+  ],
+  "shop": [
+   {
+    "key": "prawns",
+    "name": "Prawns",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g raw peeled prawns",
+    "g": 600.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp cornflour",
+    "g": 8.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp oil",
+    "g": 27.0
+   },
+   {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g broccoli, cut into small florets",
+    "g": 400.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red capsicum, sliced",
+    "g": 160.0
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g snow peas",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "jasmine-rice",
+    "name": "Jasmine rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": 1.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1½ cups jasmine rice",
+    "g": 277.5
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "honey",
+    "name": "Honey",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp honey",
+    "g": 42.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": true,
+    "raw": "2 spring onions, sliced, to serve",
+    "g": 30.0
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 560,
+   "protein": 35,
+   "carbs": 82,
+   "fat": 11,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick"
+  ],
+  "storage": [
+   "Best fresh; leftovers keep 1 day in the fridge."
+  ],
+  "minutes": 20,
+  "ahead": [],
+  "meat": "Prawns",
   "palmer": false
  },
  {
@@ -29831,6 +31920,239 @@
  },
  {
   "method": null,
+  "title": "Prawn Fried Rice",
+  "servings": "4",
+  "time": "10 min prep + 12 min",
+  "intro": "A quick fried rice with prawns, egg and frozen vegetables. Day-old cold rice works best.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "4 cups cooked cold rice (about 1⅓ cups uncooked)"
+     },
+     {
+      "text": "500 g raw peeled prawns"
+     },
+     {
+      "text": "3 eggs, beaten"
+     },
+     {
+      "text": "2 tbsp oil"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "300 g frozen mixed vegetables"
+     },
+     {
+      "text": "3 spring onions, sliced"
+     },
+     {
+      "text": "3 tbsp soy sauce"
+     },
+     {
+      "text": "1 tsp sesame oil"
+     },
+     {
+      "text": "Pinch of white pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Eggs.** Heat half the oil in a wok or large frying pan over high heat. Scramble the eggs until just set, then put them on a plate."
+     },
+     {
+      "text": "**Prawns.** Add the rest of the oil and cook the prawns for 2 minutes each side until pink. Add the garlic and ginger for 30 seconds."
+     },
+     {
+      "text": "**Veg and rice.** Add the frozen vegetables and cook 2 minutes. Add the rice, breaking up any clumps, and fry for 3 minutes until hot."
+     },
+     {
+      "text": "**Finish.** Stir in the soy sauce, sesame oil, pepper, eggs and spring onion and toss for 1 minute."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Cool leftover rice quickly and use within a day. Reheat until steaming hot."
+     },
+     {
+      "text": "Keeps 1 day in the fridge."
+     },
+     {
+      "text": "Swap: chicken, ham or tofu."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Prawn_Fried_Rice",
+  "file": "Stovetop/Prawn_Fried_Rice.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "4 cups cooked cold rice (about 1⅓ cups uncooked)",
+   "500 g raw peeled prawns",
+   "3 eggs, beaten",
+   "2 tbsp oil",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "300 g frozen mixed vegetables",
+   "3 spring onions, sliced",
+   "3 tbsp soy sauce",
+   "1 tsp sesame oil",
+   "Pinch of white pepper"
+  ],
+  "shop": [
+   {
+    "key": "rice",
+    "name": "Rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": 1.25,
+    "unit": "cup",
+    "optional": false,
+    "raw": "4 cups cooked cold rice (about 1⅓ cups uncooked)",
+    "g": 231.2
+   },
+   {
+    "key": "prawns",
+    "name": "Prawns",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g raw peeled prawns",
+    "g": 500.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 eggs, beaten",
+    "g": 165.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp oil",
+    "g": 27.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "frozen-mixed-veg",
+    "name": "Frozen mixed vegetables",
+    "aisle": "Frozen",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g frozen mixed vegetables",
+    "g": 300.0
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "",
+    "optional": false,
+    "raw": "3 spring onions, sliced",
+    "g": 45.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp soy sauce",
+    "g": 54.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   },
+   {
+    "key": "white-pepper",
+    "name": "White pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Pinch of white pepper"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 480,
+   "protein": 33,
+   "carbs": 57,
+   "fat": 14,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free",
+   "quick"
+  ],
+  "storage": [
+   "Reheat until steaming hot.",
+   "Keeps 1 day in the fridge."
+  ],
+  "minutes": 22,
+  "ahead": [],
+  "meat": "Prawns",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Quick Ramen Bowls",
   "servings": "2–3",
   "time": "25 min",
@@ -29976,6 +32298,287 @@
   "minutes": 25,
   "ahead": [],
   "meat": "Chicken",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Red Lentil Dahl with Eggs",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "A thick, mild lentil curry with spinach, topped with a boiled egg. Very cheap and filling.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "2 tbsp curry powder"
+     },
+     {
+      "text": "1 tsp ground turmeric"
+     },
+     {
+      "text": "300 g red lentils, rinsed"
+     },
+     {
+      "text": "1 can (400 g) chopped tomatoes"
+     },
+     {
+      "text": "400 ml lite coconut milk"
+     },
+     {
+      "text": "3 cups water or stock"
+     },
+     {
+      "text": "200 g baby spinach"
+     },
+     {
+      "text": "1 tsp salt"
+     },
+     {
+      "text": "Juice of 1 lemon"
+     },
+     {
+      "text": "6 eggs"
+     },
+     {
+      "text": "Coriander, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Eggs.** Boil the eggs for 8 minutes, cool in cold water and peel."
+     },
+     {
+      "text": "**Spices.** Heat the oil in a large pot over medium heat. Cook the onion for 5 minutes. Add the garlic, ginger, curry powder and turmeric for 1 minute."
+     },
+     {
+      "text": "**Lentils.** Add the lentils, tomatoes, coconut milk and water. Bring to the boil, then simmer for 20 minutes, stirring often, until the lentils are soft and thick."
+     },
+     {
+      "text": "**Finish.** Stir in the spinach, salt and lemon juice. Add a splash of water if it's too thick."
+     },
+     {
+      "text": "**Serve** topped with halved eggs and coriander, with rice or naan."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge and freezes well for 3 months."
+     },
+     {
+      "text": "The lentils thicken as they sit, so loosen with water when reheating."
+     },
+     {
+      "text": "Add 300 g chicken or mince for more protein."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Red_Lentil_Dahl_Eggs",
+  "file": "Stovetop/Red_Lentil_Dahl_Eggs.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "1 tbsp oil",
+   "1 onion, diced",
+   "4 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "2 tbsp curry powder",
+   "1 tsp ground turmeric",
+   "300 g red lentils, rinsed",
+   "1 can (400 g) chopped tomatoes",
+   "400 ml lite coconut milk",
+   "3 cups water or stock",
+   "200 g baby spinach",
+   "1 tsp salt",
+   "Juice of 1 lemon",
+   "6 eggs",
+   "Coriander, to serve"
+  ],
+  "shop": [
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "curry-powder",
+    "name": "Curry powder",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp curry powder",
+    "g": 14.0
+   },
+   {
+    "key": "turmeric",
+    "name": "Turmeric",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp ground turmeric",
+    "g": 2.5
+   },
+   {
+    "key": "red-lentils",
+    "name": "Red lentils (dry)",
+    "aisle": "Cans, jars & pulses",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g red lentils, rinsed",
+    "g": 300.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "coconut-milk",
+    "name": "Coconut milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 ml lite coconut milk",
+    "g": 400.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g baby spinach",
+    "g": 200.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp salt",
+    "g": 5.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "Juice of 1 lemon",
+    "g": 40.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 6.0,
+    "unit": "",
+    "optional": false,
+    "raw": "6 eggs",
+    "g": 330.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander, to serve"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 650,
+   "protein": 34,
+   "carbs": 56,
+   "fat": 30,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "vegetarian",
+   "dairy-free"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge and freezes well for 3 months.",
+   "The lentils thicken as they sit, so loosen with water when reheating."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": null,
   "palmer": false
  },
  {
@@ -31008,6 +33611,283 @@
    "Defrost the mince overnight if frozen."
   ],
   "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Shakshuka with Chickpeas & Feta",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "Eggs poached in a spiced tomato and capsicum sauce with chickpeas. A cheap, high-protein dinner.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "1 tbsp olive oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "1 red capsicum, diced"
+     },
+     {
+      "text": "4 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tsp ground cumin"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "½ tsp chilli flakes"
+     },
+     {
+      "text": "2 cans (400 g each) chopped tomatoes"
+     },
+     {
+      "text": "1 can (400 g) chickpeas, drained"
+     },
+     {
+      "text": "150 g baby spinach"
+     },
+     {
+      "text": "8 eggs"
+     },
+     {
+      "text": "100 g feta, crumbled"
+     },
+     {
+      "text": "Chopped parsley or coriander"
+     },
+     {
+      "text": "4 slices of toast or flatbread, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Sauce.** Heat the oil in a large deep frying pan with a lid over medium heat. Cook the onion and capsicum for 6 minutes. Add the garlic and spices for 1 minute."
+     },
+     {
+      "text": "**Simmer.** Add the tomatoes and chickpeas and simmer for 10 minutes until thick. Stir in the spinach until wilted. Season with salt and pepper."
+     },
+     {
+      "text": "**Eggs.** Make 8 wells in the sauce and crack an egg into each. Cover and cook for 5–7 minutes, until the whites are set and the yolks are still soft."
+     },
+     {
+      "text": "**Serve** sprinkled with feta and herbs, with toast."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "The sauce keeps 3 days in the fridge; add fresh eggs when reheating."
+     },
+     {
+      "text": "Swap: add 300 g cooked sausage or mince for extra protein. Leave the feta out for GP."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Shakshuka_Chickpeas_Feta",
+  "file": "Stovetop/Shakshuka_Chickpeas_Feta.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "1 tbsp olive oil",
+   "1 onion, diced",
+   "1 red capsicum, diced",
+   "4 garlic cloves, crushed",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "½ tsp chilli flakes",
+   "2 cans (400 g each) chopped tomatoes",
+   "1 can (400 g) chickpeas, drained",
+   "150 g baby spinach",
+   "8 eggs",
+   "100 g feta, crumbled",
+   "Chopped parsley or coriander",
+   "4 slices of toast or flatbread, to serve"
+  ],
+  "shop": [
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp olive oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red capsicum, diced",
+    "g": 160.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, crushed",
+    "g": 20.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp ground cumin",
+    "g": 5.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "chilli-flakes",
+    "name": "Chilli flakes",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "½ tsp chilli flakes",
+    "g": 1.2
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "2 cans (400 g each) chopped tomatoes",
+    "g": 800.0
+   },
+   {
+    "key": "chickpeas",
+    "name": "Chickpeas",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chickpeas, drained",
+    "g": 240.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g baby spinach",
+    "g": 150.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 eggs",
+    "g": 440.0
+   },
+   {
+    "key": "feta",
+    "name": "Feta",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g feta, crumbled",
+    "g": 100.0
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chopped parsley or coriander"
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chopped parsley or coriander"
+   },
+   {
+    "key": "bread",
+    "name": "Bread",
+    "aisle": "Bread & wraps",
+    "qty": 4.0,
+    "unit": "slice",
+    "optional": true,
+    "raw": "4 slices of toast or flatbread, to serve",
+    "g": 140.0
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 420,
+   "protein": 26,
+   "carbs": 28,
+   "fat": 22,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian"
+  ],
+  "storage": [
+   "The sauce keeps 3 days in the fridge; add fresh eggs when reheating."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": null,
   "palmer": false
  },
  {
@@ -32209,6 +35089,276 @@
  },
  {
   "method": null,
+  "title": "Sticky Sesame Tofu & Broccoli",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "Crisp pan-fried tofu and broccoli in a sticky soy and honey glaze, over rice. A cheap meat-free dinner.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "2 blocks (about 700 g) firm tofu, pressed and cubed"
+     },
+     {
+      "text": "3 tbsp cornflour"
+     },
+     {
+      "text": "3 tbsp oil"
+     },
+     {
+      "text": "500 g broccoli, cut into florets"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp grated ginger"
+     },
+     {
+      "text": "1½ cups jasmine rice"
+     },
+     {
+      "text": "1 tbsp sesame seeds"
+     },
+     {
+      "group": "Sauce"
+     },
+     {
+      "text": "4 tbsp soy sauce"
+     },
+     {
+      "text": "3 tbsp honey"
+     },
+     {
+      "text": "1 tbsp rice vinegar"
+     },
+     {
+      "text": "1 tsp sesame oil"
+     },
+     {
+      "text": "1 tsp cornflour"
+     },
+     {
+      "text": "2 tbsp water"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Rice.** Cook the rice in a rice cooker or as the packet says."
+     },
+     {
+      "text": "**Sauce.** Whisk the sauce ingredients in a small bowl."
+     },
+     {
+      "text": "**Tofu.** Pat the tofu dry and toss in the cornflour. Heat 2 tbsp oil in a large non-stick pan over medium-high heat and fry for 8–10 minutes, turning, until golden and crisp. Put it on a plate."
+     },
+     {
+      "text": "**Broccoli.** Add the last tbsp oil and the broccoli with 3 tbsp water. Cover and cook for 3 minutes. Add the garlic and ginger for 30 seconds."
+     },
+     {
+      "text": "**Glaze.** Pour in the sauce and bubble for 1 minute until thick. Return the tofu, toss gently and sprinkle with sesame seeds. Serve over rice."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Press the tofu in a clean tea towel under a heavy pan for 15 minutes for the crispiest result."
+     },
+     {
+      "text": "Keeps 2 days in the fridge. The tofu softens but still tastes good."
+     },
+     {
+      "text": "Swap: chicken or prawns."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Sticky_Sesame_Tofu_Broccoli",
+  "file": "Stovetop/Sticky_Sesame_Tofu_Broccoli.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "2 blocks (about 700 g) firm tofu, pressed and cubed",
+   "3 tbsp cornflour",
+   "3 tbsp oil",
+   "500 g broccoli, cut into florets",
+   "3 garlic cloves, crushed",
+   "1 tbsp grated ginger",
+   "1½ cups jasmine rice",
+   "1 tbsp sesame seeds",
+   "4 tbsp soy sauce",
+   "3 tbsp honey",
+   "1 tbsp rice vinegar",
+   "1 tsp sesame oil",
+   "1 tsp cornflour",
+   "2 tbsp water"
+  ],
+  "shop": [
+   {
+    "key": "tofu",
+    "name": "Tofu",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 2.0,
+    "unit": "block",
+    "optional": false,
+    "raw": "2 blocks (about 700 g) firm tofu, pressed and cubed",
+    "g": 600.0
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp cornflour",
+    "g": 24.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp oil",
+    "g": 40.5
+   },
+   {
+    "key": "broccoli",
+    "name": "Broccoli",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g broccoli, cut into florets",
+    "g": 500.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp grated ginger",
+    "g": 6.0
+   },
+   {
+    "key": "jasmine-rice",
+    "name": "Jasmine rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": 1.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1½ cups jasmine rice",
+    "g": 277.5
+   },
+   {
+    "key": "sesame-seeds",
+    "name": "Sesame or poppy seeds",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp sesame seeds",
+    "g": 9.0
+   },
+   {
+    "key": "soy-sauce",
+    "name": "Soy sauce",
+    "aisle": "Pantry: check first",
+    "qty": 4.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "4 tbsp soy sauce",
+    "g": 72.0
+   },
+   {
+    "key": "honey",
+    "name": "Honey",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp honey",
+    "g": 63.0
+   },
+   {
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice vinegar",
+    "g": 15.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   },
+   {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp cornflour",
+    "g": 3.0
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 670,
+   "protein": 30,
+   "carbs": 88,
+   "fat": 24,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian",
+   "dairy-free",
+   "quick"
+  ],
+  "storage": [
+   "Keeps 2 days in the fridge."
+  ],
+  "minutes": 30,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Sweet & Sour Chicken",
   "servings": "2–3",
   "time": "35 min",
@@ -32829,6 +35979,280 @@
  },
  {
   "method": null,
+  "title": "Thai Coconut Prawn Curry",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "A mild red curry with prawns and vegetables in a lite coconut sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g raw peeled prawns"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "2–3 tbsp Thai red curry paste"
+     },
+     {
+      "text": "400 ml lite coconut milk"
+     },
+     {
+      "text": "½ cup chicken stock"
+     },
+     {
+      "text": "1 red capsicum, sliced"
+     },
+     {
+      "text": "150 g green beans, cut into short pieces"
+     },
+     {
+      "text": "200 g mushrooms, sliced"
+     },
+     {
+      "text": "1 tbsp fish sauce"
+     },
+     {
+      "text": "2 tsp brown sugar"
+     },
+     {
+      "text": "Juice of 1 lime"
+     },
+     {
+      "text": "1½ cups jasmine rice"
+     },
+     {
+      "text": "Coriander or basil leaves, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Rice.** Cook the rice in a rice cooker or as the packet says."
+     },
+     {
+      "text": "**Paste.** Heat the oil in a large pan over medium heat and fry the curry paste for 1 minute."
+     },
+     {
+      "text": "**Sauce.** Add the coconut milk and stock and bring to a gentle simmer."
+     },
+     {
+      "text": "**Veg.** Add the capsicum, beans and mushrooms and simmer for 5 minutes."
+     },
+     {
+      "text": "**Prawns.** Add the prawns, fish sauce and sugar and cook for 3–4 minutes until pink. Stir in the lime juice and herbs and serve over rice."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Curry pastes vary in heat: start with 2 tbsp."
+     },
+     {
+      "text": "Keeps 1 day in the fridge. Reheat gently."
+     },
+     {
+      "text": "Swap: chicken thighs (simmer 10 minutes) or white fish chunks."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Thai_Coconut_Prawn_Curry",
+  "file": "Stovetop/Thai_Coconut_Prawn_Curry.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "600 g raw peeled prawns",
+   "1 tbsp oil",
+   "2–3 tbsp Thai red curry paste",
+   "400 ml lite coconut milk",
+   "½ cup chicken stock",
+   "1 red capsicum, sliced",
+   "150 g green beans, cut into short pieces",
+   "200 g mushrooms, sliced",
+   "1 tbsp fish sauce",
+   "2 tsp brown sugar",
+   "Juice of 1 lime",
+   "1½ cups jasmine rice",
+   "Coriander or basil leaves, to serve"
+  ],
+  "shop": [
+   {
+    "key": "prawns",
+    "name": "Prawns",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g raw peeled prawns",
+    "g": 600.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "curry-paste",
+    "name": "Curry paste",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2–3 tbsp Thai red curry paste",
+    "g": 45.0
+   },
+   {
+    "key": "coconut-milk",
+    "name": "Coconut milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 ml lite coconut milk",
+    "g": 400.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup chicken stock",
+    "g": 125.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red capsicum, sliced",
+    "g": 160.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g green beans, cut into short pieces",
+    "g": 150.0
+   },
+   {
+    "key": "mushrooms",
+    "name": "Mushrooms",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g mushrooms, sliced",
+    "g": 200.0
+   },
+   {
+    "key": "fish-sauce",
+    "name": "Fish sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp fish sauce",
+    "g": 18.0
+   },
+   {
+    "key": "brown-sugar",
+    "name": "Brown sugar",
+    "aisle": "Baking",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp brown sugar",
+    "g": 8.0
+   },
+   {
+    "key": "lime",
+    "name": "Limes",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "Juice of 1 lime",
+    "g": 40.0
+   },
+   {
+    "key": "jasmine-rice",
+    "name": "Jasmine rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": 1.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1½ cups jasmine rice",
+    "g": 277.5
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander or basil leaves, to serve"
+   },
+   {
+    "key": "basil",
+    "name": "Fresh basil",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander or basil leaves, to serve"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 620,
+   "protein": 34,
+   "carbs": 69,
+   "fat": 24,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick"
+  ],
+  "storage": [
+   "Keeps 1 day in the fridge.",
+   "Reheat gently."
+  ],
+  "minutes": 25,
+  "ahead": [],
+  "meat": "Prawns",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Thai Green Chicken Curry",
   "servings": "4",
   "time": "Prep 5 min, Cook 25 min (Total 30 min)",
@@ -33106,6 +36530,538 @@
   "minutes": 60,
   "ahead": [],
   "meat": "Chicken",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Thai Red Curry Fish",
+  "servings": "4",
+  "time": "10 min prep + 15 min",
+  "intro": "Chunks of firm white fish simmered in a red curry and lite coconut sauce with green beans and capsicum.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g white fish fillets (hoki or tarakihi), cut into 4 cm chunks"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "2–3 tbsp Thai red curry paste"
+     },
+     {
+      "text": "400 ml lite coconut milk"
+     },
+     {
+      "text": "½ cup chicken stock"
+     },
+     {
+      "text": "200 g green beans, cut into short pieces"
+     },
+     {
+      "text": "1 red capsicum, sliced"
+     },
+     {
+      "text": "1 tbsp fish sauce"
+     },
+     {
+      "text": "2 tsp brown sugar"
+     },
+     {
+      "text": "Juice of 1 lime"
+     },
+     {
+      "text": "1½ cups jasmine rice"
+     },
+     {
+      "text": "Coriander, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Rice.** Cook the rice in a rice cooker or as the packet says."
+     },
+     {
+      "text": "**Paste.** Heat the oil in a large pan over medium heat and fry the curry paste for 1 minute."
+     },
+     {
+      "text": "**Sauce.** Add the coconut milk, stock, fish sauce and sugar and bring to a gentle simmer. Add the beans and capsicum and cook for 4 minutes."
+     },
+     {
+      "text": "**Fish.** Add the fish, spoon the sauce over and cook gently for 4–5 minutes, until it flakes. Don't stir much or it will break up."
+     },
+     {
+      "text": "**Serve** over rice with lime juice and coriander."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Frozen fish fillets are fine; thaw them overnight in the fridge."
+     },
+     {
+      "text": "Keeps 1 day in the fridge. Reheat gently."
+     },
+     {
+      "text": "Swap: salmon or chicken thighs."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Thai_Red_Curry_Fish",
+  "file": "Stovetop/Thai_Red_Curry_Fish.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "700 g white fish fillets (hoki or tarakihi), cut into 4 cm chunks",
+   "1 tbsp oil",
+   "2–3 tbsp Thai red curry paste",
+   "400 ml lite coconut milk",
+   "½ cup chicken stock",
+   "200 g green beans, cut into short pieces",
+   "1 red capsicum, sliced",
+   "1 tbsp fish sauce",
+   "2 tsp brown sugar",
+   "Juice of 1 lime",
+   "1½ cups jasmine rice",
+   "Coriander, to serve"
+  ],
+  "shop": [
+   {
+    "key": "white-fish",
+    "name": "White fish fillets (hoki or tarakihi)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g white fish fillets (hoki or tarakihi), cut into 4 cm chunks",
+    "g": 700.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "curry-paste",
+    "name": "Curry paste",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2–3 tbsp Thai red curry paste",
+    "g": 45.0
+   },
+   {
+    "key": "coconut-milk",
+    "name": "Coconut milk",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "400 ml lite coconut milk",
+    "g": 400.0
+   },
+   {
+    "key": "chicken-stock",
+    "name": "Chicken stock",
+    "aisle": "Pantry: check first",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup chicken stock",
+    "g": 125.0
+   },
+   {
+    "key": "green-beans",
+    "name": "Green beans",
+    "aisle": "Frozen",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g green beans, cut into short pieces",
+    "g": 200.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red capsicum, sliced",
+    "g": 160.0
+   },
+   {
+    "key": "fish-sauce",
+    "name": "Fish sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp fish sauce",
+    "g": 18.0
+   },
+   {
+    "key": "brown-sugar",
+    "name": "Brown sugar",
+    "aisle": "Baking",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp brown sugar",
+    "g": 8.0
+   },
+   {
+    "key": "lime",
+    "name": "Limes",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "Juice of 1 lime",
+    "g": 40.0
+   },
+   {
+    "key": "jasmine-rice",
+    "name": "Jasmine rice",
+    "aisle": "Pasta, rice & grains",
+    "qty": 1.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1½ cups jasmine rice",
+    "g": 277.5
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander, to serve"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 660,
+   "protein": 42,
+   "carbs": 68,
+   "fat": 24,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free",
+   "quick"
+  ],
+  "storage": [
+   "Frozen fish fillets are fine; thaw them overnight in the fridge.",
+   "Keeps 1 day in the fridge.",
+   "Reheat gently."
+  ],
+  "minutes": 25,
+  "ahead": [
+   "Frozen fish fillets are fine; thaw them overnight in the fridge."
+  ],
+  "meat": "White fish fillets (hoki or tarakihi)",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Turkey Meatballs in Tomato Sauce",
+  "servings": "4",
+  "time": "15 min prep + 25 min",
+  "intro": "Lean turkey meatballs simmered in a quick tomato and spinach sauce. Serve with spaghetti or on its own.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "600 g turkey mince"
+     },
+     {
+      "text": "1 egg"
+     },
+     {
+      "text": "½ cup breadcrumbs"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tsp dried oregano"
+     },
+     {
+      "text": "1 tsp salt"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "1 can (400 g) chopped tomatoes"
+     },
+     {
+      "text": "1 cup passata"
+     },
+     {
+      "text": "1 tsp dried basil"
+     },
+     {
+      "text": "100 g baby spinach"
+     },
+     {
+      "text": "250 g spaghetti"
+     },
+     {
+      "text": "Grated parmesan, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Meatballs.** Mix the turkey, egg, breadcrumbs, half the garlic, oregano and salt. Roll into 16 balls."
+     },
+     {
+      "text": "**Brown.** Heat the oil in a large deep pan over medium-high heat. Brown the meatballs in two batches for 5 minutes, turning, then put them on a plate."
+     },
+     {
+      "text": "**Sauce.** Add the onion and remaining garlic and cook for 3 minutes. Add the tomatoes, passata and basil and bring to a simmer."
+     },
+     {
+      "text": "**Simmer.** Return the meatballs, cover and cook gently for 12 minutes, until cooked through. Stir in the spinach at the end."
+     },
+     {
+      "text": "**Pasta.** Meanwhile, cook the spaghetti as the packet says. Serve topped with the meatballs, sauce and parmesan."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge. Freeze the meatballs in their sauce for 3 months."
+     },
+     {
+      "text": "Turkey mince is lean and can dry out, so don't overcook it."
+     },
+     {
+      "text": "Swap: chicken, pork or beef mince."
+     }
+    ]
+   }
+  ],
+  "id": "Stovetop-Turkey_Meatballs_Tomato_Sauce",
+  "file": "Stovetop/Turkey_Meatballs_Tomato_Sauce.tex",
+  "chapter": "stovetop",
+  "chapterName": "Stovetop",
+  "group": null,
+  "ingredients": [
+   "600 g turkey mince",
+   "1 egg",
+   "½ cup breadcrumbs",
+   "3 garlic cloves, crushed",
+   "1 tsp dried oregano",
+   "1 tsp salt",
+   "1 tbsp oil",
+   "1 onion, diced",
+   "1 can (400 g) chopped tomatoes",
+   "1 cup passata",
+   "1 tsp dried basil",
+   "100 g baby spinach",
+   "250 g spaghetti",
+   "Grated parmesan, to serve"
+  ],
+  "shop": [
+   {
+    "key": "turkey-mince",
+    "name": "Turkey mince",
+    "aisle": "Meat & fish",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g turkey mince",
+    "g": 600.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 egg",
+    "g": 55.0
+   },
+   {
+    "key": "bread",
+    "name": "Bread",
+    "aisle": "Bread & wraps",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup breadcrumbs",
+    "g": 55.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried oregano",
+    "g": 2.5
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp salt",
+    "g": 5.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "passata",
+    "name": "Passata",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup passata",
+    "g": 250.0
+   },
+   {
+    "key": "basil",
+    "name": "Fresh basil",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried basil",
+    "g": 1.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 100.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "100 g baby spinach",
+    "g": 100.0
+   },
+   {
+    "key": "spaghetti",
+    "name": "Spaghetti",
+    "aisle": "Pasta, rice & grains",
+    "qty": 250.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "250 g spaghetti",
+    "g": 250.0
+   },
+   {
+    "key": "parmesan",
+    "name": "Parmesan",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Grated parmesan, to serve"
+   }
+  ],
+  "tags": [
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 600,
+   "protein": 44,
+   "carbs": 63,
+   "fat": 17,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge.",
+   "Freeze the meatballs in their sauce for 3 months."
+  ],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "Turkey mince",
   "palmer": false
  },
  {
@@ -35207,6 +39163,275 @@
  },
  {
   "method": null,
+  "title": "Crispy Baked Fish Tacos",
+  "servings": "4",
+  "time": "15 min prep + 15 min",
+  "intro": "Breadcrumbed white fish baked until crisp, in warm tortillas with a lime slaw and yoghurt sauce.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g white fish fillets (hoki or tarakihi), cut into strips"
+     },
+     {
+      "text": "¼ cup plain flour"
+     },
+     {
+      "text": "2 eggs, beaten"
+     },
+     {
+      "text": "1 cup breadcrumbs"
+     },
+     {
+      "text": "2 tsp smoked paprika"
+     },
+     {
+      "text": "1 tsp garlic powder"
+     },
+     {
+      "text": "2 tbsp oil"
+     },
+     {
+      "text": "8 small tortillas"
+     },
+     {
+      "group": "Slaw and sauce"
+     },
+     {
+      "text": "300 g cabbage, finely shredded"
+     },
+     {
+      "text": "2 limes, juiced"
+     },
+     {
+      "text": "½ cup Greek yoghurt"
+     },
+     {
+      "text": "1 tbsp sweet chilli sauce"
+     },
+     {
+      "text": "Coriander and salt"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Heat the oven** to 220 °C (200 °C fan). Line a tray with baking paper."
+     },
+     {
+      "text": "**Crumb.** Mix the breadcrumbs with the paprika, garlic powder and a pinch of salt. Pat the fish dry, then coat in the flour, beaten egg and breadcrumbs. Lay on the tray and drizzle with the oil."
+     },
+     {
+      "text": "**Bake** for 12–15 minutes, turning once, until golden and cooked through."
+     },
+     {
+      "text": "**Slaw.** Toss the cabbage with the lime juice, coriander and a pinch of salt. Mix the yoghurt and sweet chilli sauce."
+     },
+     {
+      "text": "**Serve.** Warm the tortillas and fill with slaw, fish and sauce."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best eaten straight away so the crumb stays crisp. Leftover fish keeps 1 day."
+     },
+     {
+      "text": "Swap: chicken tenderloins or prawns."
+     }
+    ]
+   }
+  ],
+  "id": "Oven-Crispy_Baked_Fish_Tacos",
+  "file": "Oven/Crispy_Baked_Fish_Tacos.tex",
+  "chapter": "oven",
+  "chapterName": "Oven",
+  "group": null,
+  "ingredients": [
+   "700 g white fish fillets (hoki or tarakihi), cut into strips",
+   "¼ cup plain flour",
+   "2 eggs, beaten",
+   "1 cup breadcrumbs",
+   "2 tsp smoked paprika",
+   "1 tsp garlic powder",
+   "2 tbsp oil",
+   "8 small tortillas",
+   "300 g cabbage, finely shredded",
+   "2 limes, juiced",
+   "½ cup Greek yoghurt",
+   "1 tbsp sweet chilli sauce",
+   "Coriander and salt"
+  ],
+  "shop": [
+   {
+    "key": "white-fish",
+    "name": "White fish fillets (hoki or tarakihi)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g white fish fillets (hoki or tarakihi), cut into strips",
+    "g": 700.0
+   },
+   {
+    "key": "flour",
+    "name": "Plain flour",
+    "aisle": "Baking",
+    "qty": 0.25,
+    "unit": "cup",
+    "optional": false,
+    "raw": "¼ cup plain flour",
+    "g": 35.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 eggs, beaten",
+    "g": 110.0
+   },
+   {
+    "key": "bread",
+    "name": "Bread",
+    "aisle": "Bread & wraps",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup breadcrumbs",
+    "g": 110.0
+   },
+   {
+    "key": "smoked-paprika",
+    "name": "Smoked paprika",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "2 tsp smoked paprika",
+    "g": 5.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp oil",
+    "g": 27.0
+   },
+   {
+    "key": "tortillas",
+    "name": "Tortillas or wraps",
+    "aisle": "Bread & wraps",
+    "qty": 8.0,
+    "unit": "",
+    "optional": false,
+    "raw": "8 small tortillas",
+    "g": 320.0
+   },
+   {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aisle": "Fruit & veg",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g cabbage, finely shredded",
+    "g": 300.0
+   },
+   {
+    "key": "lime",
+    "name": "Limes",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 limes, juiced",
+    "g": 80.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup Greek yoghurt",
+    "g": 125.0
+   },
+   {
+    "key": "sweet-chilli",
+    "name": "Sweet chilli sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp sweet chilli sauce",
+    "g": 18.0
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander and salt"
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Coriander and salt"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 670,
+   "protein": 51,
+   "carbs": 70,
+   "fat": 20,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "quick"
+  ],
+  "storage": [],
+  "minutes": 30,
+  "ahead": [],
+  "meat": "White fish fillets (hoki or tarakihi)",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Crunchy Crumbed Chicken Drumsticks",
   "servings": "4",
   "time": "Prep 15 min, Cook 45 min",
@@ -35693,6 +39918,638 @@
   "ahead": [],
   "meat": null,
   "palmer": true
+ },
+ {
+  "method": null,
+  "title": "Easy Fish Pie with Kumara Mash",
+  "servings": "4",
+  "time": "20 min prep + 25 min",
+  "intro": "Chunks of white fish and prawns in a light creamy sauce under a golden kumara and potato mash.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g white fish fillets, cut into chunks"
+     },
+     {
+      "text": "200 g raw peeled prawns"
+     },
+     {
+      "text": "400 g kumara, peeled and chopped"
+     },
+     {
+      "text": "400 g potatoes, peeled and chopped"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "2 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tbsp plain flour"
+     },
+     {
+      "text": "2 cups lite milk"
+     },
+     {
+      "text": "150 g frozen peas"
+     },
+     {
+      "text": "1 cup frozen corn"
+     },
+     {
+      "text": "1 tbsp Dijon mustard"
+     },
+     {
+      "text": "Zest and juice of ½ lemon"
+     },
+     {
+      "text": "½ cup grated cheese"
+     },
+     {
+      "text": "Salt, pepper and chopped parsley"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Mash.** Boil the kumara and potatoes for 15 minutes until tender, then drain and mash with a splash of milk, salt and pepper."
+     },
+     {
+      "text": "**Heat the oven** to 200 °C (180 °C fan)."
+     },
+     {
+      "text": "**Sauce.** Heat the oil in a large pan over medium heat and cook the onion for 5 minutes. Add the garlic and flour and stir for 1 minute. Gradually stir in the milk and simmer until thickened, about 4 minutes."
+     },
+     {
+      "text": "**Fish.** Remove from the heat and stir in the mustard, lemon, peas, corn, parsley, fish and prawns. Tip into a baking dish."
+     },
+     {
+      "text": "**Top and bake.** Spread the mash on top, sprinkle with cheese and bake for 20–25 minutes, until golden and bubbling."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 2 days in the fridge. The pie can be assembled a day ahead; bake it 10 minutes longer."
+     },
+     {
+      "text": "For GP, use lactose-free milk and cheese (or skip the cheese)."
+     }
+    ]
+   }
+  ],
+  "id": "Oven-Easy_Fish_Pie_Kumara_Mash",
+  "file": "Oven/Easy_Fish_Pie_Kumara_Mash.tex",
+  "chapter": "oven",
+  "chapterName": "Oven",
+  "group": null,
+  "ingredients": [
+   "500 g white fish fillets, cut into chunks",
+   "200 g raw peeled prawns",
+   "400 g kumara, peeled and chopped",
+   "400 g potatoes, peeled and chopped",
+   "1 tbsp oil",
+   "1 onion, diced",
+   "2 garlic cloves, crushed",
+   "2 tbsp plain flour",
+   "2 cups lite milk",
+   "150 g frozen peas",
+   "1 cup frozen corn",
+   "1 tbsp Dijon mustard",
+   "Zest and juice of ½ lemon",
+   "½ cup grated cheese",
+   "Salt, pepper and chopped parsley"
+  ],
+  "shop": [
+   {
+    "key": "white-fish",
+    "name": "White fish fillets (hoki or tarakihi)",
+    "aisle": "Meat & fish",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g white fish fillets, cut into chunks",
+    "g": 500.0
+   },
+   {
+    "key": "prawns",
+    "name": "Prawns",
+    "aisle": "Meat & fish",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g raw peeled prawns",
+    "g": 200.0
+   },
+   {
+    "key": "kumara",
+    "name": "Kumara",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g kumara, peeled and chopped",
+    "g": 400.0
+   },
+   {
+    "key": "potato",
+    "name": "Potatoes",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g potatoes, peeled and chopped",
+    "g": 400.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "2 garlic cloves, crushed",
+    "g": 10.0
+   },
+   {
+    "key": "flour",
+    "name": "Plain flour",
+    "aisle": "Baking",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp plain flour",
+    "g": 18.0
+   },
+   {
+    "key": "milk",
+    "name": "Milk",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 2.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "2 cups lite milk",
+    "g": 500.0
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g frozen peas",
+    "g": 150.0
+   },
+   {
+    "key": "corn",
+    "name": "Corn (frozen or canned)",
+    "aisle": "Frozen",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup frozen corn",
+    "g": 160.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp Dijon mustard",
+    "g": 15.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "Zest and juice of ½ lemon",
+    "g": 20.0
+   },
+   {
+    "key": "cheese",
+    "name": "Tasty cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup grated cheese",
+    "g": 50.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 570,
+   "protein": 47,
+   "carbs": 63,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [],
+  "storage": [
+   "Keeps 2 days in the fridge."
+  ],
+  "minutes": 45,
+  "ahead": [],
+  "meat": "White fish fillets (hoki or tarakihi)",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Lamb Shepherd's Pie with Kumara Mash",
+  "servings": "4",
+  "time": "20 min prep + 45 min",
+  "intro": "Lamb and beef mince with vegetables in a rich gravy, under a golden kumara and potato mash.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "400 g lamb mince"
+     },
+     {
+      "text": "300 g lean beef mince"
+     },
+     {
+      "text": "1 tbsp oil"
+     },
+     {
+      "text": "1 onion, diced"
+     },
+     {
+      "text": "2 carrots, diced"
+     },
+     {
+      "text": "2 celery stalks, diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "2 tbsp tomato paste"
+     },
+     {
+      "text": "2 tbsp plain flour"
+     },
+     {
+      "text": "1 cup beef stock"
+     },
+     {
+      "text": "1 tbsp Worcestershire sauce"
+     },
+     {
+      "text": "1 tsp dried rosemary or thyme"
+     },
+     {
+      "text": "1 cup frozen peas"
+     },
+     {
+      "text": "600 g kumara, peeled and chopped"
+     },
+     {
+      "text": "400 g potatoes, peeled and chopped"
+     },
+     {
+      "text": "Splash of milk or a knob of margarine"
+     },
+     {
+      "text": "Salt and black pepper"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Mash.** Boil the kumara and potatoes for 15–20 minutes until tender, then drain and mash with a splash of milk or margarine, salt and pepper."
+     },
+     {
+      "text": "**Heat the oven** to 200 °C (180 °C fan)."
+     },
+     {
+      "text": "**Mince.** Heat the oil in a large pan over medium-high heat. Brown both minces for 6 minutes, breaking it up. Drain off any excess fat."
+     },
+     {
+      "text": "**Veg.** Add the onion, carrots and celery and cook for 5 minutes. Stir in the garlic, tomato paste, flour and herbs for 1 minute."
+     },
+     {
+      "text": "**Gravy.** Add the stock and Worcestershire sauce and simmer for 8 minutes until thick. Stir in the peas and season."
+     },
+     {
+      "text": "**Bake.** Tip the mince into a baking dish, top with the mash and rough it up with a fork. Bake for 25 minutes, until golden."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge. Freeze unbaked for up to 3 months and bake from thawed."
+     },
+     {
+      "text": "Using half beef mince keeps the fat down. All beef mince makes a cottage pie."
+     }
+    ]
+   }
+  ],
+  "id": "Oven-Lamb_Shepherds_Pie_Kumara",
+  "file": "Oven/Lamb_Shepherds_Pie_Kumara.tex",
+  "chapter": "oven",
+  "chapterName": "Oven",
+  "group": null,
+  "ingredients": [
+   "400 g lamb mince",
+   "300 g lean beef mince",
+   "1 tbsp oil",
+   "1 onion, diced",
+   "2 carrots, diced",
+   "2 celery stalks, diced",
+   "3 garlic cloves, crushed",
+   "2 tbsp tomato paste",
+   "2 tbsp plain flour",
+   "1 cup beef stock",
+   "1 tbsp Worcestershire sauce",
+   "1 tsp dried rosemary or thyme",
+   "1 cup frozen peas",
+   "600 g kumara, peeled and chopped",
+   "400 g potatoes, peeled and chopped",
+   "Splash of milk or a knob of margarine",
+   "Salt and black pepper"
+  ],
+  "shop": [
+   {
+    "key": "lamb-mince",
+    "name": "Lamb mince",
+    "aisle": "Meat & fish",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g lamb mince",
+    "g": 400.0
+   },
+   {
+    "key": "beef-mince",
+    "name": "Beef mince",
+    "aisle": "Meat & fish",
+    "qty": 300.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "300 g lean beef mince",
+    "g": 300.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp oil",
+    "g": 13.5
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, diced",
+    "g": 150.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 carrots, diced",
+    "g": 240.0
+   },
+   {
+    "key": "celery",
+    "name": "Celery",
+    "aisle": "Fruit & veg",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 celery stalks, diced",
+    "g": 80.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp tomato paste",
+    "g": 32.0
+   },
+   {
+    "key": "flour",
+    "name": "Plain flour",
+    "aisle": "Baking",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp plain flour",
+    "g": 18.0
+   },
+   {
+    "key": "beef-stock",
+    "name": "Beef stock",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup beef stock",
+    "g": 250.0
+   },
+   {
+    "key": "worcestershire",
+    "name": "Worcestershire sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp Worcestershire sauce",
+    "g": 17.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried rosemary or thyme",
+    "g": 2.5
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup frozen peas",
+    "g": 140.0
+   },
+   {
+    "key": "kumara",
+    "name": "Kumara",
+    "aisle": "Fruit & veg",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g kumara, peeled and chopped",
+    "g": 600.0
+   },
+   {
+    "key": "potato",
+    "name": "Potatoes",
+    "aisle": "Fruit & veg",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g potatoes, peeled and chopped",
+    "g": 400.0
+   },
+   {
+    "key": "milk",
+    "name": "Milk",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Splash of milk or a knob of margarine"
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and black pepper"
+   }
+  ],
+  "tags": [
+   "beef",
+   "lamb",
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 700,
+   "protein": 42,
+   "carbs": 69,
+   "fat": 29,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge.",
+   "Freeze unbaked for up to 3 months and bake from thawed."
+  ],
+  "minutes": 65,
+  "ahead": [],
+  "meat": "Lamb mince",
+  "palmer": false
  },
  {
   "method": null,
@@ -36790,6 +41647,281 @@
   "minutes": 40,
   "ahead": [],
   "meat": "Beef mince",
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Mediterranean Baked Fish",
+  "servings": "4",
+  "time": "10 min prep + 25 min",
+  "intro": "White fish baked on a bed of tomatoes, olives and capsicum, with new potatoes or crusty bread to mop up the juices.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g white fish fillets, in 4 pieces"
+     },
+     {
+      "text": "2 tbsp olive oil"
+     },
+     {
+      "text": "1 red onion, sliced"
+     },
+     {
+      "text": "1 capsicum, sliced"
+     },
+     {
+      "text": "4 garlic cloves, sliced"
+     },
+     {
+      "text": "1 can (400 g) chopped tomatoes"
+     },
+     {
+      "text": "50 g Kalamata olives"
+     },
+     {
+      "text": "1 tbsp capers"
+     },
+     {
+      "text": "1 tsp dried oregano"
+     },
+     {
+      "text": "Zest and juice of 1 lemon"
+     },
+     {
+      "text": "200 g baby spinach"
+     },
+     {
+      "text": "500 g baby potatoes, halved"
+     },
+     {
+      "text": "Salt, pepper and chopped parsley"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Heat the oven** to 200 °C (180 °C fan). Boil the potatoes for 10 minutes and drain."
+     },
+     {
+      "text": "**Base.** In a large baking dish, mix the onion, capsicum, garlic, tomatoes, olives, capers, oregano, 1 tbsp oil and the potatoes. Bake for 10 minutes."
+     },
+     {
+      "text": "**Fish.** Season the fish with salt, pepper, lemon zest and the rest of the oil. Nestle it into the dish, with the spinach tucked around it."
+     },
+     {
+      "text": "**Bake** for 12–15 minutes more, until the fish flakes. Squeeze over the lemon juice and scatter with parsley."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best fresh; keeps 1 day in the fridge. Don't reheat the fish too hard."
+     },
+     {
+      "text": "Swap: salmon or chicken thighs (bake chicken 10 minutes longer)."
+     }
+    ]
+   }
+  ],
+  "id": "Oven-Mediterranean_Baked_Fish",
+  "file": "Oven/Mediterranean_Baked_Fish.tex",
+  "chapter": "oven",
+  "chapterName": "Oven",
+  "group": null,
+  "ingredients": [
+   "700 g white fish fillets, in 4 pieces",
+   "2 tbsp olive oil",
+   "1 red onion, sliced",
+   "1 capsicum, sliced",
+   "4 garlic cloves, sliced",
+   "1 can (400 g) chopped tomatoes",
+   "50 g Kalamata olives",
+   "1 tbsp capers",
+   "1 tsp dried oregano",
+   "Zest and juice of 1 lemon",
+   "200 g baby spinach",
+   "500 g baby potatoes, halved",
+   "Salt, pepper and chopped parsley"
+  ],
+  "shop": [
+   {
+    "key": "white-fish",
+    "name": "White fish fillets (hoki or tarakihi)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g white fish fillets, in 4 pieces",
+    "g": 700.0
+   },
+   {
+    "key": "olive-oil",
+    "name": "Olive oil",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp olive oil",
+    "g": 27.0
+   },
+   {
+    "key": "red-onion",
+    "name": "Red onion",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 red onion, sliced",
+    "g": 150.0
+   },
+   {
+    "key": "capsicum",
+    "name": "Capsicums",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 capsicum, sliced",
+    "g": 160.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 4.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "4 garlic cloves, sliced",
+    "g": 20.0
+   },
+   {
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "can",
+    "optional": false,
+    "raw": "1 can (400 g) chopped tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "olives",
+    "name": "Olives",
+    "aisle": "Cans, jars & pulses",
+    "qty": 50.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "50 g Kalamata olives",
+    "g": 50.0
+   },
+   {
+    "key": "capers",
+    "name": "Capers",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp capers",
+    "g": 9.0
+   },
+   {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried oregano",
+    "g": 2.5
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "Zest and juice of 1 lemon",
+    "g": 40.0
+   },
+   {
+    "key": "spinach",
+    "name": "Baby spinach",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g baby spinach",
+    "g": 200.0
+   },
+   {
+    "key": "potato",
+    "name": "Potatoes",
+    "aisle": "Fruit & veg",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g baby potatoes, halved",
+    "g": 500.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   },
+   {
+    "key": "parsley",
+    "name": "Fresh parsley",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt, pepper and chopped parsley"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 400,
+   "protein": 40,
+   "carbs": 36,
+   "fat": 12,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free"
+  ],
+  "storage": [
+   "Best fresh; keeps 1 day in the fridge.",
+   "Don't reheat the fish too hard."
+  ],
+  "minutes": 35,
+  "ahead": [],
+  "meat": "White fish fillets (hoki or tarakihi)",
   "palmer": false
  },
  {
@@ -37954,6 +43086,257 @@
  },
  {
   "method": null,
+  "title": "Oven Fish & Kumara Chips",
+  "servings": "4",
+  "time": "15 min prep + 25 min",
+  "intro": "Crumbed baked fish with crisp kumara chips and a quick green pea mash, with no deep-frying.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g white fish fillets (hoki or tarakihi), in 4 pieces"
+     },
+     {
+      "text": "600 g kumara, cut into chips"
+     },
+     {
+      "text": "3 tbsp oil"
+     },
+     {
+      "text": "¼ cup plain flour"
+     },
+     {
+      "text": "2 eggs, beaten"
+     },
+     {
+      "text": "1 cup breadcrumbs"
+     },
+     {
+      "text": "1 tsp paprika"
+     },
+     {
+      "text": "400 g frozen peas"
+     },
+     {
+      "text": "1 garlic clove, crushed"
+     },
+     {
+      "text": "Juice of 1 lemon"
+     },
+     {
+      "text": "Salt and pepper"
+     },
+     {
+      "text": "Tartare sauce or lemon wedges, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Heat the oven** to 220 °C (200 °C fan). Toss the kumara chips with 2 tbsp oil and salt on a large tray. Roast for 10 minutes."
+     },
+     {
+      "text": "**Crumb.** Mix the breadcrumbs with the paprika, salt and pepper. Pat the fish dry and coat in flour, egg and breadcrumbs. Lay on a second lined tray and drizzle with the remaining oil."
+     },
+     {
+      "text": "**Bake.** Turn the chips and put both trays in the oven for 12–15 minutes, until the fish is golden and flakes easily."
+     },
+     {
+      "text": "**Peas.** Simmer the peas for 3 minutes, drain and mash roughly with the garlic, lemon juice and a pinch of salt."
+     },
+     {
+      "text": "**Serve** the fish with the chips, peas and lemon wedges."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Best fresh. Leftover chips keep 2 days and re-crisp in the oven or air fryer."
+     },
+     {
+      "text": "Use baking paper on both trays for easy cleaning."
+     }
+    ]
+   }
+  ],
+  "id": "Oven-Oven_Fish_and_Kumara_Chips",
+  "file": "Oven/Oven_Fish_and_Kumara_Chips.tex",
+  "chapter": "oven",
+  "chapterName": "Oven",
+  "group": null,
+  "ingredients": [
+   "700 g white fish fillets (hoki or tarakihi), in 4 pieces",
+   "600 g kumara, cut into chips",
+   "3 tbsp oil",
+   "¼ cup plain flour",
+   "2 eggs, beaten",
+   "1 cup breadcrumbs",
+   "1 tsp paprika",
+   "400 g frozen peas",
+   "1 garlic clove, crushed",
+   "Juice of 1 lemon",
+   "Salt and pepper",
+   "Tartare sauce or lemon wedges, to serve"
+  ],
+  "shop": [
+   {
+    "key": "white-fish",
+    "name": "White fish fillets (hoki or tarakihi)",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g white fish fillets (hoki or tarakihi), in 4 pieces",
+    "g": 700.0
+   },
+   {
+    "key": "kumara",
+    "name": "Kumara",
+    "aisle": "Fruit & veg",
+    "qty": 600.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "600 g kumara, cut into chips",
+    "g": 600.0
+   },
+   {
+    "key": "oil",
+    "name": "Cooking oil",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp oil",
+    "g": 40.5
+   },
+   {
+    "key": "flour",
+    "name": "Plain flour",
+    "aisle": "Baking",
+    "qty": 0.25,
+    "unit": "cup",
+    "optional": false,
+    "raw": "¼ cup plain flour",
+    "g": 35.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 2.0,
+    "unit": "",
+    "optional": false,
+    "raw": "2 eggs, beaten",
+    "g": 110.0
+   },
+   {
+    "key": "bread",
+    "name": "Bread",
+    "aisle": "Bread & wraps",
+    "qty": 1.0,
+    "unit": "cup",
+    "optional": false,
+    "raw": "1 cup breadcrumbs",
+    "g": 110.0
+   },
+   {
+    "key": "paprika",
+    "name": "Paprika",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp paprika",
+    "g": 2.5
+   },
+   {
+    "key": "frozen-peas",
+    "name": "Frozen peas",
+    "aisle": "Frozen",
+    "qty": 400.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "400 g frozen peas",
+    "g": 400.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 garlic clove, crushed",
+    "g": 5.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "Juice of 1 lemon",
+    "g": 40.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Salt and pepper"
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Tartare sauce or lemon wedges, to serve"
+   }
+  ],
+  "tags": [
+   "fish"
+  ],
+  "nutrition": {
+   "kcal": 600,
+   "protein": 48,
+   "carbs": 64,
+   "fat": 16,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "dairy-free"
+  ],
+  "storage": [],
+  "minutes": 40,
+  "ahead": [],
+  "meat": "White fish fillets (hoki or tarakihi)",
+  "palmer": false
+ },
+ {
+  "method": null,
   "title": "Oven-Baked Italian Meatballs",
   "servings": "4",
   "time": "20 min prep + 30 min",
@@ -38781,6 +44164,271 @@
   "ahead": [],
   "meat": "Chicken breast or tenderloins",
   "palmer": true
+ },
+ {
+  "method": null,
+  "title": "Turkey & Veg Meatloaf",
+  "servings": "4",
+  "time": "15 min prep + 45 min",
+  "intro": "A lean meatloaf with grated carrot and courgette and a sticky tomato glaze. Slices well for lunches.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "700 g turkey mince"
+     },
+     {
+      "text": "1 egg"
+     },
+     {
+      "text": "½ cup rolled oats"
+     },
+     {
+      "text": "1 carrot, grated"
+     },
+     {
+      "text": "1 courgette (courgette), grated and squeezed dry"
+     },
+     {
+      "text": "1 onion, finely diced"
+     },
+     {
+      "text": "3 garlic cloves, crushed"
+     },
+     {
+      "text": "1 tbsp Worcestershire sauce"
+     },
+     {
+      "text": "1 tsp dried thyme"
+     },
+     {
+      "text": "1 tsp salt"
+     },
+     {
+      "group": "Glaze"
+     },
+     {
+      "text": "3 tbsp tomato sauce (ketchup)"
+     },
+     {
+      "text": "1 tbsp brown sugar"
+     },
+     {
+      "text": "1 tsp mustard"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Heat the oven** to 180 °C (160 °C fan). Line a loaf tin or tray with baking paper."
+     },
+     {
+      "text": "**Mix.** Combine all the loaf ingredients in a large bowl with your hands until just mixed. Shape into a loaf."
+     },
+     {
+      "text": "**Glaze.** Stir the glaze together and spread half over the top."
+     },
+     {
+      "text": "**Bake** for 35 minutes, spread over the rest of the glaze and bake 10 minutes more, until cooked through (75 °C inside)."
+     },
+     {
+      "text": "**Rest** for 10 minutes before slicing. Serve with mash and green veg."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 4 days in the fridge; slices make good sandwiches. Freeze sliced for 3 months."
+     },
+     {
+      "text": "Swap: beef, pork or chicken mince."
+     }
+    ]
+   }
+  ],
+  "id": "Oven-Turkey_Meatloaf_Veg",
+  "file": "Oven/Turkey_Meatloaf_Veg.tex",
+  "chapter": "oven",
+  "chapterName": "Oven",
+  "group": null,
+  "ingredients": [
+   "700 g turkey mince",
+   "1 egg",
+   "½ cup rolled oats",
+   "1 carrot, grated",
+   "1 courgette (courgette), grated and squeezed dry",
+   "1 onion, finely diced",
+   "3 garlic cloves, crushed",
+   "1 tbsp Worcestershire sauce",
+   "1 tsp dried thyme",
+   "1 tsp salt",
+   "3 tbsp tomato sauce (ketchup)",
+   "1 tbsp brown sugar",
+   "1 tsp mustard"
+  ],
+  "shop": [
+   {
+    "key": "turkey-mince",
+    "name": "Turkey mince",
+    "aisle": "Meat & fish",
+    "qty": 700.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "700 g turkey mince",
+    "g": 700.0
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 egg",
+    "g": 55.0
+   },
+   {
+    "key": "oats",
+    "name": "Rolled oats",
+    "aisle": "Pasta, rice & grains",
+    "qty": 0.5,
+    "unit": "cup",
+    "optional": false,
+    "raw": "½ cup rolled oats",
+    "g": 45.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 carrot, grated",
+    "g": 120.0
+   },
+   {
+    "key": "courgette",
+    "name": "Courgettes",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 courgette (courgette), grated and squeezed dry",
+    "g": 200.0
+   },
+   {
+    "key": "onion",
+    "name": "Onions",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 onion, finely diced",
+    "g": 150.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 3.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "3 garlic cloves, crushed",
+    "g": 15.0
+   },
+   {
+    "key": "worcestershire",
+    "name": "Worcestershire sauce",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp Worcestershire sauce",
+    "g": 17.0
+   },
+   {
+    "key": "thyme",
+    "name": "Dried thyme",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp dried thyme",
+    "g": 2.5
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp salt",
+    "g": 5.0
+   },
+   {
+    "key": "tomato-sauce",
+    "name": "Tomato sauce",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp tomato sauce (ketchup)",
+    "g": 51.0
+   },
+   {
+    "key": "brown-sugar",
+    "name": "Brown sugar",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp brown sugar",
+    "g": 13.0
+   },
+   {
+    "key": "mustard",
+    "name": "Mustard",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp mustard",
+    "g": 5.0
+   }
+  ],
+  "tags": [
+   "mince"
+  ],
+  "nutrition": {
+   "kcal": 400,
+   "protein": 40,
+   "carbs": 24,
+   "fat": 15,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "dairy-free"
+  ],
+  "storage": [
+   "Keeps 4 days in the fridge; slices make good sandwiches.",
+   "Freeze sliced for 3 months."
+  ],
+  "minutes": 60,
+  "ahead": [],
+  "meat": "Turkey mince",
+  "palmer": false
  },
  {
   "method": "stovetop",
@@ -67951,6 +73599,340 @@
   ],
   "storage": [],
   "minutes": 50,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Chocolate Yoghurt Mousse",
+  "servings": "4",
+  "time": "5 min prep + 1 hour chilling",
+  "intro": "A rich, thick chocolate mousse made from yoghurt, with no cream or eggs.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "3 tbsp cocoa powder"
+     },
+     {
+      "text": "3 tbsp maple syrup or honey"
+     },
+     {
+      "text": "1 tsp vanilla extract"
+     },
+     {
+      "text": "Pinch of salt"
+     },
+     {
+      "text": "30 g dark chocolate, grated"
+     },
+     {
+      "text": "Fresh berries, to serve"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Whisk** the yoghurt, cocoa, maple syrup, vanilla and salt until smooth and glossy."
+     },
+     {
+      "text": "**Spoon** into four glasses and chill for at least 1 hour."
+     },
+     {
+      "text": "**Serve** topped with grated chocolate and berries."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge."
+     },
+     {
+      "text": "Swap: for GP, use coconut yoghurt."
+     }
+    ]
+   }
+  ],
+  "id": "Desserts-Chocolate_Yoghurt_Mousse",
+  "file": "Desserts/Chocolate_Yoghurt_Mousse.tex",
+  "chapter": "desserts",
+  "chapterName": "Desserts",
+  "group": null,
+  "ingredients": [
+   "500 g high-protein Greek yoghurt",
+   "3 tbsp cocoa powder",
+   "3 tbsp maple syrup or honey",
+   "1 tsp vanilla extract",
+   "Pinch of salt",
+   "30 g dark chocolate, grated",
+   "Fresh berries, to serve"
+  ],
+  "shop": [
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g high-protein Greek yoghurt",
+    "g": 500.0
+   },
+   {
+    "key": "cocoa",
+    "name": "Cocoa powder",
+    "aisle": "Baking",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp cocoa powder",
+    "g": 18.0
+   },
+   {
+    "key": "honey",
+    "name": "Honey",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp maple syrup or honey",
+    "g": 63.0
+   },
+   {
+    "key": "vanilla",
+    "name": "Vanilla essence",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp vanilla extract",
+    "g": 5.0
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": false,
+    "raw": "Pinch of salt"
+   },
+   {
+    "key": "dark-choc",
+    "name": "Dark chocolate",
+    "aisle": "Baking",
+    "qty": 30.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "30 g dark chocolate, grated",
+    "g": 30.0
+   },
+   {
+    "key": "berries",
+    "name": "Berries",
+    "aisle": "Frozen",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh berries, to serve"
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 220,
+   "protein": 13,
+   "carbs": 23,
+   "fat": 9,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "vegetarian"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge."
+  ],
+  "minutes": 65,
+  "ahead": [],
+  "meat": null,
+  "palmer": false
+ },
+ {
+  "method": null,
+  "title": "Cottage Cheese Cheesecake Pots",
+  "servings": "4",
+  "time": "10 min prep + 2 hours chilling",
+  "intro": "A creamy, high-protein no-bake cheesecake in a pot with a crunchy oat base and berries.",
+  "sections": [
+   {
+    "kind": "ingredients",
+    "heading": "Ingredients",
+    "items": [
+     {
+      "text": "500 g low-fat cottage cheese"
+     },
+     {
+      "text": "200 g high-protein Greek yoghurt"
+     },
+     {
+      "text": "3 tbsp honey"
+     },
+     {
+      "text": "1 tsp vanilla extract"
+     },
+     {
+      "text": "Zest and juice of ½ lemon"
+     },
+     {
+      "text": "4 plain oat biscuits (or 40 g granola), crushed"
+     },
+     {
+      "text": "150 g berries (fresh or frozen)"
+     }
+    ]
+   },
+   {
+    "kind": "steps",
+    "heading": "Method",
+    "items": [
+     {
+      "text": "**Blend** the cottage cheese, yoghurt, honey, vanilla, lemon zest and juice until completely smooth, about 1 minute."
+     },
+     {
+      "text": "**Layer.** Divide the crushed biscuits between four glasses or jars. Spoon over the creamy mixture."
+     },
+     {
+      "text": "**Chill** for at least 2 hours. Top with the berries just before serving."
+     }
+    ]
+   },
+   {
+    "kind": "notes",
+    "heading": "Notes",
+    "items": [
+     {
+      "text": "Keeps 3 days in the fridge. About 18 g protein a pot."
+     },
+     {
+      "text": "Swap: a spoonful of peanut butter on top, or jam instead of berries."
+     }
+    ]
+   }
+  ],
+  "id": "Desserts-Cottage_Cheese_Cheesecake_Pots",
+  "file": "Desserts/Cottage_Cheese_Cheesecake_Pots.tex",
+  "chapter": "desserts",
+  "chapterName": "Desserts",
+  "group": null,
+  "ingredients": [
+   "500 g low-fat cottage cheese",
+   "200 g high-protein Greek yoghurt",
+   "3 tbsp honey",
+   "1 tsp vanilla extract",
+   "Zest and juice of ½ lemon",
+   "4 plain oat biscuits (or 40 g granola), crushed",
+   "150 g berries (fresh or frozen)"
+  ],
+  "shop": [
+   {
+    "key": "cottage-cheese",
+    "name": "Cottage cheese",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 500.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "500 g low-fat cottage cheese",
+    "g": 500.0
+   },
+   {
+    "key": "greek-yoghurt",
+    "name": "Greek yoghurt",
+    "aisle": "Dairy, eggs & chilled",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g high-protein Greek yoghurt",
+    "g": 200.0
+   },
+   {
+    "key": "honey",
+    "name": "Honey",
+    "aisle": "Pantry: check first",
+    "qty": 3.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "3 tbsp honey",
+    "g": 63.0
+   },
+   {
+    "key": "vanilla",
+    "name": "Vanilla essence",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp vanilla extract",
+    "g": 5.0
+   },
+   {
+    "key": "lemon",
+    "name": "Lemons",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "Zest and juice of ½ lemon",
+    "g": 20.0
+   },
+   {
+    "key": "granola",
+    "name": "Granola",
+    "aisle": "Pasta, rice & grains",
+    "qty": 4.0,
+    "unit": "",
+    "optional": false,
+    "raw": "4 plain oat biscuits (or 40 g granola), crushed"
+   },
+   {
+    "key": "berries",
+    "name": "Berries",
+    "aisle": "Frozen",
+    "qty": 150.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "150 g berries (fresh or frozen)",
+    "g": 150.0
+   }
+  ],
+  "tags": [],
+  "nutrition": {
+   "kcal": 240,
+   "protein": 20,
+   "carbs": 24,
+   "fat": 7,
+   "per": "serving",
+   "count": 4
+  },
+  "diet": [
+   "freezes",
+   "vegetarian"
+  ],
+  "storage": [
+   "Keeps 3 days in the fridge."
+  ],
+  "minutes": 130,
   "ahead": [],
   "meat": null,
   "palmer": false
