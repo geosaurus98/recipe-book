@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from ingredients import parse as parse_ingredient  # noqa: E402
+from ingredients import NUM, parse as parse_ingredient  # noqa: E402
 from nutrition import DEFAULT_GRAMS, NUTR, estimate, grams  # noqa: E402
 from prices import PRICES  # noqa: E402
 
@@ -314,7 +314,23 @@ def shop_items(recipe):
 
 
 # Words that describe preparation, not a separate ingredient ("..., sliced").
-PREP_ONLY = re.compile(r"(finely |roughly |thinly )?(sliced|chopped|diced|grated|minced|crushed|halved|shredded|torn|to taste|optional|for serving|to serve|extra)", re.I)
+PREP_ONLY = re.compile(r"(finely |roughly |thinly )?(sliced|chopped|diced|grated|minced|crushed|halved|shredded|torn|to taste|optional|for serving|to serve|extra|(for |to )?(garnish|topping|top)|cut into [\w ]+)", re.I)
+
+# Where another ingredient with its own amount starts: "250 g cucumber and 200 g tomatoes".
+NEXT_AMOUNT = re.compile(rf"(?:,\s*(?:and |plus )?|\s+and\s+|\s+\+\s+|\s+plus\s+)(?={NUM}\s*[a-z])", re.I)
+
+
+def split_amounts(plain):
+    """'2 tbsp soy sauce, 1 tsp sugar' -> both parts; anything else comes back whole."""
+    masked = re.sub(r"\([^)]*\)", lambda m: "~" * len(m.group()), plain)
+    cuts, start = [], 0
+    for m in NEXT_AMOUNT.finditer(masked):
+        head, tail = plain[start:m.start()].strip(), plain[m.end():]
+        a, b = parse_ingredient(head), parse_ingredient(tail)
+        if a and b and a["aisle"] and b["aisle"] and a["qty"] is not None and a["key"] != b["key"]:
+            cuts.append(head)
+            start = m.end()
+    return [*cuts, plain[start:].strip()]
 
 
 def split_and_parse(raw, optional):
@@ -324,6 +340,14 @@ def split_and_parse(raw, optional):
         return []
     entries = [(raw, first)]
     plain = re.sub(r"\*\*", "", raw)
+    amounts = split_amounts(re.sub(r"^[^:\d]{0,40}:\s*", "", plain)) if first["qty"] is not None else []
+    if len(amounts) > 1:
+        entries = []
+        for part in amounts:
+            p = parse_ingredient(part)
+            # "½ red onion, chopped" keeps its own words; a trailing "optional" covers the whole line.
+            if p:
+                entries.append((part, dict(p, optional=p["optional"] or first["optional"])))
     if first["qty"] is None:
         parts = [p for p in re.split(r",|;| or | and |/", re.sub(r"^[^:]{0,40}:\s*", "", plain))
                  if p.strip() and not PREP_ONLY.fullmatch(p.strip())]
@@ -623,6 +647,12 @@ def main():
     sync = HERE / "sync-config.json"
     if sync.exists():
         html = html.replace("/*SYNC*/null", json.dumps(json.loads(sync.read_text(encoding="utf-8"))))
+    # Ingredients that can't be counted leave totals too low, so say so.
+    needed = [i for r in recipes for i in r["shop"] if i["qty"] is not None and not i["optional"]]
+    for what, gaps in (("nutrition.py", {i["key"] for i in needed if grams(i) is None}),
+                       ("prices.py", {i["key"] for i in needed if i["key"] not in PRICES})):
+        if gaps:
+            print(f"Not in {what}, so left out of the totals: {', '.join(sorted(gaps))}")
     (HERE / "index.html").write_text(html, encoding="utf-8", newline="\n")
     print(f"{len(recipes)} recipes -> planner/index.html ({len(html) // 1024} KB)")
 

@@ -58,6 +58,8 @@ CANON = [
     (r"sweet (and|&) sour", "sweet-sour-sauce", "Sweet & sour sauce", PANTRY),
     (r"mayo", "mayonnaise", "Mayonnaise", PANTRY),
     (r"hot sauce|sriracha|tabasco", "hot-sauce", "Hot sauce", PANTRY),
+    (r"rice wine vinegar", "rice-vinegar", "Rice vinegar", PANTRY),
+    (r"wine vinegar", "wine-vinegar", "Wine vinegar (red or white)", PANTRY),
     (r"red wine|white wine|\bwine\b", "wine", "Wine (for cooking)", PANTRY),
     (r"chilli oil|chilli crisp", "chilli-oil", "Chilli oil or crisp", PANTRY),
     (r"sesame oil", "sesame-oil", "Sesame oil", PANTRY),
@@ -65,13 +67,22 @@ CANON = [
     (r"\boil\b", "oil", "Cooking oil", PANTRY),
     (r"rice vinegar", "rice-vinegar", "Rice vinegar", PANTRY),
     (r"cider vinegar", "cider-vinegar", "Apple cider vinegar", PANTRY),
+    (r"black vinegar", "black-vinegar", "Chinese black vinegar", PANTRY),
+    (r"balsamic", "balsamic", "Balsamic vinegar", PANTRY),
     (r"vinegar", "vinegar", "Vinegar", PANTRY),
     (r"curry roux", "curry-roux", "Japanese curry roux", CANS),
+    (r"laksa paste", "laksa-paste", "Laksa paste", PANTRY),
+    (r"tamarind", "tamarind", "Tamarind paste", PANTRY),
     (r"curry paste|masala paste|tikka paste", "curry-paste", "Curry paste", PANTRY),
-    (r"chilli bean paste|doubanjiang", "doubanjiang", "Chilli bean paste", CANS),
+    (r"chilli bean (?:paste|sauce)|doubanjiang", "doubanjiang", "Chilli bean paste", CANS),
+    (r"gochujang", "gochujang", "Gochujang (Korean chilli paste)", PANTRY),
+    (r"peri[- ]peri (?:sauce|marinade)", "peri-peri-sauce", "Peri-peri sauce", PANTRY),
+    (r"peri[- ]peri", "peri-peri-seasoning", "Peri-peri seasoning", PANTRY),
+    (r"chipotle", "chipotle", "Chipotle in adobo", CANS),
+    (r"guinness|stout", "guinness", "Guinness (stout)", CANS),
     (r"tomato paste", "tomato-paste", "Tomato paste", CANS),
     (r"passata|tomato pur[ée]e", "passata", "Passata", CANS),
-    (r"(crushed|diced|chopped|whole|tinned|canned) tomato|tomatoes \(canned\)|cans? (of )?tomato", "canned-tomatoes", "Canned tomatoes", CANS),
+    (r"(crushed|diced|chopped|whole|tinned|canned|sieved) tomato|tomatoes \(canned\)|cans? (of )?tomato", "canned-tomatoes", "Canned tomatoes", CANS),
     # Spices and dried herbs
     (r"smoked paprika", "smoked-paprika", "Smoked paprika", PANTRY),
     (r"paprika", "paprika", "Paprika", PANTRY),
@@ -81,12 +92,21 @@ CANON = [
     (r"garam masala", "garam-masala", "Garam masala", PANTRY),
     (r"turmeric", "turmeric", "Turmeric", PANTRY),
     (r"cinnamon", "cinnamon", "Ground cinnamon", PANTRY),
+    (r"five[- ]spice", "five-spice", "Chinese five-spice", PANTRY),
+    (r"ras el hanout|moroccan seasoning", "ras-el-hanout", "Ras el hanout or Moroccan seasoning", PANTRY),
+    (r"caraway", "caraway-seeds", "Caraway seeds", PANTRY),
+    (r"star anise", "star-anise", "Star anise", PANTRY),
+    (r"cardamom", "cardamom", "Ground cardamom", PANTRY),
+    (r"ground cloves|whole cloves", "cloves", "Ground cloves", PANTRY),
+    (r"dried (?:red |bird'?s eye |whole )*chill|dried chill", "dried-chillies", "Dried chillies", PANTRY),
     (r"mixed spice", "mixed-spice", "Mixed spice", PANTRY),
     (r"ground ginger", "ground-ginger", "Ground ginger", PANTRY),
     (r"oregano", "oregano", "Dried oregano", PANTRY),
     (r"thyme", "thyme", "Dried thyme", PANTRY),
     (r"\bsage\b", "sage", "Dried sage", PANTRY),
-    (r"mixed herbs|italian herbs|italian seasoning", "mixed-herbs", "Mixed herbs", PANTRY),
+    (r"mixed herbs|mixed dried herbs|dried herbs|italian herbs|italian seasoning", "mixed-herbs", "Mixed herbs", PANTRY),
+    (r"dried basil", "dried-basil", "Dried basil", PANTRY),
+    (r"dried parsley", "dried-parsley", "Dried parsley", PANTRY),
     (r"rosemary", "rosemary", "Rosemary", PANTRY),
     (r"fennel seed", "fennel-seeds", "Fennel seeds", PANTRY),
     (r"nutmeg", "nutmeg", "Nutmeg", PANTRY),
@@ -95,7 +115,9 @@ CANON = [
     (r"bamboo shoots", "bamboo-shoots", "Bamboo shoots", CANS),
     (r"water chestnut", "water-chestnuts", "Water chestnuts", CANS),
     (r"corn chips|tortilla chips", "corn-chips", "Corn chips", BREAD),
+    (r"oat biscuits", "oat-biscuits", "Plain oat biscuits", BREAD),
     (r"granola", "granola", "Granola", GRAINS),
+    (r"cashew", "cashews", "Cashews", PANTRY),
     (r"almonds", "almonds", "Almonds", PANTRY),
     (r"chilli flakes|chili flakes|red pepper flakes|crushed red pepper", "chilli-flakes", "Chilli flakes", PANTRY),
     (r"chilli powder|chili powder", "chilli-powder", "Chilli powder", PANTRY),
@@ -147,6 +169,7 @@ CANON = [
     (r"prawn", "prawns", "Prawns", MEAT),
     (r"\bchicken\b", "chicken", "Chicken", MEAT),
     # Frozen (before fresh veg so "frozen spinach" stays frozen)
+    (r"snow peas|sugar snap", "snow-peas", "Snow peas or sugar snaps", VEG),
     (r"frozen (green )?peas|(?<!split )\bpeas\b", "frozen-peas", "Frozen peas", FROZEN),
     (r"edamame", "edamame", "Frozen edamame", FROZEN),
     (r"frozen spinach", "frozen-spinach", "Frozen spinach", FROZEN),
@@ -154,6 +177,7 @@ CANON = [
     (r"frozen broccoli", "frozen-broccoli-cauli", "Frozen broccoli & cauliflower", FROZEN),
     (r"frozen (mixed )?veg|mixed vegetables|mixed veg\b", "frozen-mixed-veg", "Frozen mixed vegetables", FROZEN),
     (r"popcorn", "popcorn", "Popcorn kernels", GRAINS),
+    (r"cream(?:ed|[- ]style) (?:sweet ?)?corn", "creamed-corn", "Creamed corn (can)", CANS),
     (r"frozen corn|corn kernels|whole kernel corn|\bcorn\b(?! ?(flour|flakes|chips|starch|muffin))", "corn", "Corn (frozen or canned)", FROZEN),
     (r"frozen (green )?beans|green beans", "green-beans", "Green beans", FROZEN),
     (r"frozen (mixed )?berr|berries", "berries", "Berries", FROZEN),
@@ -165,6 +189,7 @@ CANON = [
     (r"black beans", "black-beans", "Black beans", CANS),
     (r"kidney beans", "kidney-beans", "Kidney beans", CANS),
     (r"cannellini|butter beans|white beans", "cannellini", "Cannellini or butter beans", CANS),
+    (r"refried beans", "refried-beans", "Refried beans", CANS),
     (r"baked beans", "baked-beans", "Baked beans", CANS),
     (r"chickpea", "chickpeas", "Chickpeas", CANS),
     (r"red lentils|split red lentils", "red-lentils", "Red lentils (dry)", CANS),
@@ -198,11 +223,16 @@ CANON = [
     (r"cornflakes", "cornflakes", "Cornflakes", GRAINS),
     (r"dumpling|gyoza|wonton", "dumpling-wrappers", "Dumpling wrappers", DAIRY),
     (r"taco shells?", "taco-shells", "Taco shells", BREAD),
+    (r"bread ?crumb|\bpanko\b", "breadcrumbs", "Breadcrumbs", BAKING),
+    (r"\btoast\b", "bread", "Bread", BREAD),
+    (r"\bnaan\b", "naan", "Naan bread", BREAD),
+    (r"flat ?breads?|\bpitas?\b", "pita", "Pita or flatbreads", BREAD),
+    (r"baguette", "baguette", "Small baguettes", BREAD),
+    (r"(?:vienna|unsliced|round|crusty) .*loaf", "bread-loaf", "Unsliced loaf (vienna or round)", BREAD),
     (r"tortilla|\bwraps?\b", "tortillas", "Tortillas or wraps", BREAD),
     (r"burger buns?|\bbuns?\b|bread rolls?", "buns", "Burger buns or rolls", BREAD),
     (r"crackers", "crackers", "Crackers", BREAD),
-    (r"\bpitas?\b|pita bread", "pita", "Pita bread", BREAD),
-    (r"bread|loaf|baguette", "bread", "Bread", BREAD),
+    (r"bread|loaf", "bread", "Bread", BREAD),
     (r"puff pastry|filo|pastry", "pastry", "Pastry", DAIRY),
     # Baking
     (r"self[- ]raising flour", "sr-flour", "Self-raising flour", BAKING),
@@ -254,6 +284,7 @@ CANON = [
     (r"red onion", "red-onion", "Red onion", VEG),
     (r"onion", "onion", "Onions", VEG),
     (r"garlic", "garlic", "Garlic", VEG),
+    (r"galangal", "galangal", "Galangal (or more ginger)", VEG),
     (r"ginger", "ginger", "Fresh ginger", VEG),
     (r"carrot", "carrot", "Carrots", VEG),
     (r"sweet potato|kumara", "kumara", "Kumara", VEG),
@@ -275,6 +306,8 @@ CANON = [
     (r"bean sprouts|sprouts", "bean-sprouts", "Bean sprouts", VEG),
     (r"pumpkin", "pumpkin", "Pumpkin", VEG),
     (r"asparagus", "asparagus", "Asparagus", VEG),
+    (r"lemon ?grass", "lemongrass", "Lemongrass", VEG),
+    (r"lime lea", "lime-leaves", "Kaffir lime leaves", VEG),
     (r"lemon", "lemon", "Lemons", VEG),
     (r"orange", "orange", "Oranges", VEG),
     (r"\blimes?\b", "lime", "Limes", VEG),
@@ -290,7 +323,9 @@ CANON = [
     (r"parsley", "parsley", "Fresh parsley", VEG),
     (r"\bmint\b", "mint", "Fresh mint", VEG),
     (r"basil", "basil", "Fresh basil", VEG),
-    (r"chilli|chili", "chilli", "Fresh chilli", VEG),
+    (r"\bdill\b", "dill", "Fresh dill", VEG),
+    (r"\bchives\b", "chives", "Fresh chives", VEG),
+    (r"chilli|chili|jalape", "chilli", "Fresh chilli", VEG),
 ]
 CANON_RE = [(re.compile(p, re.I), k, n, a) for p, k, n, a in CANON]
 
@@ -321,7 +356,8 @@ UNIT_RE = re.compile(r"^(" + "|".join(sorted(map(re.escape, UNITS), key=len, rev
 
 def parse(raw):
     text = re.sub(r"\*\*", "", raw).strip()
-    optional = bool(re.search(r"optional|to serve|to garnish|for serving|to top|to decorate", text, re.I))
+    optional = bool(re.search(r"\boptional\b", text, re.I))
+    extra = bool(re.search(r"to serve|garnish|for serving|to top|for topping|to decorate", text, re.I))
     if SKIP.search(text):
         return None
 
@@ -340,6 +376,11 @@ def parse(raw):
     text = re.sub(r"^(a )?(pinch|squeeze|splash|dash|drizzle|handful|few drops|little|sprinkle) of\s+", "", text, flags=re.I)
 
     qty, unit = None, ""
+    # "⅓ cup + 2 tbsp white vinegar" -> 7⅓ tbsp
+    m = re.match(rf"^({NUM})\s*(cups?|tbsp|tsp)\s*\+\s*({NUM})\s*(cups?|tbsp|tsp)\s+", text)
+    if m:
+        tsp = sum(num(m.group(i)) * {"cup": 48, "tbsp": 3, "tsp": 1}[m.group(i + 1).rstrip("s")] for i in (1, 3))
+        text = f"{round(tsp / 3, 2)} tbsp {text[m.end():]}"
     # "2 × 400 g cans lentils" -> 2 cans
     m = re.match(rf"^({NUM})\s*[×x]\s*\d+\s*(?:g|ml)\s*(cans?|tins?)?\s*", text)
     if m:
@@ -383,6 +424,10 @@ def parse(raw):
             disp = name.strip().capitalize() or text.strip().capitalize()
             aisle = None
 
+    # "2 cans (400 g) tomatoes" are canned, not fresh.
+    if key == "tomato" and unit == "can":
+        key, disp, aisle = "canned-tomatoes", "Canned tomatoes", CANS
+
     if key == "garlic" and unit in ("", "clove") and qty:
         unit = "clove"
     if key == "corn" and unit == "g" and qty and re.search(r"\bcans?\b|\btins?\b|tinned|canned", full):
@@ -403,6 +448,8 @@ def parse(raw):
         tsp = qty * {"tsp": 1, "tbsp": 3, "cup": 48}[unit]
         qty, unit = max(0.5, -(-tsp // 3) / 2), ""
 
+    # "½ cup rice, to serve" is still part of the meal; "coriander, to serve" is an extra.
+    optional = optional or (extra and qty is None)
     return {"key": key, "name": disp, "aisle": aisle, "qty": qty, "unit": unit, "optional": optional}
 
 

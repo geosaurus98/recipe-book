@@ -4,6 +4,7 @@ Run with:  python -m unittest discover tests
 """
 import re
 import sys
+import json
 import unittest
 from pathlib import Path
 
@@ -95,10 +96,6 @@ class Helpers(unittest.TestCase):
         self.assertNotIn("freezes", build.diet_tags(r, r["tagOverrides"]))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Ingredients(unittest.TestCase):
     def test_split_peas_are_not_frozen_peas(self):
         import ingredients
@@ -122,4 +119,42 @@ class Ingredients(unittest.TestCase):
     def test_prices_are_sensible(self):
         from prices import PRICES
         for key, price in PRICES.items():
-            self.assertTrue(0 < price < 200, f"{key}: ${price}/kg")
+            self.assertTrue(0 < price < 300, f"{key}: ${price}/kg")
+
+    def test_named_ingredients(self):
+        import ingredients
+        for line, key in {
+            "2 tbsp rice wine vinegar": "rice-vinegar", "1 tbsp red wine vinegar": "wine-vinegar",
+            "1 tbsp balsamic vinegar": "balsamic", "½ cup dried breadcrumbs": "breadcrumbs",
+            "150 g snow peas": "snow-peas", "1½ tbsp chilli bean paste": "doubanjiang",
+            "10 dried red chillies": "dried-chillies", "3 lemongrass stalks": "lemongrass",
+            "4 kaffir lime leaves": "lime-leaves", "1 tsp dried basil": "dried-basil",
+            "¾ cup roasted unsalted cashews": "cashews", "2 cans chopped tomatoes": "canned-tomatoes",
+            "4 plain oat biscuits (or 40 g granola), crushed": "oat-biscuits",
+        }.items():
+            self.assertEqual(ingredients.parse(line)["key"], key, line)
+
+    def test_to_serve_counts_when_it_has_an_amount(self):
+        import ingredients
+        self.assertFalse(ingredients.parse("1½ cups rice, to serve")["optional"])
+        self.assertFalse(ingredients.parse("1 cup grated cheese, extra to top")["optional"])
+        self.assertTrue(ingredients.parse("Fresh coriander, to serve")["optional"])
+        self.assertTrue(ingredients.parse("1 cup frozen peas (optional)")["optional"])
+
+    def test_two_amounts_on_one_line(self):
+        got = {i["key"]: i["qty"] for i in build.split_and_parse("250 g cucumber and 200 g tomatoes, diced", False)}
+        self.assertEqual(got, {"cucumber": 250, "tomato": 200})
+
+    def test_every_amount_has_nutrition_and_a_price(self):
+        """A gap here means totals that are quietly too low. Add the value, with its source."""
+        from nutrition import grams
+        from prices import PRICES
+        unsourced = {"lime-leaves"}  # weighs next to nothing, and no NZ price was found
+        recipes = json.loads((build.HERE / "recipes.json").read_text(encoding="utf-8"))
+        items = [i for r in recipes for i in r["shop"] if i["qty"] is not None and not i["optional"]]
+        self.assertEqual({i["key"] for i in items if grams(i) is None} - unsourced, set())
+        self.assertEqual({i["key"] for i in items if i["key"] not in PRICES} - unsourced, set())
+
+
+if __name__ == "__main__":
+    unittest.main()

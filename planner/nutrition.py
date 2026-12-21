@@ -7,7 +7,10 @@ unit weighs. The totals are divided by the recipe's servings.
 
 These are estimates for comparing recipes, not lab values: they land within
 about 10-15% for most dishes. Items with no amount ("salt, to taste") and
-optional serving extras are left out.
+optional serving extras are left out; rice or pasta "to serve" is counted.
+
+Newer entries name their source beside them: a USDA Standard Reference food
+number (searchable at https://fdc.nal.usda.gov) or the brand's own label.
 """
 import re
 
@@ -112,7 +115,7 @@ NUTR = {
     "buns": n(270, 9, 49, 4, each=70),
     "bread": n(250, 9, 45, 3, each=35, slice=35, cup=110),
     "crackers": n(440, 9, 70, 13, each=5),
-    "pita": n(275, 9, 55, 1.2, each=60),
+    "pita": n(275, 9, 55, 1.2, each=78),  # Danny's Original pita, 78 g each
     "rice-paper": n(340, 1, 83, 0.3, each=9),
     "rice-cakes": n(390, 8, 80, 3, each=9),
     "pastry": n(400, 6, 36, 25, sheet=160),
@@ -221,6 +224,31 @@ NUTR = {
     "mango": n(60, 0.8, 15, 0.4, each=200, cup=165),
     "kiwifruit": n(61, 1.1, 15, 0.5, each=75),
     "berries": BERRY, "strawberries": BERRY,
+    # Added from USDA SR (food number in brackets); weights are USDA's unless noted.
+    "snow-peas": n(42, 2.8, 7.6, 0.2, cup=63),  # 11300, whole pods
+    "dill": n(43, 3.5, 7, 1.1, tsp=0.5, tbsp=1),  # 2045
+    "chives": n(30, 3.3, 4.4, 0.7, tsp=1, tbsp=3),  # 11156
+    "lemongrass": n(99, 1.8, 25, 0.5, tbsp=5, each=10, stalk=10),  # 11972; stalk weight is an estimate
+    "lime-leaves": ZERO,  # flavour only
+    "oat-biscuits": n(450, 6.2, 68.7, 18.1, each=10),  # 18178; the recipe swaps 4 for 40 g
+    "breadcrumbs": n(395, 13.4, 72, 5.3, tbsp=7, cup=108),  # 18079, dry
+    "baguette": n(289, 11.8, 56.4, 1.8, each=96),  # 18029, a 6-inch length
+    "bread-loaf": n(289, 11.8, 56.4, 1.8, each=450),  # 18029; loaf.co.nz lists 450 g
+    "naan": n(291, 9.6, 50.4, 5.7, each=90),  # 28307
+    "creamed-corn": n(72, 1.7, 18.1, 0.4, can=410, cup=256),  # 11174; NZ can is 410 g
+    "refried-beans": n(91, 5.4, 15.3, 1.2, can=435, cup=238),  # 16103; NZ can is 435 g
+    "cashews": n(574, 15.3, 32.7, 46.4, tbsp=9, cup=137),  # 12085, dry roasted
+    "tamarind": n(239, 2.8, 62.5, 0.6),  # 9322, pulp
+    "dried-chillies": n(324, 10.6, 69.9, 5.8, each=0.5, cup=37),  # 11962
+    "wine-vinegar": n(19, 0, 0.3, 0),  # 2068
+    "balsamic": n(88, 0.5, 17, 0, tsp=5, tbsp=16),  # 2069
+    "black-vinegar": n(88, 0.5, 17, 0, tsp=5, tbsp=16),  # not in USDA: balsamic, the usual swap
+    # Added from the maker's label
+    "peri-peri-sauce": n(49, 0.6, 1.4, 4.2),  # Nando's Medium
+    "laksa-paste": n(108, 3.3, 12.3, 4.8),  # Ayam Malaysian Laksa
+    "gochujang": n(233, 5, 42.2, 2.2),  # Sempio
+    "chipotle": n(100, 1, 13, 5, each=15),  # La Morena: 2 peppers with sauce = 30 g
+    "guinness": n(35, 0.3, 3, 0),  # Guinness Draught, per 100 ml
     "frozen-peas": n(80, 5.4, 14, 0.4, cup=140),
     "frozen-mixed-veg": n(60, 3, 11, 0.5, cup=135),
     "frozen-stir-fry": n(35, 2, 6, 0.3, cup=100, each=500),
@@ -232,8 +260,11 @@ NUTR = {
 for _k in ("smoked-paprika paprika cumin ground-coriander curry-powder garam-masala turmeric "
            "cinnamon mixed-spice ground-ginger oregano thyme sage mixed-herbs rosemary "
            "fennel-seeds nutmeg chilli-flakes chilli-powder cayenne bay-leaves garlic-powder "
-           "onion-powder mustard-powder allspice sichuan-pepper").split():
+           "onion-powder mustard-powder allspice sichuan-pepper "
+           "five-spice ras-el-hanout caraway-seeds star-anise cardamom cloves "
+           "peri-peri-seasoning dried-basil dried-parsley").split():
     NUTR[_k] = SPICE
+NUTR["galangal"] = NUTR["ginger"]  # not in USDA: same family, used the same way
 
 
 def grams(item):
