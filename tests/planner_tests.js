@@ -118,6 +118,35 @@ async function sharedTests() {
     eq("a filled meal missing from the week comes back", run(`sanitize({ slots: { mabc1: "Oven-Not_Yet" } }).slots.mabc1`), "Oven-Not_Yet");
   });
 
+  test("the week tab", () => {
+    S(() => { state = sanitize({ example: false, slots: Object.fromEntries(__t.k.slice(0, 2).map((k, i) => [k, visibleRecipes().filter(r => SLOTS[i].chapters.includes(methodOf(r)))[i].id])), days: {} }); ui.tab = "week"; openBits.clear(); render(); });
+    const title = i => S(new Function(`return BY_ID[state.slots[__t.k[${i}]]].title`));
+    const cards = () => [...document.querySelectorAll(".slot h3")].map(h => h.textContent.trim());
+    const night = (i, v) => { const sel = $(`.slot .day-select[data-id="${S(new Function(`return state.slots[__t.k[${i}]]`))}"]`); sel.value = v; sel.dispatchEvent(new Event("change", { bubbles: true })); };
+    night(0, "4"); night(1, "1");
+    eq("nights set on the cards, in night order", cards(), [title(1), title(0)]);
+    check("start time on the card", /Start \d+:\d\d [ap]m/.test($(".slot .meta").textContent));
+    check("nothing about nights once they're all set", !$('[data-act="fill-days"]'));
+    check("empty sections stay out of the way", !document.querySelector('[aria-label="Leftovers"]') && !$('[data-keep="history"]') && !document.querySelector('[data-keep="days"]').open);
+    const change = () => $(`[data-act="slot-more"]`), row = () => document.getElementById(change().dataset.key);
+    check("Swap and Remove are tucked away", row().hidden);
+    click(change());
+    check("until Change is tapped", !row().hidden && change().getAttribute("aria-expanded") === "true");
+    run("render()");
+    check("and stay open on a redraw", !row().hidden);
+    run(`openBits.add("week-menu"); render()`);
+    check("menu open", $('[data-keep="week-menu"]').open);
+    click($("#app-title"));
+    check("tapping elsewhere closes it", !$('[data-keep="week-menu"]').open && !run(`openBits.has("week-menu")`));
+    S(() => commit(s => { for (const id of Object.values(s.slots)) if (id) s.cooked[id] = true; }));
+    check("all cooked: next week is the main button", $(".week-head .btn.primary").dataset.act === "new-week");
+    const n = run("SLOTS.length");
+    click($('[data-act="meals-minus"]'));
+    eq("one fewer takes the empty meal, not a planned one", [run("SLOTS.length"), run("plannedIds().length")], [n - 1, 2]);
+    eq("header menu has everything", [...document.querySelectorAll("#app-menu .menu-row")].length, 5);
+    run("openBits.clear()");
+  });
+
   test("ticks remember the amount", () => {
     const [a, b, key] = S(() => {
       const w = visibleRecipes().filter(r => r.shop.filter(i => i.aisle === "Meat & fish").length === 1);
@@ -699,7 +728,7 @@ async function main() {
     const id = run("state.slots.slow");
     run(`commit(s => { s.log[${JSON.stringify(id)}] = [todayISO()]; s.rating[${JSON.stringify(id)}] = 5; s.waste = [{ date: todayISO(), id: ${JSON.stringify(id)}, n: 2 }]; })`);
     click(document.querySelector('[data-tab="week"]'));
-    const sum = $(".summary");
+    const sum = $('[data-keep="summary"]');
     check("weekly summary shown", !!sum && sum.querySelectorAll(".tile").length === 6);
     check("best new recipe", sum.textContent.includes(run(`BY_ID[${JSON.stringify(id)}].title`)));
     check("thrown out counted", /Leftovers thrown out\s*2/.test(sum.textContent.replace(/\s+/g, " ")), sum.textContent);
@@ -722,7 +751,7 @@ async function main() {
     click($('[data-act="meals-plus"]')); click($('[data-act="meals-plus"]'));
     eq("five meals", run("SLOTS.length"), 5);
     eq("new meals are Any", run("SLOTS.slice(3).map(s => s.type)"), ["any", "any"]);
-    const sel = document.querySelectorAll('[data-act="slot-type"]')[3];
+    const sel = $(`[data-act="slot-type"][data-slot="${run("SLOTS[3].key")}"]`);
     sel.value = "slow"; sel.dispatchEvent(new Event("change", { bubbles: true }));
     eq("meal 4 is now slow cooker", run("SLOTS[3].type"), "slow");
     click($('[data-act="shuffle-all"]'));
@@ -732,12 +761,13 @@ async function main() {
     check("no repeats", new Set(ids).size === 5);
     check("plan my week fills all five", run("planWeek({ budget: 400, protein: 20, share: false }).rs.length") === 5);
     check("kept after reload", run("sanitize(clone(state)).meals.length") === 5);
-    const q = document.querySelectorAll('[data-act="slot-type"]')[2];
+    const q = $(`[data-act="slot-type"][data-slot="${run("SLOTS[2].key")}"]`);
     q.value = "slow"; q.dispatchEvent(new Event("change", { bubbles: true }));
     check("a recipe that no longer fits is cleared", run("state.slots[SLOTS[2].key]") === null);
     click($('[data-act="meals-minus"]')); click($('[data-act="meals-minus"]'));
     eq("back to three", run("SLOTS.length"), 3);
-    const q2 = document.querySelectorAll('[data-act="slot-type"]')[2];
+    run("commit(s => { s.meals = clone(DEFAULT_MEALS); })");  // the emptied one went first
+    const q2 = $(`[data-act="slot-type"][data-slot="${run("SLOTS[2].key")}"]`);
     q2.value = "quick"; q2.dispatchEvent(new Event("change", { bubbles: true }));
     eq("types restored", run("SLOTS.map(s => s.type)"), ["slow", "pressure", "quick"]);
   });

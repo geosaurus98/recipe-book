@@ -74,8 +74,25 @@ header.top {
 .brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin-right: auto; min-width: 0; }
 .brand h1 { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; letter-spacing: -0.01em; }
 .sync { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
-.books { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
-.books a { color: var(--ink); font-weight: 600; }
+.menu { position: relative; }
+.menu > summary { list-style: none; cursor: pointer; min-height: 40px; display: flex; align-items: center; gap: 6px; }
+.menu > summary::-webkit-details-marker { display: none; }
+.menu > summary::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+.menu-pop { position: absolute; right: 0; top: calc(100% + 6px); z-index: 6; width: max-content; min-width: 230px; max-width: calc(100vw - 32px); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow), 0 12px 32px rgb(0 0 0 / 18%); padding: 6px; display: grid; }
+.menu-row { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 12px; border: 0; border-radius: 9px; background: none; color: var(--ink); font-size: 0.95rem; font-weight: 600; text-align: left; text-decoration: none; }
+.menu-row[hidden] { display: none; }
+.menu-row:hover { background: var(--sunk); }
+.menu-row select { font: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); margin-left: auto; }
+.menu-row input { width: 18px; height: 18px; margin: 0; }
+.menu-note { margin: 6px 0 0; padding: 8px 12px 0; border-top: 1px solid var(--line); font-size: 0.8rem; color: var(--muted); }
+.fold { border-top: 1px solid var(--line); }
+.fold > summary { cursor: pointer; font-weight: 600; min-height: 48px; display: flex; align-items: center; gap: 8px; list-style: none; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after { content: ""; margin-left: auto; margin-right: 6px; width: 7px; height: 7px; flex: none; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.fold[open] > summary::after { transform: rotate(225deg); }
+.fold > summary small { font-weight: 500; color: var(--muted); font-size: 0.82rem; }
+.fold-body { padding: 4px 0 16px; display: grid; gap: 12px; }
+.fold-body > p { margin: 0; color: var(--muted); font-size: 0.88rem; }
 .tabs { display: flex; background: var(--sunk); border-radius: 999px; padding: 3px; gap: 2px; }
 .tabs button { border: 0; background: transparent; padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; color: var(--muted); }
 .tabs button[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
@@ -106,10 +123,12 @@ main.wrap { padding-block: 20px 48px; display: grid; gap: 28px; }
 .chip::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--m, var(--muted)); }
 
 /* Week trio */
+.week-head { align-items: center; margin-bottom: 4px; }
+.trio { margin-top: 14px; }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .slot-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .slot-type { font: inherit; font-size: 0.8rem; font-weight: 600; padding: 3px 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
-.meal-count { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 0.9rem; color: var(--muted); }
+.meal-count { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 0.9rem; color: var(--muted); }
 .meal-count strong { font-family: var(--font-mono); color: var(--ink); min-width: 1.2em; text-align: center; }
 @media (max-width: 820px) { .trio { grid-template-columns: 1fr; } }
 .slot { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 10px; align-content: start; box-shadow: var(--shadow); position: relative; overflow: hidden; }
@@ -148,7 +167,6 @@ main.wrap { padding-block: 20px 48px; display: grid; gap: 28px; }
 .fav[aria-pressed="true"] { color: var(--star); border-color: var(--star); }
 .fav-mark { color: var(--star); }
 .history-line { font-size: 0.8rem; color: var(--muted); margin: 8px 0 0; }
-.share-btn { margin-left: 2px; }
 .profile { font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
 .profile select { font: inherit; font-weight: 600; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 2px 4px; margin-left: 2px; }
 .share-sheet p { color: var(--muted); font-size: 0.92rem; margin: 0 0 12px; }
@@ -210,15 +228,22 @@ main.wrap { padding-block: 20px 48px; display: grid; gap: 28px; }
 .day-meal .title { font-weight: 600; min-width: 0; }
 .day-meal .title button { all: unset; cursor: pointer; }
 .day-select { font: inherit; font-size: 0.8rem; padding: 3px 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
-.unscheduled { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 10px 14px; border-radius: 12px; background: var(--sunk); font-size: 0.88rem; }
-.unscheduled span { font-weight: 600; }
 .dinner-at input { font: inherit; font-size: 0.85rem; padding: 3px 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
 .week-nutrition { margin: 4px 0 0; font-size: 0.9rem; color: var(--muted); }
 .week-nutrition strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+.slot .btn, .meal-count .btn, .extras .btn, .leftovers .btn { min-height: 40px; min-width: 40px; }
+.slot .slot-type, .day-select { min-height: 40px; }
+.week-nutrition .btn { min-height: 40px; }
+.slot h3 button, .extra-row .title button { padding-block: 9px; margin-block: -9px; }
+.tabs button { min-height: 40px; }
+.slot-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.slot .more { padding-top: 10px; border-top: 1px solid var(--line); }
+.slot .row[hidden] { display: none; }
 .slot .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .slot.empty { border-style: dashed; box-shadow: none; background: transparent; }
 .slot.empty .placeholder { color: var(--muted); font-size: 0.92rem; }
-.cooked-toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.cooked-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding-right: 12px; font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+.cooked-toggle input { width: 20px; height: 20px; margin: 0; }
 .slot.is-cooked h3 { text-decoration: line-through; text-decoration-color: var(--muted); color: var(--muted); }
 
 .extras { display: grid; gap: 8px; }
@@ -296,6 +321,9 @@ main.wrap { padding-block: 20px 48px; display: grid; gap: 28px; }
   .day { grid-template-columns: 1fr; gap: 6px; }
   .day-name small { display: inline; margin-left: 6px; }
   .brand h1 { font-size: 1.25rem; }
+  .brand { flex: 1; }
+  .top .wrap { gap: 8px 12px; padding-block: 10px; }
+  .extra-row { flex-wrap: wrap; }
   .sync { white-space: normal; }
   .tabs { width: 100%; }
   .tabs button { flex: 1; padding-inline: 6px; }
@@ -416,8 +444,6 @@ main.wrap { padding-block: 20px 48px; display: grid; gap: 28px; }
 .swaps { background: var(--sunk); border-radius: 12px; padding: 10px 14px; margin: 0 0 16px; font-size: 0.88rem; }
 .swaps summary { cursor: pointer; font-weight: 600; }
 .swaps ul { margin: 8px 0 0; padding-left: 1.1em; display: grid; gap: 4px; }
-.summary { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; box-shadow: var(--shadow); }
-.summary summary { cursor: pointer; font-weight: 600; }
 .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
 @media (max-width: 640px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .tile { background: var(--sunk); border-radius: 12px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
@@ -437,12 +463,21 @@ main.wrap { padding-block: 20px 48px; display: grid; gap: 28px; }
   .label .small { font-size: 8pt; color: #333; }
 }
 @media (max-width: 560px) { .tabs { width: 100%; } .tabs button { flex: 1; padding: 6px 4px; font-size: 0.84rem; white-space: nowrap; } }
+@media (max-width: 359px) { .tabs button { padding-inline: 2px; font-size: 0.76rem; } .tabs .count { margin-left: 2px; } }
 </style>
 
 <header class="top">
   <div class="wrap">
-    <div class="brand"><h1 id="app-title">George's Meal Planner</h1><label class="profile">Planning for <select id="profile" data-act="profile" aria-label="Who is planning"><option value="george">George</option><option value="gp">GP</option></select></label><button class="btn small ghost" data-act="profile-open">Profile</button><span class="sync" id="sync">Loading…</span><button class="btn small ghost share-btn" id="share-btn" data-act="share" hidden>Share</button></div>
-    <nav class="books" aria-label="Recipe books">PDF: <a href="books/main.pdf">Recipe Book</a> · <a href="books/palmer.pdf">GP's Book</a></nav>
+    <div class="brand"><h1 id="app-title">George's Meal Planner</h1><span class="sync" id="sync">Loading…</span></div>
+    <details class="menu" id="app-menu"><summary class="btn">Menu</summary>
+      <div class="menu-pop">
+        <label class="menu-row">Planning for <select id="profile" data-act="profile" aria-label="Who is planning"><option value="george">George</option><option value="gp">GP</option></select></label>
+        <button class="menu-row" data-act="profile-open">Profile</button>
+        <button class="menu-row" id="share-btn" data-act="share" hidden>Share the planner</button>
+        <a class="menu-row" href="books/main.pdf">Recipe Book (PDF)</a>
+        <a class="menu-row" href="books/palmer.pdf">GP's Book (PDF)</a>
+      </div>
+    </details>
     <nav class="tabs" role="tablist" aria-label="Sections">
       <button role="tab" id="tab-week" aria-selected="true" data-tab="week">This week</button>
       <button role="tab" id="tab-recipes" aria-selected="false" data-tab="recipes">Recipes</button>
@@ -1182,18 +1217,20 @@ function macroBlock(r) {
   return `<dl class="macros">${cell("Calories", n.kcal)}${cell("Protein", `${n.protein} g`)}${cell("Carbs", `${n.carbs} g`)}${cell("Fat", `${n.fat} g`)}</dl>
     <p class="macros-note">Per ${n.per}, estimated from the ingredients.</p>`;
 }
-function weekNutrition() {
-  const meals = plannedIds().map(id => BY_ID[id]).filter(r => r && r.nutrition && r.nutrition.per === "serving");
-  if (!meals.length) return "";
-  let servings = 0, kcal = 0, protein = 0;
-  for (const r of meals) {
+// "22 serves · 590 kcal and 45 g protein each · about $90"
+function weekLine() {
+  const planned = plannedIds().map(id => BY_ID[id]), out = [];
+  let servings = 0, kcal = 0, protein = 0, cost = 0;
+  for (const r of planned) {
+    const c = recipeCost(r);
+    if (c) cost += c.total * scaleOf(r.id);
+    if (!r.nutrition || r.nutrition.per !== "serving") continue;
     const n = r.nutrition.count * scaleOf(r.id);
-    servings += n;
-    kcal += r.nutrition.kcal * n;
-    protein += r.nutrition.protein * n;
+    servings += n; kcal += r.nutrition.kcal * n; protein += r.nutrition.protein * n;
   }
-  const s = Math.round(servings);
-  return `<p class="week-nutrition">This week: <strong>${s}</strong> servings, averaging <strong>${Math.round(kcal / servings / 10) * 10} kcal</strong> and <strong>${Math.round(protein / servings)} g protein</strong> each (<strong>${Math.round(protein).toLocaleString()} g</strong> protein in total).</p>`;
+  if (servings) out.push(`<strong>${Math.round(servings)}</strong> serves`, `<strong>${Math.round(kcal / servings / 10) * 10} kcal</strong> and <strong>${Math.round(protein / servings)} g</strong> protein each`);
+  if (cost) out.push(`about <strong>${money(cost)}</strong>`);
+  return out.length ? `<p class="week-nutrition">${out.join(" · ")}</p>` : "";
 }
 
 // ─── Favourites, ratings and cooking history ───────────────────────────────
@@ -1515,14 +1552,22 @@ function todayBox() {
     ${tasks.length ? taskList(tasks) : `<p class="empty-note">Nothing to start ahead of time.</p>`}
   </section>`;
 }
+// Sections and menus that open and close. Which ones are open is kept in
+// openBits, so a redraw (yours, or a change from another phone) leaves them be.
+const openBits = new Set();
+function fold(key, title, note, body) {
+  return `<details class="fold" data-keep="${key}" ${openBits.has(key) ? "open" : ""}><summary>${title}${note ? ` <small>${note}</small>` : ""}</summary><div class="fold-body">${body}</div></details>`;
+}
+function closeMenus(except) {
+  for (const m of document.querySelectorAll(".menu[open]")) if (m !== except) { m.open = false; openBits.delete(m.dataset.keep); }
+}
 function renderDays() {
   const ids = plannedIds();
   if (!ids.length) return "";
   const tasks = dayTasks();
   const today = dayIndexToday();
-  const loose = ids.filter(id => state.days[id] == null && slotFor(BY_ID[id]));
   const meal = id => `<div class="day-meal" data-m="${BY_ID[id].chapter}"><span class="chip">${esc(CHAPTER_LABEL[BY_ID[id].chapter])}</span>
-      <span class="title"><button data-act="open" data-id="${id}">${esc(BY_ID[id].title)}</button></span>${daySelect(id)}</div>`;
+      <span class="title"><button data-act="open" data-id="${id}">${esc(BY_ID[id].title)}</button></span></div>`;
   const rows = [];
   if (tasks[-1]) rows.push(`<li class="day"><div class="day-name">Sunday<small>${esc(shortDate(weekDate(-1)))}</small></div><div class="day-body">${taskList(tasks[-1])}</div></li>`);
   DAY_NAMES.forEach((name, i) => {
@@ -1533,18 +1578,11 @@ function renderDays() {
       <div class="day-body">${meals.map(meal).join("")}${t.length ? taskList(t) : ""}${!meals.length && !t.length ? `<span class="empty-note">Leftovers or a night off</span>` : ""}</div>
     </li>`);
   });
-  return `<section class="days-section" aria-label="Day by day">
-    <div class="section-head">
-      <div><h2>Day by day</h2><p>Pick a night for each meal and you'll see when to start it and what to do the night before.</p></div>
-      <div class="actions">
-        <label class="toggle dinner-at">Dinner at <input type="time" id="dinner" data-act="dinner" value="${esc(state.dinner)}"></label>
-        ${loose.length ? `<button class="btn" data-act="fill-days">Spread over the week</button>` : ""}
-        ${scheduledIds().length ? `<button class="btn" data-act="calendar">Add to calendar</button>` : ""}
-      </div>
-    </div>
-    ${loose.length ? `<div class="unscheduled"><span>No night yet:</span>${loose.map(id => `<label>${esc(BY_ID[id].title)} ${daySelect(id)}</label>`).join("")}</div>` : ""}
-    <ol class="day-list">${rows.join("")}</ol>
-  </section>`;
+  const body = scheduledIds().length ? `<ol class="day-list">${rows.join("")}</ol>` : `<p>Pick a night on a meal above and its start time and reminders show here.</p>`;
+  return fold("days", "Day by day", "start times and reminders", `<div class="actions">
+      <label class="toggle dinner-at">Dinner at <input type="time" id="dinner" data-act="dinner" value="${esc(state.dinner)}"></label>
+      ${scheduledIds().length ? `<button class="btn" data-act="calendar">Add to calendar</button>` : ""}
+    </div>${body}`);
 }
 
 // Calendar file: one event per reminder, each with an alert at the time.
@@ -1680,6 +1718,7 @@ function cookedPortions(id) {
 }
 function renderLeftovers() {
   const list = leftoverList();
+  if (!list.length) return "";
   const rows = list.map(l => {
     const r = BY_ID[l.id], late = daysSince(l.by) > 0;
     return `<li class="leftover${late ? " late" : ""}" data-m="${r.chapter}">
@@ -1700,11 +1739,10 @@ function renderLeftovers() {
   const fridge = list.filter(l => l.where === "fridge").reduce((s, l) => s + l.n, 0);
   return `<section aria-label="Leftovers">
     <div class="section-head">
-      <div><h2>Leftovers</h2><p>${list.length ? `${fridge ? `${fridge} ${fridge === 1 ? "portion" : "portions"} in the fridge. Eat these before cooking something new.` : "Nothing in the fridge."}` : "Ticking Cooked adds the spare portions here."} Fridge portions keep ${KEEPS.fridge} days, frozen ones about 3 months.</p></div>
-      <label class="toggle eaters">Eating each meal
-        <select data-act="eaters">${[1, 2, 3, 4, 5, 6].map(n => `<option value="${n}" ${state.eaters === n ? "selected" : ""}>${n} ${n === 1 ? "person" : "people"}</option>`).join("")}</select></label>
+      <div><h2>Leftovers</h2><p>${fridge ? `${fridge} ${fridge === 1 ? "portion" : "portions"} in the fridge. Eat these before cooking something new.` : "Nothing in the fridge."}</p></div>
+      <button class="btn small ghost" data-act="labels-leftovers">Print labels</button>
     </div>
-    ${rows ? `<ul class="leftovers">${rows}</ul><div class="row"><button class="btn small" data-act="labels-leftovers">Print labels</button></div>` : ""}
+    <ul class="leftovers">${rows}</ul>
   </section>`;
 }
 
@@ -2377,17 +2415,14 @@ function weekSummary() {
     .sort((a, b) => state.rating[b[0]] - state.rating[a[0]]);
   const tile = (label, value, note = "") => `<div class="tile"><span>${label}</span><strong>${value}</strong>${note ? `<small>${note}</small>` : ""}</div>`;
   if (!cooked.length && !days.length && !binned) return "";
-  return `<details class="summary"${[0, 1].includes(new Date().getDay()) ? " open" : ""}>
-    <summary>Your last 7 days</summary>
-    <div class="tiles">
+  return fold("summary", "Your last 7 days", `${cooked.length} cooked${spent ? `, ${money(spent)}` : ""}`, `<div class="tiles">
       ${tile("Meals cooked", cooked.length)}
       ${tile("Spent on them", spent ? money(spent) : "–", "rough prices")}
       ${tile("Protein a day", protein != null ? `${protein} g` : "–", protein != null ? `${days.length} days logged` : "log food to see this")}
       ${tile("Weight", wNow != null && wThen != null ? `${wNow - wThen > 0 ? "+" : ""}${(wNow - wThen).toFixed(1)} kg` : "–", wNow != null ? `trend ${wNow.toFixed(1)} kg` : "")}
       ${tile("Leftovers thrown out", binned ? `${binned}` : "None", binned ? "portions" : "nice work")}
       ${tile("Best new recipe", firsts.length ? esc(BY_ID[firsts[0][0]].title) : "–", firsts.length ? "★".repeat(state.rating[firsts[0][0]]) : "rate new meals to see this")}
-    </div>
-  </details>`;
+    </div>`);
 }
 
 // ─── Recipe ideas ───────────────────────────────────────────────────────────
@@ -3120,53 +3155,54 @@ function render() {
   renderSheet();
 }
 
-function slotHead(s) {
-  if (GP) return `<span class="chip">${s.label}</span>`;
-  const n = SLOTS.indexOf(s) + 1;
-  return `<div class="slot-head"><span class="chip">Meal ${n}</span>
-    <select class="slot-type" data-act="slot-type" data-slot="${s.key}" aria-label="Meal ${n} type">${TYPE_CHOICES.map(t => `<option value="${t}" ${t === s.type ? "selected" : ""}>${MEAL_TYPES[t].label}</option>`).join("")}</select></div>`;
+function typeSelect(s) {
+  return GP ? "" : `<select class="slot-type" data-act="slot-type" data-slot="${s.key}" aria-label="Kind of meal">${TYPE_CHOICES.map(t => `<option value="${t}" ${t === s.type ? "selected" : ""}>${MEAL_TYPES[t].label}</option>`).join("")}</select>`;
+}
+// The week's meals in the order they'll be eaten: by night, then those without one.
+function slotsByNight() {
+  const night = s => state.days[state.slots[s.key]] ?? 7;
+  return SLOTS.map((s, i) => [s, i]).sort((a, b) => night(a[0]) - night(b[0]) || a[1] - b[1]).map(x => x[0]);
 }
 function slotCard(s) {
-  const id = state.slots[s.key];
-  if (!id) {
-    return `<article class="slot empty" data-m="${s.m}">
-      ${slotHead(s)}
-      <p class="hint">${s.hint}</p>
-      <p class="placeholder">Nothing picked yet.</p>
-      <div class="row">
-        <button class="btn small primary" data-act="shuffle-slot" data-slot="${s.key}">Pick for me</button>
-        <button class="btn small" data-act="choose" data-slot="${s.key}">Browse</button>
-      </div>
-    </article>`;
-  }
-  const r = BY_ID[id];
+  const id = state.slots[s.key], r = BY_ID[id];
   if (!r) return `<article class="slot empty" data-m="${s.m}">
-      ${slotHead(s)}
-      <p class="placeholder">${MISSING_RECIPE}</p>
-      <div class="row"><button class="btn small ghost" data-act="clear-slot" data-slot="${s.key}">Remove</button></div>
+      <div class="slot-head"><span class="chip">${esc(GP ? s.label : `Meal ${SLOTS.indexOf(s) + 1}`)}</span>${typeSelect(s)}</div>
+      <p class="placeholder">${id ? MISSING_RECIPE : "Nothing picked yet."}</p>
+      <div class="row">${id ? `<button class="btn small ghost" data-act="clear-slot" data-slot="${s.key}">Remove</button>`
+        : `<button class="btn small primary" data-act="shuffle-slot" data-slot="${s.key}">Pick for me</button>
+        <button class="btn small" data-act="choose" data-slot="${s.key}">Browse</button>`}</div>
     </article>`;
-  const cooked = !!state.cooked[id];
-  return `<article class="slot${cooked ? " is-cooked" : ""}" data-m="${s.m}">
-    ${slotHead(s)}
+  const cooked = !!state.cooked[id], day = state.days[id], at = day != null && !cooked ? startAt(r) : null;
+  const key = "slot-" + s.key, more = openBits.has(key), m = methodOf(r);
+  return `<article class="slot${cooked ? " is-cooked" : ""}" data-m="${m}">
+    <div class="slot-head">${daySelect(id)}<span class="chip">${esc(CHAPTER_LABEL[m])}</span></div>
     <h3><button data-act="open" data-id="${id}">${state.fav[id] ? `<span class="fav-mark" aria-label="Favourite">★</span> ` : ""}${esc(r.title)}</button></h3>
-    <div class="meta">${state.days[id] != null ? `<span class="times">${DAY_NAMES[state.days[id]]}</span>` : ""}${scaleOf(id) !== 1 ? `<span class="times">${SCALE_LABEL[scaleOf(id)]}</span>` : ""}<span>Serves ${esc(scaledServingsText(r))}</span><span>${esc(r.time === "–" ? "Time not set" : r.time)}</span>${macroSpans(r)}</div>
-    <div class="row">
-      <button class="btn small" data-act="shuffle-slot" data-slot="${s.key}" title="Swap for another random recipe">Swap</button>
-      <button class="btn small" data-act="choose" data-slot="${s.key}">Browse</button>
-      <button class="btn small ghost" data-act="clear-slot" data-slot="${s.key}">Remove</button>
+    <div class="meta">${at != null && at >= 0 ? `<span class="times">Start ${fmtTime(at)}</span>` : `<span>${esc(r.time === "–" ? "Time not set" : r.time)}</span>`}${scaleOf(id) !== 1 ? `<span class="times">${SCALE_LABEL[scaleOf(id)]}</span>` : ""}<span>Serves ${esc(scaledServingsText(r))}</span>${macroSpans(r)}</div>
+    <div class="slot-foot">
       <label class="cooked-toggle"><input type="checkbox" id="cooked-${s.key}" data-act="cooked" data-id="${id}" ${cooked ? "checked" : ""}> Cooked</label>
+      <button class="btn small" data-act="slot-more" data-key="${key}" aria-expanded="${more}" aria-controls="${key}">Change</button>
+    </div>
+    <div class="row more" id="${key}" ${more ? "" : "hidden"}>
+      <button class="btn small" data-act="shuffle-slot" data-slot="${s.key}">Swap for another</button>
+      <button class="btn small" data-act="choose" data-slot="${s.key}">Browse</button>
+      ${typeSelect(s)}
+      <button class="btn small ghost" data-act="clear-slot" data-slot="${s.key}">Remove</button>
     </div>
     ${cooked ? `<div class="rate-row">${state.rating[id] ? "Your rating" : "How was it?"} ${stars(id, "rate")}</div>` : ""}
   </article>`;
 }
 
 function renderWeek() {
+  const ids = allPlannedIds(), main = SLOTS.map(s => state.slots[s.key]).filter(Boolean);
+  const loose = plannedIds().filter(id => state.days[id] == null && slotFor(BY_ID[id]));
+  // The week's main button follows where you're up to: plan it, then move on.
+  const over = main.length > 0 && (dayIndexToday() >= 5 || main.every(id => state.cooked[id]));
   const extras = state.extras.map(id => {
     const r = BY_ID[id];
     if (!r) return `<div class="extra-row"><span class="title">${MISSING_RECIPE}</span><button class="btn small ghost" data-act="remove-extra" data-id="${esc(id)}">Remove</button></div>`;
     return `<div class="extra-row" data-m="${r.chapter}">
-      <span class="chip">${esc(CHAPTER_LABEL[r.chapter])}</span>
       <span class="title"><button data-act="open" data-id="${id}">${esc(r.title)}</button>${scaleOf(id) !== 1 ? ` <span class="times">${SCALE_LABEL[scaleOf(id)]}</span>` : ""}</span>
+      ${slotFor(r) || state.days[id] != null ? daySelect(id) : ""}
       <button class="btn small ghost" data-act="remove-extra" data-id="${id}">Remove</button>
     </div>`;
   }).join("");
@@ -3175,41 +3211,45 @@ function renderWeek() {
       <button class="btn small" data-act="reuse-week" data-i="${i}">Use this week again</button></li>`).join("");
   return `
   ${todayBox()}
-  ${weekSummary()}
-  <section class="section-head">
-    <div>
+  <section aria-label="This week's meals">
+    <div class="section-head week-head">
       <h2>Week of ${esc(prettyWeek(state.week))}</h2>
-      <p>${GP ? "Easy dinners from the basic recipes: no slow cooker or Instant Pot." : state.example ? "This is an example week. Swap or browse to make it yours." : "Pick how many meals to cook and what kind each one is."}</p>
-      <div class="meal-count" role="group" aria-label="Meals this week">Meals this week
-        <button class="btn small" data-act="meals-minus" aria-label="One fewer meal" ${SLOTS.length <= 1 ? "disabled" : ""}>−</button>
-        <strong>${SLOTS.length}</strong>
-        <button class="btn small" data-act="meals-plus" aria-label="One more meal" ${SLOTS.length >= MAX_MEALS ? "disabled" : ""}>+</button>
+      <div class="actions">
+        ${over ? `<button class="btn primary" data-act="new-week">Start next week</button>` : `<button class="btn${main.length ? "" : " primary"}" data-act="plan-open">Plan my week</button>`}
+        <details class="menu" data-keep="week-menu" ${openBits.has("week-menu") ? "open" : ""}><summary class="btn">More</summary>
+          <div class="menu-pop">
+            ${over ? `<button class="menu-row" data-act="plan-open">Plan my week</button>` : `<button class="menu-row" data-act="new-week">Start next week</button>`}
+            <button class="menu-row" data-act="shuffle-all">Shuffle all meals</button>
+            <button class="menu-row" data-act="prep-open">Prep session</button>
+            <p class="menu-note">Pick for me and Shuffle use</p>
+            <label class="menu-row"><input type="checkbox" id="mince-only" data-act="mince-only" ${ui.minceOnly ? "checked" : ""}> Mince recipes only</label>
+            <label class="menu-row"><input type="checkbox" id="high-protein-week" data-act="high-protein" ${ui.highProtein ? "checked" : ""}> ${proteinGoal()} g+ protein only</label>
+          </div>
+        </details>
       </div>
-      ${weekNutrition()}
-      ${weekCost()}
-      ${prefs().lowCarb ? `<p class="week-nutrition"><strong>Low-carb mode</strong> is on: Pick for me and Shuffle choose low-carb meals (change it in Profile).</p>` : ""}
     </div>
-    <div class="actions">
-      <label class="toggle"><input type="checkbox" id="mince-only" data-act="mince-only" ${ui.minceOnly ? "checked" : ""}> Mince recipes only</label>
-      <label class="toggle"><input type="checkbox" id="high-protein-week" data-act="high-protein" ${ui.highProtein ? "checked" : ""}> ${proteinGoal()} g+ protein</label>
-      <button class="btn" data-act="shuffle-all">Shuffle all</button>
-      <button class="btn" data-act="plan-open">Plan my week</button>
-      <button class="btn" data-act="prep-open">Prep session</button>
-      <button class="btn primary" data-act="new-week">Start next week</button>
+    ${state.example && !GP ? `<p class="week-nutrition">This is an example week. Change any meal to make it yours.</p>` : ""}
+    ${weekLine()}
+    ${prefs().lowCarb ? `<p class="week-nutrition"><strong>Low-carb mode</strong> is on (change it in Profile).</p>` : ""}
+    ${state.lastWeek && !ids.length ? `<p class="today undo-week">Started a new week by mistake? <button class="btn small primary" data-act="undo-week">Bring back the week of ${esc(prettyWeek(state.lastWeek.week))}</button></p>` : ""}
+    ${loose.length ? `<p class="week-nutrition">${loose.length === 1 ? "1 meal has" : `${loose.length} meals have`} no night yet. <button class="btn small" data-act="fill-days">Spread over the week</button></p>` : ""}
+    <div class="trio">${slotsByNight().map(slotCard).join("")}</div>
+    <div class="meal-count" role="group" aria-label="Meals this week">Meals this week
+      <button class="btn small" data-act="meals-minus" aria-label="One fewer meal" ${SLOTS.length <= 1 ? "disabled" : ""}>−</button>
+      <strong>${SLOTS.length}</strong>
+      <button class="btn small" data-act="meals-plus" aria-label="One more meal" ${SLOTS.length >= MAX_MEALS ? "disabled" : ""}>+</button>
     </div>
   </section>
-  ${state.lastWeek && !allPlannedIds().length ? `<p class="today undo-week">Started a new week by mistake? <button class="btn small primary" data-act="undo-week">Bring back the week of ${esc(prettyWeek(state.lastWeek.week))}</button></p>` : ""}
-  <section class="trio" aria-label="This week's meals">${SLOTS.map(slotCard).join("")}</section>
-  ${renderLeftovers()}
   <section class="extras" aria-label="Extras">
-    <div class="section-head">
-      <div><h2>Extras</h2><p>Sides, baking, breakfasts or anything else you want on the shopping list.</p></div>
-      <button class="btn" data-act="goto-recipes">Add from recipes</button>
-    </div>
-    ${extras || `<p class="empty-note">No extras this week.</p>`}
+    ${extras ? `<div class="section-head"><h2>Extras</h2></div>${extras}` : ""}
+    <div><button class="btn" data-act="goto-recipes">Add ${extras ? "another extra" : "a side, breakfast or baking"}</button></div>
   </section>
-  ${renderDays()}
-  ${hist ? `<section><div class="section-head"><div><h2>Recent weeks</h2><p>Shuffle avoids these for four weeks. Tap "Use this week again" to put one back on the plan.</p></div></div><ul class="history">${hist}</ul></section>` : ""}`;
+  ${renderLeftovers()}
+  <div class="folds">
+    ${renderDays()}
+    ${weekSummary()}
+    ${hist ? fold("history", "Recent weeks", "put one back on the plan", `<ul class="history">${hist}</ul>`) : ""}
+  </div>`;
 }
 
 function filteredRecipes() {
@@ -3389,7 +3429,9 @@ function renderSheet() {
 
 // ─── Events ─────────────────────────────────────────────────────────────────
 document.addEventListener("click", e => {
-  const el = e.target.closest("[data-act]");
+  const el = e.target.closest("[data-act]"), menu = e.target.closest(".menu");
+  // Tapping a menu's button, or anywhere else, closes it; its tick boxes don't.
+  closeMenus(menu && !e.target.closest("button, a") ? menu : null);
   if (!el) return;
   const act = el.dataset.act;
   if (act === "close-overlay" && e.target !== el) return;
@@ -3402,6 +3444,7 @@ document.addEventListener("click", e => {
     case "close": case "close-overlay": ui.open = null; ui.share = false; ui.editing = false; ui.edit = null; ui.planning = false; ui.prep = false; ui.draft = null; if (ui.scan) { stopScanner(); ui.scan = null; } renderSheet(); break;
     case "cheap": ui.cheap = !ui.cheap; render(); break;
     case "sort-cheap": ui.sortCheap = !ui.sortCheap; render(); break;
+    case "slot-more": { const k = el.dataset.key; openBits.has(k) ? openBits.delete(k) : openBits.add(k); render(); document.querySelector(`[data-key="${k}"]`)?.focus({ preventScroll: true }); break; }
     case "share": ui.share = true; renderSheet(); break;
     case "have": commit(s => { s.pantry[el.dataset.key] = true; delete s.checked[el.dataset.key]; }); toast("Moved to At home"); break;
     case "need": commit(s => { delete s.pantry[el.dataset.key]; }); toast("Back on the list"); break;
@@ -3475,9 +3518,10 @@ document.addEventListener("click", e => {
       break;
     }
     case "meals-minus": {
-      const last = SLOTS[SLOTS.length - 1], id = last && state.slots[last.key];
+      // An empty meal goes first, then the last one on the page.
+      const last = SLOTS.findLast(s => !state.slots[s.key]) || slotsByNight().at(-1), id = state.slots[last.key];
       commit(s => {
-        s.meals = s.meals.slice(0, -1);
+        s.meals = s.meals.filter(m => m.key !== last.key);
         delete s.slots[last.key];
         if (id) { delete s.days[id]; delete s.cooked[id]; }
       });
@@ -3639,7 +3683,11 @@ document.addEventListener("change", e => {
   if (act === "cook-have" && ui.cook) ui.cook.have[el.dataset.n] = el.checked;
 });
 // <details> toggles don't bubble, so listen while capturing.
-document.addEventListener("toggle", e => { if (e.target.id === "have-picker") ui.pickerOpen = e.target.open; }, true);
+document.addEventListener("toggle", e => { 
+  if (e.target.id === "have-picker") ui.pickerOpen = e.target.open;
+  const key = e.target.isConnected && e.target.dataset.keep;
+  if (key) { if (e.target.open) openBits.add(key); else openBits.delete(key); }
+}, true);
 document.addEventListener("input", e => {
   if (e.target.id === "idea-search") {
     ui.ideaQ = e.target.value;
@@ -3659,6 +3707,7 @@ document.addEventListener("input", e => {
   s.focus(); s.setSelectionRange(pos, pos);
 });
 document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeMenus();
   if (ui.cook) {
     if (e.key === "ArrowRight") cookGo(1);
     else if (e.key === "ArrowLeft") cookGo(-1);
