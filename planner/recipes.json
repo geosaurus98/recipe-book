@@ -232,14 +232,14 @@
     "g": 2.5
    },
    {
-    "key": "basil",
-    "name": "Fresh basil",
-    "aisle": "Fruit & veg",
+    "key": "dried-basil",
+    "name": "Dried basil",
+    "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tsp",
     "optional": false,
     "raw": "1 tsp dried basil",
-    "g": 1.0
+    "g": 2.5
    },
    {
     "key": "thyme",
@@ -499,9 +499,9 @@
     "g": 15.0
    },
    {
-    "key": "tomato",
-    "name": "Tomatoes",
-    "aisle": "Fruit & veg",
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
     "qty": 2.0,
     "unit": "can",
     "optional": false,
@@ -603,7 +603,7 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 450,
+   "kcal": 460,
    "protein": 46,
    "carbs": 39,
    "fat": 11,
@@ -1488,11 +1488,12 @@
    {
     "key": "caraway-seeds",
     "name": "Caraway seeds",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tsp",
     "optional": true,
-    "raw": "1 tsp caraway seeds (optional)"
+    "raw": "1 tsp caraway seeds (optional)",
+    "g": 2.5
    },
    {
     "key": "beef-stock",
@@ -2479,15 +2480,6 @@
     "unit": "",
     "optional": true,
     "raw": "Spring onions or parsley, for garnish"
-   },
-   {
-    "key": "for-garnish",
-    "name": "For garnish",
-    "aisle": null,
-    "qty": null,
-    "unit": "",
-    "optional": true,
-    "raw": "Spring onions or parsley, for garnish"
    }
   ],
   "tags": [
@@ -2780,7 +2772,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 150.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "150 g long grain brown rice (dry), to serve",
     "g": 150.0
    }
@@ -2789,10 +2781,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 670,
-   "protein": 45,
-   "carbs": 36,
-   "fat": 36,
+   "kcal": 810,
+   "protein": 47,
+   "carbs": 65,
+   "fat": 37,
    "per": "serving",
    "count": 4
   },
@@ -5504,7 +5496,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 1.25,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1¼ cups dry rice, to serve",
     "g": 231.2
    }
@@ -5513,10 +5505,10 @@
    "pork"
   ],
   "nutrition": {
-   "kcal": 390,
-   "protein": 42,
-   "carbs": 27,
-   "fat": 12,
+   "kcal": 590,
+   "protein": 46,
+   "carbs": 73,
+   "fat": 13,
    "per": "serving",
    "count": 4
   },
@@ -6042,7 +6034,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 1.5,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1½ cups rice, to serve",
     "g": 277.5
    }
@@ -6051,9 +6043,9 @@
    "lamb"
   ],
   "nutrition": {
-   "kcal": 640,
-   "protein": 49,
-   "carbs": 49,
+   "kcal": 890,
+   "protein": 54,
+   "carbs": 104,
    "fat": 27,
    "per": "serving",
    "count": 4
@@ -6323,9 +6315,9 @@
     "g": 7.0
    },
    {
-    "key": "tomato",
-    "name": "Tomatoes",
-    "aisle": "Fruit & veg",
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
     "qty": 2.0,
     "unit": "can",
     "optional": false,
@@ -6365,7 +6357,7 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 460,
+   "kcal": 470,
    "protein": 24,
    "carbs": 58,
    "fat": 13,
@@ -7000,14 +6992,14 @@
     "g": 65.0
    },
    {
-    "key": "frozen-peas",
-    "name": "Frozen peas",
-    "aisle": "Frozen",
+    "key": "snow-peas",
+    "name": "Snow peas or sugar snaps",
+    "aisle": "Fruit & veg",
     "qty": 2.5,
     "unit": "cup",
     "optional": false,
     "raw": "2½ cups sugar snap peas, trimmed",
-    "g": 350.0
+    "g": 157.5
    },
    {
     "key": "carrot",
@@ -7063,9 +7055,9 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 500,
-   "protein": 38,
-   "carbs": 59,
+   "kcal": 460,
+   "protein": 35,
+   "carbs": 53,
    "fat": 12,
    "per": "serving",
    "count": 6
@@ -7527,7 +7519,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 1.25,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1¼ cups dry rice, to serve",
     "g": 231.2
    }
@@ -7537,10 +7529,10 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 600,
-   "protein": 31,
-   "carbs": 49,
-   "fat": 31,
+   "kcal": 810,
+   "protein": 35,
+   "carbs": 95,
+   "fat": 32,
    "per": "serving",
    "count": 4
   },
@@ -8498,7 +8490,7 @@
     "aisle": "Dairy, eggs & chilled",
     "qty": 0.5,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "½ cup grated Parmesan cheese (for serving)",
     "g": 45.0
    }
@@ -8507,16 +8499,14 @@
    "pork"
   ],
   "nutrition": {
-   "kcal": 480,
-   "protein": 20,
+   "kcal": 510,
+   "protein": 23,
    "carbs": 56,
-   "fat": 20,
+   "fat": 22,
    "per": "serving",
    "count": 6
   },
-  "diet": [
-   "dairy-free"
-  ],
+  "diet": [],
   "storage": [],
   "minutes": 35,
   "ahead": [],
@@ -10090,7 +10080,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 3.0,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "2–3 cups uncooked rice (for serving)",
     "g": 555.0
    },
@@ -10149,9 +10139,9 @@
    "beef"
   ],
   "nutrition": {
-   "kcal": 570,
-   "protein": 49,
-   "carbs": 63,
+   "kcal": 960,
+   "protein": 56,
+   "carbs": 150,
    "fat": 13,
    "per": "serving",
    "count": 5.0
@@ -11661,7 +11651,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 150.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "150 g long grain brown rice (dry), to serve",
     "g": 150.0
    }
@@ -11670,10 +11660,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 640,
-   "protein": 45,
-   "carbs": 36,
-   "fat": 32,
+   "kcal": 780,
+   "protein": 47,
+   "carbs": 65,
+   "fat": 33,
    "per": "serving",
    "count": 4
   },
@@ -11864,8 +11854,8 @@
     "raw": "To serve: rice or naan bread"
    },
    {
-    "key": "bread",
-    "name": "Bread",
+    "key": "naan",
+    "name": "Naan bread",
     "aisle": "Bread & wraps",
     "qty": null,
     "unit": "",
@@ -12694,13 +12684,14 @@
     "g": 15.0
    },
    {
-    "key": "chipotle-in-adobo",
+    "key": "chipotle",
     "name": "Chipotle in adobo",
-    "aisle": null,
+    "aisle": "Cans, jars & pulses",
     "qty": 1.0,
     "unit": "",
     "optional": false,
-    "raw": "1 chipotle in adobo, finely chopped, plus 1 tbsp of the sauce"
+    "raw": "1 chipotle in adobo, finely chopped, plus 1 tbsp of the sauce",
+    "g": 15.0
    },
    {
     "key": "cumin",
@@ -12825,9 +12816,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 750,
+   "kcal": 760,
    "protein": 44,
-   "carbs": 93,
+   "carbs": 94,
    "fat": 21,
    "per": "serving",
    "count": 4
@@ -13868,12 +13859,13 @@
    },
    {
     "key": "guinness",
-    "name": "Guinness",
-    "aisle": null,
+    "name": "Guinness (stout)",
+    "aisle": "Cans, jars & pulses",
     "qty": 440.0,
     "unit": "ml",
     "optional": false,
-    "raw": "440 ml Guinness (1 can)"
+    "raw": "440 ml Guinness (1 can)",
+    "g": 440.0
    },
    {
     "key": "tomato-paste",
@@ -13930,9 +13922,9 @@
    "pork"
   ],
   "nutrition": {
-   "kcal": 520,
+   "kcal": 540,
    "protein": 51,
-   "carbs": 18,
+   "carbs": 20,
    "fat": 27,
    "per": "serving",
    "count": 6
@@ -14474,7 +14466,7 @@
     "aisle": "Dairy, eggs & chilled",
     "qty": 0.5,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "½ cup Greek yoghurt, to serve",
     "g": 125.0
    },
@@ -14484,7 +14476,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 1.5,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1½ cups rice, to serve",
     "g": 277.5
    },
@@ -14502,16 +14494,15 @@
    "lamb"
   ],
   "nutrition": {
-   "kcal": 600,
-   "protein": 48,
-   "carbs": 39,
-   "fat": 27,
+   "kcal": 880,
+   "protein": 56,
+   "carbs": 95,
+   "fat": 29,
    "per": "serving",
    "count": 4
   },
   "diet": [
-   "freezes",
-   "dairy-free"
+   "freezes"
   ],
   "storage": [
    "Keeps 4 days in the fridge and freezes well for 3 months."
@@ -14853,14 +14844,24 @@
     "g": 800.0
    },
    {
-    "key": "tomato-paste",
-    "name": "Tomato paste",
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
     "aisle": "Cans, jars & pulses",
     "qty": 1.0,
     "unit": "can",
     "optional": false,
-    "raw": "1 can crushed tomatoes + 1 tbsp tomato paste",
-    "g": 140.0
+    "raw": "1 can crushed tomatoes",
+    "g": 400.0
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato paste",
+    "aisle": "Cans, jars & pulses",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp tomato paste",
+    "g": 16.0
    },
    {
     "key": "taco-seasoning",
@@ -14879,8 +14880,58 @@
     "qty": 1.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "Or homemade: 1 tbsp paprika, 1 tbsp ground cumin, 1 tsp garlic powder, 1 tsp onion powder, 1 tsp chilli powder, 1 tsp salt",
+    "raw": "1 tbsp paprika",
     "g": 7.0
+   },
+   {
+    "key": "cumin",
+    "name": "Ground cumin",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp ground cumin",
+    "g": 7.0
+   },
+   {
+    "key": "garlic-powder",
+    "name": "Garlic powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp garlic powder",
+    "g": 2.5
+   },
+   {
+    "key": "onion-powder",
+    "name": "Onion powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp onion powder",
+    "g": 2.5
+   },
+   {
+    "key": "chilli-powder",
+    "name": "Chilli powder",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp chilli powder",
+    "g": 2.5
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp salt",
+    "g": 5.0
    },
    {
     "key": "onion",
@@ -15008,9 +15059,9 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 380,
+   "kcal": 390,
    "protein": 37,
-   "carbs": 24,
+   "carbs": 25,
    "fat": 14,
    "per": "serving",
    "count": 5.0
@@ -15230,8 +15281,8 @@
     "raw": "To serve: rice or naan bread"
    },
    {
-    "key": "bread",
-    "name": "Bread",
+    "key": "naan",
+    "name": "Naan bread",
     "aisle": "Bread & wraps",
     "qty": null,
     "unit": "",
@@ -15503,14 +15554,14 @@
     "g": 2.5
    },
    {
-    "key": "basil",
-    "name": "Fresh basil",
-    "aisle": "Fruit & veg",
+    "key": "dried-basil",
+    "name": "Dried basil",
+    "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tsp",
     "optional": false,
     "raw": "1 tsp dried basil",
-    "g": 1.0
+    "g": 2.5
    },
    {
     "key": "smoked-paprika",
@@ -15778,13 +15829,14 @@
     "g": 150.0
    },
    {
-    "key": "jalape-o",
-    "name": "Jalapeño",
-    "aisle": null,
+    "key": "chilli",
+    "name": "Fresh chilli",
+    "aisle": "Fruit & veg",
     "qty": 1.0,
     "unit": "",
     "optional": false,
-    "raw": "1 jalapeño, deseeded and chopped"
+    "raw": "1 jalapeño, deseeded and chopped",
+    "g": 10.0
    },
    {
     "key": "garlic",
@@ -16475,14 +16527,14 @@
     "g": 200.0
    },
    {
-    "key": "vinegar",
-    "name": "Vinegar",
+    "key": "balsamic",
+    "name": "Balsamic vinegar",
     "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tbsp",
     "optional": false,
     "raw": "1 tbsp balsamic vinegar (or any red vinegar)",
-    "g": 15.0
+    "g": 16.0
    },
    {
     "key": "spinach",
@@ -17543,9 +17595,9 @@
     "g": 8.0
    },
    {
-    "key": "toast",
-    "name": "Toast",
-    "aisle": null,
+    "key": "bread",
+    "name": "Bread",
+    "aisle": "Bread & wraps",
     "qty": null,
     "unit": "",
     "optional": true,
@@ -18170,8 +18222,18 @@
     "qty": 0.5,
     "unit": "tsp",
     "optional": false,
-    "raw": "½ tsp salt and ¼ tsp pepper",
+    "raw": "½ tsp salt",
     "g": 2.5
+   },
+   {
+    "key": "pepper",
+    "name": "Black pepper",
+    "aisle": "Pantry: check first",
+    "qty": 0.25,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "¼ tsp pepper",
+    "g": 1.2
    },
    {
     "key": "rice",
@@ -19015,7 +19077,7 @@
     "aisle": "Fruit & veg",
     "qty": 0.5,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "½ cup sliced spring onions, plus extra to serve",
     "g": 50.0
    },
@@ -19034,9 +19096,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 580,
+   "kcal": 590,
    "protein": 40,
-   "carbs": 71,
+   "carbs": 72,
    "fat": 15,
    "per": "serving",
    "count": 4
@@ -20526,14 +20588,14 @@
   ],
   "shop": [
    {
-    "key": "chilli",
-    "name": "Fresh chilli",
-    "aisle": "Fruit & veg",
+    "key": "dried-chillies",
+    "name": "Dried chillies",
+    "aisle": "Pantry: check first",
     "qty": 12.0,
     "unit": "",
     "optional": false,
     "raw": "12 dried chillies, soaked in boiling water (or 6 for milder)",
-    "g": 120.0
+    "g": 6.0
    },
    {
     "key": "onion",
@@ -20556,18 +20618,18 @@
     "g": 25.0
    },
    {
-    "key": "lemon",
-    "name": "Lemons",
+    "key": "lemongrass",
+    "name": "Lemongrass",
     "aisle": "Fruit & veg",
     "qty": 3.0,
     "unit": "",
     "optional": false,
     "raw": "3 lemongrass stalks, white part only, sliced (or 2 tsp lemongrass paste)",
-    "g": 120.0
+    "g": 30.0
    },
    {
-    "key": "ginger",
-    "name": "Fresh ginger",
+    "key": "galangal",
+    "name": "Galangal (or more ginger)",
     "aisle": "Fruit & veg",
     "qty": 1.5,
     "unit": "tbsp",
@@ -20626,41 +20688,44 @@
     "g": 1.0
    },
    {
-    "key": "ground-cloves",
+    "key": "cloves",
     "name": "Ground cloves",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 0.25,
     "unit": "tsp",
     "optional": false,
-    "raw": "¼ tsp ground cloves"
+    "raw": "¼ tsp ground cloves",
+    "g": 0.6
    },
    {
     "key": "star-anise",
     "name": "Star anise",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 3.0,
     "unit": "",
     "optional": false,
-    "raw": "3 star anise"
+    "raw": "3 star anise",
+    "g": 3.0
    },
    {
-    "key": "ground-cardamom",
+    "key": "cardamom",
     "name": "Ground cardamom",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 0.5,
     "unit": "tsp",
     "optional": false,
-    "raw": "½ tsp ground cardamom"
+    "raw": "½ tsp ground cardamom",
+    "g": 1.2
    },
    {
-    "key": "lemon",
-    "name": "Lemons",
+    "key": "lemongrass",
+    "name": "Lemongrass",
     "aisle": "Fruit & veg",
     "qty": 1.0,
     "unit": "",
     "optional": false,
     "raw": "1 lemongrass stalk, bottom half, smashed",
-    "g": 40.0
+    "g": 10.0
    },
    {
     "key": "coconut-milk",
@@ -20673,23 +20738,23 @@
     "g": 400.0
    },
    {
-    "key": "tamarind-paste",
+    "key": "tamarind",
     "name": "Tamarind paste",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 2.0,
     "unit": "tsp",
     "optional": false,
-    "raw": "2 tsp tamarind paste"
+    "raw": "2 tsp tamarind paste",
+    "g": 10.0
    },
    {
-    "key": "lime",
-    "name": "Limes",
+    "key": "lime-leaves",
+    "name": "Kaffir lime leaves",
     "aisle": "Fruit & veg",
     "qty": 4.0,
     "unit": "",
     "optional": false,
-    "raw": "4 kaffir lime leaves, very finely sliced",
-    "g": 160.0
+    "raw": "4 kaffir lime leaves, very finely sliced"
    },
    {
     "key": "coconut",
@@ -20727,15 +20792,16 @@
   ],
   "nutrition": {
    "kcal": 500,
-   "protein": 38,
-   "carbs": 16,
+   "protein": 37,
+   "carbs": 13,
    "fat": 33,
    "per": "serving",
    "count": 6
   },
   "diet": [
    "freezes",
-   "dairy-free"
+   "dairy-free",
+   "low-carb"
   ],
   "storage": [
    "Freezes well for up to 3 months."
@@ -21649,8 +21715,8 @@
     "raw": "Cooked basmati rice or naan bread, to serve"
    },
    {
-    "key": "bread",
-    "name": "Bread",
+    "key": "naan",
+    "name": "Naan bread",
     "aisle": "Bread & wraps",
     "qty": null,
     "unit": "",
@@ -21919,13 +21985,14 @@
     "g": 160.0
    },
    {
-    "key": "roasted-unsalted-cashews",
-    "name": "Roasted unsalted cashews",
-    "aisle": null,
+    "key": "cashews",
+    "name": "Cashews",
+    "aisle": "Pantry: check first",
     "qty": 0.75,
     "unit": "cup",
     "optional": false,
-    "raw": "¾ cup roasted unsalted cashews"
+    "raw": "¾ cup roasted unsalted cashews",
+    "g": 102.8
    },
    {
     "key": "rice",
@@ -21942,10 +22009,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 570,
-   "protein": 31,
-   "carbs": 66,
-   "fat": 20,
+   "kcal": 720,
+   "protein": 35,
+   "carbs": 74,
+   "fat": 32,
    "per": "serving",
    "count": 4
   },
@@ -22555,13 +22622,14 @@
     "g": 10.0
    },
    {
-    "key": "creamed-sweetcorn",
-    "name": "Creamed sweetcorn",
-    "aisle": null,
+    "key": "creamed-corn",
+    "name": "Creamed corn (can)",
+    "aisle": "Cans, jars & pulses",
     "qty": 1.0,
     "unit": "can",
     "optional": false,
-    "raw": "1 can (400 g) creamed sweetcorn"
+    "raw": "1 can (400 g) creamed sweetcorn",
+    "g": 410.0
    },
    {
     "key": "corn",
@@ -22628,9 +22696,9 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 280,
-   "protein": 38,
-   "carbs": 14,
+   "kcal": 360,
+   "protein": 40,
+   "carbs": 32,
    "fat": 8,
    "per": "serving",
    "count": 4
@@ -22638,8 +22706,7 @@
   "diet": [
    "freezes",
    "dairy-free",
-   "quick",
-   "low-carb"
+   "quick"
   ],
   "storage": [
    "Keeps 3 days in the fridge.",
@@ -23769,8 +23836,8 @@
     "g": 26.0
    },
    {
-    "key": "wine",
-    "name": "Wine (for cooking)",
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
     "aisle": "Pantry: check first",
     "qty": 3.0,
     "unit": "tbsp",
@@ -23891,7 +23958,7 @@
    "fish"
   ],
   "nutrition": {
-   "kcal": 600,
+   "kcal": 590,
    "protein": 32,
    "carbs": 84,
    "fat": 14,
@@ -23980,14 +24047,14 @@
     "g": 300.0
    },
    {
-    "key": "tortillas",
-    "name": "Tortillas or wraps",
+    "key": "pita",
+    "name": "Pita or flatbreads",
     "aisle": "Bread & wraps",
     "qty": 4.0,
     "unit": "",
     "optional": false,
     "raw": "4 flatbreads or wraps",
-    "g": 160.0
+    "g": 312.0
    },
    {
     "key": "lettuce",
@@ -24039,10 +24106,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 370,
-   "protein": 28,
-   "carbs": 32,
-   "fat": 14,
+   "kcal": 520,
+   "protein": 34,
+   "carbs": 69,
+   "fat": 11,
    "per": "serving",
    "count": 2.5
   },
@@ -24193,8 +24260,8 @@
     "g": 370.0
    },
    {
-    "key": "bread",
-    "name": "Bread",
+    "key": "naan",
+    "name": "Naan bread",
     "aisle": "Bread & wraps",
     "qty": null,
     "unit": "",
@@ -24898,14 +24965,14 @@
     "g": 125.0
    },
    {
-    "key": "chilli",
-    "name": "Fresh chilli",
-    "aisle": "Fruit & veg",
+    "key": "doubanjiang",
+    "name": "Chilli bean paste",
+    "aisle": "Cans, jars & pulses",
     "qty": 1.5,
     "unit": "tbsp",
     "optional": false,
     "raw": "1½ tbsp chilli bean sauce (doubanjiang)",
-    "g": 13.5
+    "g": 25.5
    },
    {
     "key": "hoisin",
@@ -24928,14 +24995,14 @@
     "g": 27.0
    },
    {
-    "key": "vinegar",
-    "name": "Vinegar",
+    "key": "black-vinegar",
+    "name": "Chinese black vinegar",
     "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tbsp",
     "optional": false,
     "raw": "1 tbsp Chinese black vinegar (or balsamic vinegar)",
-    "g": 15.0
+    "g": 16.0
    },
    {
     "key": "sugar",
@@ -25051,9 +25118,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 710,
+   "kcal": 730,
    "protein": 40,
-   "carbs": 76,
+   "carbs": 78,
    "fat": 28,
    "per": "serving",
    "count": 4
@@ -25276,7 +25343,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 500.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "To serve: 500 g spaghetti (cooked), parmesan",
     "g": 500.0
    }
@@ -25286,10 +25353,10 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 350,
-   "protein": 28,
-   "carbs": 17,
-   "fat": 19,
+   "kcal": 800,
+   "protein": 44,
+   "carbs": 106,
+   "fat": 21,
    "per": "serving",
    "count": 4
   },
@@ -25500,14 +25567,14 @@
     "g": 1.2
    },
    {
-    "key": "basil",
-    "name": "Fresh basil",
-    "aisle": "Fruit & veg",
+    "key": "dried-basil",
+    "name": "Dried basil",
+    "aisle": "Pantry: check first",
     "qty": 0.5,
     "unit": "tsp",
     "optional": false,
     "raw": "½ tsp dried basil",
-    "g": 0.5
+    "g": 1.2
    },
    {
     "key": "chilli-flakes",
@@ -25640,14 +25707,14 @@
     "g": 6.0
    },
    {
-    "key": "parsley",
-    "name": "Fresh parsley",
-    "aisle": "Fruit & veg",
+    "key": "dried-parsley",
+    "name": "Dried parsley",
+    "aisle": "Pantry: check first",
     "qty": 0.5,
     "unit": "tsp",
     "optional": false,
     "raw": "½ tsp dried parsley",
-    "g": 0.5
+    "g": 1.2
    },
    {
     "key": "nutmeg",
@@ -25675,7 +25742,7 @@
    "kcal": 700,
    "protein": 90,
    "carbs": 37,
-   "fat": 23,
+   "fat": 24,
    "per": "serving",
    "count": 2
   },
@@ -27207,11 +27274,11 @@
     "key": "vinegar",
     "name": "Vinegar",
     "aisle": "Pantry: check first",
-    "qty": 0.3333333333333333,
-    "unit": "cup",
+    "qty": 7.33,
+    "unit": "tbsp",
     "optional": false,
     "raw": "⅓ cup + 2 tbsp white vinegar",
-    "g": 80.0
+    "g": 110.0
    },
    {
     "key": "bay-leaves",
@@ -27300,7 +27367,7 @@
   "nutrition": {
    "kcal": 660,
    "protein": 43,
-   "carbs": 69,
+   "carbs": 70,
    "fat": 22,
    "per": "serving",
    "count": 4
@@ -27928,9 +27995,9 @@
     "g": 220.0
    },
    {
-    "key": "tomato",
-    "name": "Tomatoes",
-    "aisle": "Fruit & veg",
+    "key": "canned-tomatoes",
+    "name": "Canned tomatoes",
+    "aisle": "Cans, jars & pulses",
     "qty": 2.0,
     "unit": "can",
     "optional": false,
@@ -28025,7 +28092,7 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 440,
+   "kcal": 450,
    "protein": 19,
    "carbs": 72,
    "fat": 9,
@@ -28470,14 +28537,14 @@
     "g": 55.0
    },
    {
-    "key": "bread",
-    "name": "Bread",
-    "aisle": "Bread & wraps",
+    "key": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "aisle": "Baking",
     "qty": 0.5,
     "unit": "cup",
     "optional": false,
     "raw": "½ cup breadcrumbs (or oats)",
-    "g": 55.0
+    "g": 54.0
    },
    {
     "key": "worcestershire",
@@ -28597,9 +28664,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 660,
+   "kcal": 680,
    "protein": 42,
-   "carbs": 93,
+   "carbs": 97,
    "fat": 14,
    "per": "serving",
    "count": 4
@@ -28960,9 +29027,9 @@
     "g": 160.0
    },
    {
-    "key": "frozen-peas",
-    "name": "Frozen peas",
-    "aisle": "Frozen",
+    "key": "snow-peas",
+    "name": "Snow peas or sugar snaps",
+    "aisle": "Fruit & veg",
     "qty": 150.0,
     "unit": "g",
     "optional": false,
@@ -29045,7 +29112,7 @@
     "aisle": "Fruit & veg",
     "qty": 2.0,
     "unit": "",
-    "optional": true,
+    "optional": false,
     "raw": "2 spring onions, sliced, to serve",
     "g": 30.0
    }
@@ -29054,9 +29121,9 @@
    "fish"
   ],
   "nutrition": {
-   "kcal": 560,
+   "kcal": 540,
    "protein": 35,
-   "carbs": 82,
+   "carbs": 81,
    "fat": 11,
    "per": "serving",
    "count": 4
@@ -29422,13 +29489,33 @@
     "qty": 2.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "2 tbsp soy sauce, 1 tsp sugar, 1 tsp sesame oil",
+    "raw": "2 tbsp soy sauce",
     "g": 36.0
    },
    {
-    "key": "chilli",
-    "name": "Fresh chilli",
-    "aisle": "Fruit & veg",
+    "key": "sugar",
+    "name": "White sugar",
+    "aisle": "Baking",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sugar",
+    "g": 4.0
+   },
+   {
+    "key": "sesame-oil",
+    "name": "Sesame oil",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tsp",
+    "optional": false,
+    "raw": "1 tsp sesame oil",
+    "g": 4.5
+   },
+   {
+    "key": "gochujang",
+    "name": "Gochujang (Korean chilli paste)",
+    "aisle": "Pantry: check first",
     "qty": null,
     "unit": "",
     "optional": true,
@@ -29440,10 +29527,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 410,
+   "kcal": 440,
    "protein": 28,
-   "carbs": 55,
-   "fat": 9,
+   "carbs": 57,
+   "fat": 11,
    "per": "serving",
    "count": 2.5
   },
@@ -29941,14 +30028,14 @@
     "g": 27.0
    },
    {
-    "key": "vinegar",
-    "name": "Vinegar",
+    "key": "black-vinegar",
+    "name": "Chinese black vinegar",
     "aisle": "Pantry: check first",
     "qty": 2.0,
     "unit": "tbsp",
     "optional": false,
     "raw": "2 tbsp Chinese black vinegar (or 1½ tbsp rice vinegar)",
-    "g": 30.0
+    "g": 32.0
    },
    {
     "key": "wine",
@@ -30021,14 +30108,14 @@
     "g": 2.0
    },
    {
-    "key": "chilli",
-    "name": "Fresh chilli",
-    "aisle": "Fruit & veg",
+    "key": "dried-chillies",
+    "name": "Dried chillies",
+    "aisle": "Pantry: check first",
     "qty": 10.0,
     "unit": "",
     "optional": false,
     "raw": "6–10 dried chillies, cut into 2 cm pieces, most seeds removed",
-    "g": 100.0
+    "g": 5.0
    },
    {
     "key": "spring-onion",
@@ -30075,7 +30162,7 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 740,
+   "kcal": 730,
    "protein": 37,
    "carbs": 75,
    "fat": 32,
@@ -30594,13 +30681,13 @@
    },
    {
     "key": "pita",
-    "name": "Pita bread",
+    "name": "Pita or flatbreads",
     "aisle": "Bread & wraps",
     "qty": 4.0,
     "unit": "",
     "optional": false,
     "raw": "4 flatbreads or large pitas",
-    "g": 240.0
+    "g": 312.0
    },
    {
     "key": "cucumber",
@@ -30609,8 +30696,18 @@
     "qty": 250.0,
     "unit": "g",
     "optional": false,
-    "raw": "250 g cucumber and 200 g tomatoes, chopped",
+    "raw": "250 g cucumber",
     "g": 250.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g tomatoes, chopped",
+    "g": 200.0
    },
    {
     "key": "red-onion",
@@ -30639,9 +30736,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 640,
-   "protein": 45,
-   "carbs": 46,
+   "kcal": 700,
+   "protein": 47,
+   "carbs": 58,
    "fat": 30,
    "per": "serving",
    "count": 4
@@ -30893,7 +30990,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 1.25,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1¼ cups dry rice, to serve",
     "g": 231.2
    }
@@ -30903,9 +31000,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 420,
-   "protein": 37,
-   "carbs": 16,
+   "kcal": 630,
+   "protein": 42,
+   "carbs": 62,
    "fat": 24,
    "per": "serving",
    "count": 4
@@ -31583,9 +31680,9 @@
     "raw": "Fresh coriander, jalapeños, or hot sauce (optional)"
    },
    {
-    "key": "jalape-os",
-    "name": "Jalapeños",
-    "aisle": null,
+    "key": "chilli",
+    "name": "Fresh chilli",
+    "aisle": "Fruit & veg",
     "qty": null,
     "unit": "",
     "optional": true,
@@ -31819,7 +31916,7 @@
     "aisle": "Fruit & veg",
     "qty": 2.0,
     "unit": "",
-    "optional": true,
+    "optional": false,
     "raw": "2 spring onions, sliced (to serve)",
     "g": 30.0
    }
@@ -31829,7 +31926,7 @@
   ],
   "nutrition": {
    "kcal": 580,
-   "protein": 33,
+   "protein": 34,
    "carbs": 77,
    "fat": 15,
    "per": "serving",
@@ -32201,11 +32298,12 @@
    {
     "key": "peri-peri-sauce",
     "name": "Peri-peri sauce",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 4.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "4 tbsp peri-peri sauce"
+    "raw": "4 tbsp peri-peri sauce",
+    "g": 60.0
    },
    {
     "key": "oil",
@@ -32272,7 +32370,7 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 570,
+   "kcal": 580,
    "protein": 31,
    "carbs": 45,
    "fat": 30,
@@ -32532,8 +32630,18 @@
     "qty": 3.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "3 tbsp soy sauce, 1 tbsp rice or black vinegar, chilli oil to taste",
+    "raw": "3 tbsp soy sauce",
     "g": 54.0
+   },
+   {
+    "key": "black-vinegar",
+    "name": "Chinese black vinegar",
+    "aisle": "Pantry: check first",
+    "qty": 1.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "1 tbsp rice or black vinegar, chilli oil to taste",
+    "g": 16.0
    }
   ],
   "tags": [
@@ -32541,7 +32649,7 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 610,
+   "kcal": 620,
    "protein": 34,
    "carbs": 66,
    "fat": 23,
@@ -32756,7 +32864,7 @@
     "aisle": "Fruit & veg",
     "qty": 2.0,
     "unit": "",
-    "optional": true,
+    "optional": false,
     "raw": "2 spring onions, sliced (to serve)",
     "g": 30.0
    }
@@ -32766,7 +32874,7 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 630,
+   "kcal": 640,
    "protein": 29,
    "carbs": 89,
    "fat": 17,
@@ -33528,8 +33636,8 @@
     "g": 13.5
    },
    {
-    "key": "wine",
-    "name": "Wine (for cooking)",
+    "key": "rice-vinegar",
+    "name": "Rice vinegar",
     "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tsp",
@@ -33767,7 +33875,7 @@
     "aisle": "Fruit & veg",
     "qty": 150.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "150 g salad leaves, to serve",
     "g": 150.0
    }
@@ -33776,9 +33884,9 @@
    "pork"
   ],
   "nutrition": {
-   "kcal": 500,
-   "protein": 30,
-   "carbs": 33,
+   "kcal": 510,
+   "protein": 31,
+   "carbs": 34,
    "fat": 28,
    "per": "serving",
    "count": 4
@@ -35089,7 +35197,7 @@
     "aisle": "Pasta, rice & grains",
     "qty": 1.5,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1½ cups rice (to serve)",
     "g": 277.5
    },
@@ -35207,9 +35315,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 360,
-   "protein": 29,
-   "carbs": 18,
+   "kcal": 600,
+   "protein": 34,
+   "carbs": 73,
    "fat": 19,
    "per": "serving",
    "count": 4
@@ -35739,17 +35847,17 @@
     "aisle": "Bread & wraps",
     "qty": 4.0,
     "unit": "slice",
-    "optional": true,
+    "optional": false,
     "raw": "4 slices of toast or flatbread, to serve",
     "g": 140.0
    }
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 420,
-   "protein": 26,
-   "carbs": 28,
-   "fat": 22,
+   "kcal": 510,
+   "protein": 30,
+   "carbs": 44,
+   "fat": 23,
    "per": "serving",
    "count": 4
   },
@@ -36010,8 +36118,28 @@
     "qty": 2.0,
     "unit": "cup",
     "optional": false,
-    "raw": "2 cups shredded cabbage, 1 grated carrot, 2 tbsp mayonnaise or yoghurt, squeeze of lemon",
+    "raw": "2 cups shredded cabbage",
     "g": 140.0
+   },
+   {
+    "key": "carrot",
+    "name": "Carrots",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "",
+    "optional": false,
+    "raw": "1 grated carrot",
+    "g": 120.0
+   },
+   {
+    "key": "mayonnaise",
+    "name": "Mayonnaise",
+    "aisle": "Pantry: check first",
+    "qty": 2.0,
+    "unit": "tbsp",
+    "optional": false,
+    "raw": "2 tbsp mayonnaise or yoghurt, squeeze of lemon",
+    "g": 28.0
    }
   ],
   "tags": [
@@ -36019,10 +36147,10 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 550,
+   "kcal": 610,
    "protein": 41,
-   "carbs": 69,
-   "fat": 11,
+   "carbs": 72,
+   "fat": 16,
    "per": "serving",
    "count": 4
   },
@@ -38879,16 +39007,16 @@
     "aisle": "Frozen",
     "qty": 300.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "300 g green beans or other greens, steamed, to serve",
     "g": 300.0
    }
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 560,
-   "protein": 21,
-   "carbs": 68,
+   "kcal": 580,
+   "protein": 22,
+   "carbs": 73,
    "fat": 23,
    "per": "serving",
    "count": 4
@@ -39041,14 +39169,14 @@
     "g": 55.0
    },
    {
-    "key": "bread",
-    "name": "Bread",
-    "aisle": "Bread & wraps",
+    "key": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "aisle": "Baking",
     "qty": 0.5,
     "unit": "cup",
     "optional": false,
     "raw": "½ cup breadcrumbs",
-    "g": 55.0
+    "g": 54.0
    },
    {
     "key": "garlic",
@@ -39121,14 +39249,14 @@
     "g": 250.0
    },
    {
-    "key": "basil",
-    "name": "Fresh basil",
-    "aisle": "Fruit & veg",
+    "key": "dried-basil",
+    "name": "Dried basil",
+    "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tsp",
     "optional": false,
     "raw": "1 tsp dried basil",
-    "g": 1.0
+    "g": 2.5
    },
    {
     "key": "spinach",
@@ -39164,9 +39292,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 600,
-   "protein": 44,
-   "carbs": 63,
+   "kcal": 620,
+   "protein": 45,
+   "carbs": 67,
    "fat": 17,
    "per": "serving",
    "count": 4
@@ -39247,14 +39375,14 @@
   ],
   "shop": [
    {
-    "key": "bread",
-    "name": "Bread",
+    "key": "baguette",
+    "name": "Small baguettes",
     "aisle": "Bread & wraps",
     "qty": 3.0,
     "unit": "",
     "optional": false,
     "raw": "3 small crusty baguettes",
-    "g": 105.0
+    "g": 288.0
    },
    {
     "key": "chicken",
@@ -39308,10 +39436,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 260,
-   "protein": 29,
-   "carbs": 19,
-   "fat": 7,
+   "kcal": 490,
+   "protein": 39,
+   "carbs": 65,
+   "fat": 8,
    "per": "serving",
    "count": 2.5
   },
@@ -39570,15 +39698,6 @@
     "key": "tomato",
     "name": "Tomatoes",
     "aisle": "Fruit & veg",
-    "qty": null,
-    "unit": "",
-    "optional": true,
-    "raw": "Cucumber, carrot and tomato, cut into chunks"
-   },
-   {
-    "key": "cut-into-chunks",
-    "name": "Cut into chunks",
-    "aisle": null,
     "qty": null,
     "unit": "",
     "optional": true,
@@ -39913,11 +40032,12 @@
    {
     "key": "refried-beans",
     "name": "Refried beans",
-    "aisle": null,
+    "aisle": "Cans, jars & pulses",
     "qty": 1.0,
     "unit": "can",
     "optional": false,
-    "raw": "1 can (400 g) refried beans"
+    "raw": "1 can (400 g) refried beans",
+    "g": 435.0
    },
    {
     "key": "black-beans",
@@ -39964,10 +40084,10 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 880,
-   "protein": 49,
-   "carbs": 67,
-   "fat": 45,
+   "kcal": 980,
+   "protein": 55,
+   "carbs": 84,
+   "fat": 46,
    "per": "serving",
    "count": 4
   },
@@ -41148,7 +41268,7 @@
     "aisle": "Dairy, eggs & chilled",
     "qty": 0.5,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "½ cup Greek yoghurt, to serve",
     "g": 125.0
    }
@@ -41157,16 +41277,15 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 620,
-   "protein": 47,
-   "carbs": 81,
-   "fat": 11,
+   "kcal": 660,
+   "protein": 50,
+   "carbs": 82,
+   "fat": 12,
    "per": "serving",
    "count": 4
   },
   "diet": [
-   "freezes",
-   "dairy-free"
+   "freezes"
   ],
   "storage": [
    "Keeps 4 days in the fridge, or freeze the boxes for 2 months.",
@@ -41653,14 +41772,14 @@
     "g": 110.0
    },
    {
-    "key": "bread",
-    "name": "Bread",
-    "aisle": "Bread & wraps",
+    "key": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "aisle": "Baking",
     "qty": 1.0,
     "unit": "cup",
     "optional": false,
     "raw": "1 cup breadcrumbs",
-    "g": 110.0
+    "g": 108.0
    },
    {
     "key": "smoked-paprika",
@@ -41765,9 +41884,9 @@
    "fish"
   ],
   "nutrition": {
-   "kcal": 670,
-   "protein": 51,
-   "carbs": 70,
+   "kcal": 700,
+   "protein": 52,
+   "carbs": 77,
    "fat": 20,
    "per": "serving",
    "count": 4
@@ -41915,14 +42034,14 @@
     "g": 165.0
    },
    {
-    "key": "bread",
-    "name": "Bread",
-    "aisle": "Bread & wraps",
+    "key": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "aisle": "Baking",
     "qty": 1.0,
     "unit": "cup",
     "optional": false,
     "raw": "1 cup panko breadcrumbs",
-    "g": 110.0
+    "g": 108.0
    },
    {
     "key": "oil",
@@ -41944,14 +42063,14 @@
     "g": 7.0
    },
    {
-    "key": "basil",
-    "name": "Fresh basil",
-    "aisle": "Fruit & veg",
+    "key": "dried-basil",
+    "name": "Dried basil",
+    "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tbsp",
     "optional": false,
     "raw": "1 tbsp dried basil",
-    "g": 2.0
+    "g": 7.0
    },
    {
     "key": "garlic-powder",
@@ -42008,9 +42127,9 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 510,
-   "protein": 41,
-   "carbs": 28,
+   "kcal": 560,
+   "protein": 43,
+   "carbs": 36,
    "fat": 25,
    "per": "serving",
    "count": 4
@@ -42711,14 +42830,14 @@
     "g": 55.0
    },
    {
-    "key": "bread",
-    "name": "Bread",
-    "aisle": "Bread & wraps",
+    "key": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "aisle": "Baking",
     "qty": 0.3333333333333333,
     "unit": "cup",
     "optional": false,
     "raw": "⅓ cup breadcrumbs",
-    "g": 36.7
+    "g": 36.0
    },
    {
     "key": "garlic",
@@ -42787,8 +42906,28 @@
     "qty": 250.0,
     "unit": "g",
     "optional": false,
-    "raw": "250 g cucumber, 200 g tomatoes, ½ red onion, chopped",
+    "raw": "250 g cucumber",
     "g": 250.0
+   },
+   {
+    "key": "tomato",
+    "name": "Tomatoes",
+    "aisle": "Fruit & veg",
+    "qty": 200.0,
+    "unit": "g",
+    "optional": false,
+    "raw": "200 g tomatoes",
+    "g": 200.0
+   },
+   {
+    "key": "red-onion",
+    "name": "Red onion",
+    "aisle": "Fruit & veg",
+    "qty": 0.5,
+    "unit": "",
+    "optional": false,
+    "raw": "½ red onion, chopped",
+    "g": 75.0
    },
    {
     "key": "feta",
@@ -42807,8 +42946,18 @@
     "qty": 200.0,
     "unit": "g",
     "optional": false,
-    "raw": "200 g Greek yoghurt, 1 crushed garlic clove and chopped mint (tzatziki)",
+    "raw": "200 g Greek yoghurt",
     "g": 200.0
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "aisle": "Fruit & veg",
+    "qty": 1.0,
+    "unit": "clove",
+    "optional": false,
+    "raw": "1 crushed garlic clove and chopped mint (tzatziki)",
+    "g": 5.0
    }
   ],
   "tags": [
@@ -42817,10 +42966,10 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 650,
-   "protein": 46,
-   "carbs": 48,
-   "fat": 30,
+   "kcal": 690,
+   "protein": 48,
+   "carbs": 55,
+   "fat": 31,
    "per": "serving",
    "count": 4
   },
@@ -43330,12 +43479,21 @@
     "g": 15.0
    },
    {
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Fresh dill or mixed herbs"
+   },
+   {
     "key": "mixed-herbs",
     "name": "Mixed herbs",
     "aisle": "Pantry: check first",
     "qty": null,
     "unit": "",
-    "optional": false,
+    "optional": true,
     "raw": "Fresh dill or mixed herbs"
    },
    {
@@ -45851,14 +46009,14 @@
     "g": 110.0
    },
    {
-    "key": "bread",
-    "name": "Bread",
-    "aisle": "Bread & wraps",
+    "key": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "aisle": "Baking",
     "qty": 1.0,
     "unit": "cup",
     "optional": false,
     "raw": "1 cup breadcrumbs",
-    "g": 110.0
+    "g": 108.0
    },
    {
     "key": "paprika",
@@ -45932,10 +46090,10 @@
    "fish"
   ],
   "nutrition": {
-   "kcal": 600,
-   "protein": 48,
-   "carbs": 64,
-   "fat": 16,
+   "kcal": 640,
+   "protein": 49,
+   "carbs": 72,
+   "fat": 17,
    "per": "serving",
    "count": 4
   },
@@ -47725,7 +47883,7 @@
     "aisle": "Fruit & veg",
     "qty": 150.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "150 g salad leaves, to serve",
     "g": 150.0
    }
@@ -47734,7 +47892,7 @@
   "nutrition": {
    "kcal": 470,
    "protein": 31,
-   "carbs": 26,
+   "carbs": 27,
    "fat": 27,
    "per": "serving",
    "count": 4
@@ -47917,8 +48075,8 @@
     "g": 150.0
    },
    {
-    "key": "vinegar",
-    "name": "Vinegar",
+    "key": "balsamic",
+    "name": "Balsamic vinegar",
     "aisle": "Pantry: check first",
     "qty": 4.0,
     "unit": "tsp",
@@ -47952,7 +48110,7 @@
   "nutrition": {
    "kcal": 380,
    "protein": 49,
-   "carbs": 9,
+   "carbs": 10,
    "fat": 15,
    "per": "serving",
    "count": 4
@@ -52270,9 +52428,9 @@
     "g": 500.0
    },
    {
-    "key": "frozen-peas",
-    "name": "Frozen peas",
-    "aisle": "Frozen",
+    "key": "snow-peas",
+    "name": "Snow peas or sugar snaps",
+    "aisle": "Fruit & veg",
     "qty": 150.0,
     "unit": "g",
     "optional": false,
@@ -52332,9 +52490,9 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 360,
-   "protein": 53,
-   "carbs": 20,
+   "kcal": 350,
+   "protein": 52,
+   "carbs": 17,
    "fat": 8,
    "per": "serving",
    "count": 4
@@ -53221,9 +53379,9 @@
     "g": 500.0
    },
    {
-    "key": "frozen-peas",
-    "name": "Frozen peas",
-    "aisle": "Frozen",
+    "key": "snow-peas",
+    "name": "Snow peas or sugar snaps",
+    "aisle": "Fruit & veg",
     "qty": 150.0,
     "unit": "g",
     "optional": false,
@@ -53323,9 +53481,9 @@
    "fish"
   ],
   "nutrition": {
-   "kcal": 500,
-   "protein": 42,
-   "carbs": 22,
+   "kcal": 490,
+   "protein": 41,
+   "carbs": 19,
    "fat": 28,
    "per": "serving",
    "count": 4
@@ -54714,11 +54872,12 @@
    {
     "key": "laksa-paste",
     "name": "Laksa paste",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 3.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "3 tbsp laksa paste"
+    "raw": "3 tbsp laksa paste",
+    "g": 45.0
    },
    {
     "key": "chicken-stock",
@@ -54833,9 +54992,9 @@
    "fish"
   ],
   "nutrition": {
-   "kcal": 440,
-   "protein": 58,
-   "carbs": 11,
+   "kcal": 460,
+   "protein": 59,
+   "carbs": 12,
    "fat": 19,
    "per": "serving",
    "count": 4
@@ -55557,7 +55716,7 @@
     "aisle": "Frozen",
     "qty": 300.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "300 g broccoli or green beans, steamed, to serve",
     "g": 300.0
    }
@@ -55567,10 +55726,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 420,
-   "protein": 59,
-   "carbs": 19,
-   "fat": 12,
+   "kcal": 440,
+   "protein": 60,
+   "carbs": 24,
+   "fat": 13,
    "per": "serving",
    "count": 4
   },
@@ -55840,7 +55999,16 @@
     "aisle": "Fruit & veg",
     "qty": null,
     "unit": "",
-    "optional": false,
+    "optional": true,
+    "raw": "Fresh mint or dill"
+   },
+   {
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
     "raw": "Fresh mint or dill"
    }
   ],
@@ -57269,7 +57437,16 @@
     "aisle": "Fruit & veg",
     "qty": null,
     "unit": "",
-    "optional": false,
+    "optional": true,
+    "raw": "Fresh mint or dill"
+   },
+   {
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
     "raw": "Fresh mint or dill"
    }
   ],
@@ -57704,13 +57881,14 @@
     "g": 40.0
    },
    {
-    "key": "chopped-fresh-dill",
-    "name": "Chopped fresh dill",
-    "aisle": null,
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
     "qty": 2.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "2 tbsp chopped fresh dill"
+    "raw": "2 tbsp chopped fresh dill",
+    "g": 2.0
    },
    {
     "key": "salt",
@@ -57751,13 +57929,14 @@
     "g": 20.0
    },
    {
-    "key": "chopped-fresh-dill",
-    "name": "Chopped fresh dill",
-    "aisle": null,
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
     "qty": 1.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "1 tbsp chopped fresh dill"
+    "raw": "1 tbsp chopped fresh dill",
+    "g": 1.0
    }
   ],
   "tags": [
@@ -58673,11 +58852,12 @@
    {
     "key": "peri-peri-seasoning",
     "name": "Peri-peri seasoning",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 2.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "2 tbsp peri-peri seasoning"
+    "raw": "2 tbsp peri-peri seasoning",
+    "g": 14.0
    },
    {
     "key": "lemon",
@@ -58774,10 +58954,10 @@
    "chicken"
   ],
   "nutrition": {
-   "kcal": 510,
-   "protein": 54,
-   "carbs": 15,
-   "fat": 26,
+   "kcal": 520,
+   "protein": 55,
+   "carbs": 17,
+   "fat": 27,
    "per": "serving",
    "count": 4
   },
@@ -59031,7 +59211,7 @@
     "aisle": "Fruit & veg",
     "qty": 3.0,
     "unit": "",
-    "optional": true,
+    "optional": false,
     "raw": "3 courgettes, spiralised or sliced, to serve",
     "g": 600.0
    }
@@ -59041,10 +59221,10 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 400,
-   "protein": 44,
-   "carbs": 14,
-   "fat": 18,
+   "kcal": 430,
+   "protein": 46,
+   "carbs": 19,
+   "fat": 19,
    "per": "serving",
    "count": 4
   },
@@ -59518,7 +59698,7 @@
     "aisle": "Fruit & veg",
     "qty": 120.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "120 g rocket or salad leaves, to serve",
     "g": 120.0
    }
@@ -59528,9 +59708,9 @@
    "mince"
   ],
   "nutrition": {
-   "kcal": 400,
+   "kcal": 410,
    "protein": 44,
-   "carbs": 16,
+   "carbs": 17,
    "fat": 19,
    "per": "serving",
    "count": 4
@@ -59790,13 +59970,14 @@
     "g": 20.0
    },
    {
-    "key": "chopped-fresh-dill",
-    "name": "Chopped fresh dill",
-    "aisle": null,
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
     "qty": 1.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "1 tbsp chopped fresh dill"
+    "raw": "1 tbsp chopped fresh dill",
+    "g": 1.0
    },
    {
     "key": "lettuce",
@@ -60670,13 +60851,14 @@
     "g": 1000.0
    },
    {
-    "key": "chinese-five-spice",
+    "key": "five-spice",
     "name": "Chinese five-spice",
-    "aisle": null,
+    "aisle": "Pantry: check first",
     "qty": 2.0,
     "unit": "tsp",
     "optional": false,
-    "raw": "2 tsp Chinese five-spice"
+    "raw": "2 tsp Chinese five-spice",
+    "g": 5.0
    },
    {
     "key": "garlic",
@@ -60783,7 +60965,7 @@
   "nutrition": {
    "kcal": 470,
    "protein": 56,
-   "carbs": 12,
+   "carbs": 13,
    "fat": 23,
    "per": "serving",
    "count": 4
@@ -61391,13 +61573,14 @@
     "g": 900.0
    },
    {
-    "key": "ras-el-hanout-or-moroccan-seasoning",
-    "name": "Ras el hanout or moroccan seasoning",
-    "aisle": null,
+    "key": "ras-el-hanout",
+    "name": "Ras el hanout or Moroccan seasoning",
+    "aisle": "Pantry: check first",
     "qty": 2.0,
     "unit": "tbsp",
     "optional": false,
-    "raw": "2 tbsp ras el hanout or Moroccan seasoning"
+    "raw": "2 tbsp ras el hanout or Moroccan seasoning",
+    "g": 14.0
    },
    {
     "key": "onion",
@@ -61495,7 +61678,7 @@
     "aisle": "Fruit & veg",
     "qty": 600.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "600 g cauliflower, to serve",
     "g": 600.0
    },
@@ -61522,10 +61705,10 @@
    "lamb"
   ],
   "nutrition": {
-   "kcal": 430,
-   "protein": 51,
-   "carbs": 15,
-   "fat": 18,
+   "kcal": 480,
+   "protein": 54,
+   "carbs": 25,
+   "fat": 19,
    "per": "serving",
    "count": 4
   },
@@ -62202,8 +62385,8 @@
     "g": 5.0
    },
    {
-    "key": "fennel-seeds",
-    "name": "Fennel seeds",
+    "key": "caraway-seeds",
+    "name": "Caraway seeds",
     "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tsp",
@@ -62467,8 +62650,8 @@
     "g": 250.0
    },
    {
-    "key": "wine",
-    "name": "Wine (for cooking)",
+    "key": "wine-vinegar",
+    "name": "Wine vinegar (red or white)",
     "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tbsp",
@@ -62512,7 +62695,7 @@
     "aisle": "Frozen",
     "qty": 300.0,
     "unit": "g",
-    "optional": true,
+    "optional": false,
     "raw": "300 g green beans, to serve",
     "g": 300.0
    }
@@ -62521,9 +62704,9 @@
    "lamb"
   ],
   "nutrition": {
-   "kcal": 510,
-   "protein": 50,
-   "carbs": 20,
+   "kcal": 530,
+   "protein": 51,
+   "carbs": 25,
    "fat": 27,
    "per": "serving",
    "count": 4
@@ -64873,8 +65056,8 @@
     "g": 5.0
    },
    {
-    "key": "wine",
-    "name": "Wine (for cooking)",
+    "key": "wine-vinegar",
+    "name": "Wine vinegar (red or white)",
     "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tbsp",
@@ -65376,7 +65559,7 @@
     "aisle": "Fruit & veg",
     "qty": 2.0,
     "unit": "",
-    "optional": true,
+    "optional": false,
     "raw": "2 spring onions, sliced, to serve",
     "g": 30.0
    }
@@ -65385,7 +65568,7 @@
   "nutrition": {
    "kcal": 320,
    "protein": 7,
-   "carbs": 63,
+   "carbs": 64,
    "fat": 5,
    "per": "serving",
    "count": 4
@@ -67355,7 +67538,7 @@
     "aisle": "Dairy, eggs & chilled",
     "qty": 1.0,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1 cup grated tasty cheese, plus ¼ cup to top",
     "g": 100.0
    },
@@ -67380,10 +67563,10 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 170,
-   "protein": 7,
-   "carbs": 15,
-   "fat": 10,
+   "kcal": 270,
+   "protein": 13,
+   "carbs": 16,
+   "fat": 18,
    "per": "serving",
    "count": 4
   },
@@ -70094,8 +70277,8 @@
    },
    {
     "key": "chives",
-    "name": "Chives",
-    "aisle": null,
+    "name": "Fresh chives",
+    "aisle": "Fruit & veg",
     "qty": null,
     "unit": "",
     "optional": true,
@@ -70482,9 +70665,9 @@
     "raw": "Salt, pepper, mixed dried herbs"
    },
    {
-    "key": "mixed-dried-herbs",
-    "name": "Mixed dried herbs",
-    "aisle": null,
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
     "qty": null,
     "unit": "",
     "optional": true,
@@ -72374,7 +72557,16 @@
     "aisle": "Pantry: check first",
     "qty": null,
     "unit": "",
-    "optional": false,
+    "optional": true,
+    "raw": "Black pepper and dill"
+   },
+   {
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
     "raw": "Black pepper and dill"
    }
   ],
@@ -72584,6 +72776,15 @@
     "g": 80.0
    },
    {
+    "key": "chives",
+    "name": "Fresh chives",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Chives or spring onion, to serve"
+   },
+   {
     "key": "spring-onion",
     "name": "Spring onions",
     "aisle": "Fruit & veg",
@@ -72767,6 +72968,15 @@
     "optional": false,
     "raw": "½ tsp chilli flakes",
     "g": 1.2
+   },
+   {
+    "key": "dill",
+    "name": "Fresh dill",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Dill or parsley, to serve"
    },
    {
     "key": "parsley",
@@ -73262,9 +73472,9 @@
     "raw": "Salt, pepper, dried herbs or chilli flakes"
    },
    {
-    "key": "dried-herbs",
-    "name": "Dried herbs",
-    "aisle": null,
+    "key": "mixed-herbs",
+    "name": "Mixed herbs",
+    "aisle": "Pantry: check first",
     "qty": null,
     "unit": "",
     "optional": true,
@@ -73626,6 +73836,24 @@
     "key": "smoked-paprika",
     "name": "Smoked paprika",
     "aisle": "Pantry: check first",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Smoked paprika and chopped chives or spring onion, to garnish"
+   },
+   {
+    "key": "chives",
+    "name": "Fresh chives",
+    "aisle": "Fruit & veg",
+    "qty": null,
+    "unit": "",
+    "optional": true,
+    "raw": "Smoked paprika and chopped chives or spring onion, to garnish"
+   },
+   {
+    "key": "spring-onion",
+    "name": "Spring onions",
+    "aisle": "Fruit & veg",
     "qty": null,
     "unit": "",
     "optional": true,
@@ -75919,13 +76147,13 @@
    },
    {
     "key": "pita",
-    "name": "Pita bread",
+    "name": "Pita or flatbreads",
     "aisle": "Bread & wraps",
     "qty": 4.0,
     "unit": "",
     "optional": false,
     "raw": "4 pita breads (or wraps)",
-    "g": 240.0
+    "g": 312.0
    },
    {
     "key": "olive-oil",
@@ -75950,9 +76178,9 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 270,
-   "protein": 11,
-   "carbs": 38,
+   "kcal": 320,
+   "protein": 13,
+   "carbs": 48,
    "fat": 7,
    "per": "serving",
    "count": 4
@@ -77722,13 +77950,14 @@
     "g": 20.0
    },
    {
-    "key": "granola",
-    "name": "Granola",
-    "aisle": "Pasta, rice & grains",
+    "key": "oat-biscuits",
+    "name": "Plain oat biscuits",
+    "aisle": "Bread & wraps",
     "qty": 4.0,
     "unit": "",
     "optional": false,
-    "raw": "4 plain oat biscuits (or 40 g granola), crushed"
+    "raw": "4 plain oat biscuits (or 40 g granola), crushed",
+    "g": 40.0
    },
    {
     "key": "berries",
@@ -77743,10 +77972,10 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 240,
-   "protein": 20,
-   "carbs": 24,
-   "fat": 7,
+   "kcal": 280,
+   "protein": 21,
+   "carbs": 31,
+   "fat": 9,
    "per": "serving",
    "count": 4
   },
@@ -79814,7 +80043,7 @@
     "aisle": "Dairy, eggs & chilled",
     "qty": 1.0,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1 cup grated tasty cheddar (plus extra to top)",
     "g": 100.0
    },
@@ -79882,10 +80111,10 @@
    "pork"
   ],
   "nutrition": {
-   "kcal": 170,
-   "protein": 5,
-   "carbs": 20,
-   "fat": 7,
+   "kcal": 200,
+   "protein": 8,
+   "carbs": 21,
+   "fat": 9,
    "per": "serving",
    "count": 12
   },
@@ -80714,7 +80943,7 @@
     "aisle": "Dairy, eggs & chilled",
     "qty": 1.0,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "1 cup grated tasty cheddar (plus extra to top)",
     "g": 100.0
    },
@@ -80731,10 +80960,10 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 230,
-   "protein": 6,
+   "kcal": 270,
+   "protein": 8,
    "carbs": 32,
-   "fat": 8,
+   "fat": 11,
    "per": "serving",
    "count": 11.0
   },
@@ -81243,7 +81472,7 @@
     "aisle": "Dairy, eggs & chilled",
     "qty": 0.75,
     "unit": "cup",
-    "optional": true,
+    "optional": false,
     "raw": "¾ cup grated tasty cheddar, plus extra to top",
     "g": 75.0
    },
@@ -81260,10 +81489,10 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 190,
-   "protein": 5,
+   "kcal": 220,
+   "protein": 7,
    "carbs": 27,
-   "fat": 7,
+   "fat": 9,
    "per": "serving",
    "count": 12
   },
@@ -81357,14 +81586,14 @@
   ],
   "shop": [
    {
-    "key": "bread",
-    "name": "Bread",
+    "key": "bread-loaf",
+    "name": "Unsliced loaf (vienna or round)",
     "aisle": "Bread & wraps",
     "qty": 1.0,
     "unit": "",
     "optional": false,
     "raw": "1 unsliced round or vienna loaf",
-    "g": 35.0
+    "g": 450.0
    },
    {
     "key": "butter",
@@ -81409,10 +81638,10 @@
   ],
   "tags": [],
   "nutrition": {
-   "kcal": 190,
-   "protein": 7,
-   "carbs": 4,
-   "fat": 16,
+   "kcal": 400,
+   "protein": 15,
+   "carbs": 44,
+   "fat": 18,
    "per": "serving",
    "count": 6
   },
@@ -81986,21 +82215,21 @@
     "g": 125.0
    },
    {
-    "key": "corn",
-    "name": "Corn (frozen or canned)",
-    "aisle": "Frozen",
-    "qty": 1.0,
-    "unit": "can",
+    "key": "creamed-corn",
+    "name": "Creamed corn (can)",
+    "aisle": "Cans, jars & pulses",
+    "qty": 440.0,
+    "unit": "g",
     "optional": false,
     "raw": "440 g can creamed corn or whole kernel corn",
-    "g": 300.0
+    "g": 440.0
    }
   ],
   "tags": [],
   "nutrition": {
    "kcal": 100,
    "protein": 4,
-   "carbs": 15,
+   "carbs": 18,
    "fat": 2,
    "per": "serving",
    "count": 13.5
@@ -84885,15 +85114,6 @@
     "key": "parmesan",
     "name": "Parmesan",
     "aisle": "Dairy, eggs & chilled",
-    "qty": null,
-    "unit": "",
-    "optional": true,
-    "raw": "Extra grated cheese or parmesan, for topping"
-   },
-   {
-    "key": "for-topping",
-    "name": "For topping",
-    "aisle": null,
     "qty": null,
     "unit": "",
     "optional": true,
@@ -88360,14 +88580,14 @@
     "g": 2.5
    },
    {
-    "key": "basil",
-    "name": "Fresh basil",
-    "aisle": "Fruit & veg",
+    "key": "dried-basil",
+    "name": "Dried basil",
+    "aisle": "Pantry: check first",
     "qty": 1.0,
     "unit": "tsp",
     "optional": false,
     "raw": "1 tsp each dried basil, rosemary and thyme",
-    "g": 1.0
+    "g": 2.5
    }
   ],
   "tags": [],

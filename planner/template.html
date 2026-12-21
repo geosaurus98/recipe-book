@@ -582,14 +582,20 @@ function sanitize(s) {
   out.eaters = [1, 2, 3, 4, 5, 6].includes(out.eaters) ? out.eaters : 2;
   const meals = Array.isArray(out.meals) ? out.meals.filter(m => m && m.key && TYPE_CHOICES.includes(m.type)).slice(0, MAX_MEALS) : [];
   out.meals = meals.length ? meals : clone(DEFAULT_MEALS);
+  // A meal that was filled in on one phone while another took it off the week
+  // comes back, rather than the recipe vanishing.
+  for (const [k, id] of Object.entries(out.slots || {}))
+    if (id && /^m\w+$/.test(k) && out.meals.length < MAX_MEALS && !out.meals.some(m => m.key === k)) out.meals.push({ key: k, type: TYPE_CHOICES[0] });
   syncSlots(out);
-  out.slots = Object.fromEntries(SLOTS.map(sl => [sl.key, (out.slots || {})[sl.key] || null]));
-  for (const k of Object.keys(out.slots)) if (out.slots[k] && !BY_ID[out.slots[k]]) out.slots[k] = null;
-  out.extras = (out.extras || []).filter(id => BY_ID[id]);
+  // Recipes this copy of the app doesn't know are kept: another phone may
+  // have a newer version. plannedIds() leaves them out of lists and totals.
+  const idOrNull = id => typeof id === "string" && id ? id : null;
+  out.slots = Object.fromEntries(SLOTS.map(sl => [sl.key, idOrNull((out.slots || {})[sl.key])]));
+  out.extras = [...new Set((out.extras || []).filter(idOrNull))];
   out.cooked = out.cooked || {}; out.checked = out.checked || {}; out.scale = out.scale || {};
   out.fav = out.fav || {}; out.rating = out.rating || {}; out.log = out.log || {}; out.pantry = out.pantry || {};
   out.days = out.days || {}; out.dinner = /^\d\d:\d\d$/.test(out.dinner || "") ? out.dinner : "18:30";
-  out.history = (out.history || []).slice(0, 12);
+  out.history = (out.history || []).filter(h => h && h.week && Array.isArray(h.ids)).sort((a, b) => b.week.localeCompare(a.week)).slice(0, 12);
   if (!out.lastWeek || typeof out.lastWeek !== "object") delete out.lastWeek;
   return out;
 }
@@ -603,51 +609,81 @@ function saveLocal() {
 }
 
 let saveTimer = null, saving = false, dirty = false;
+// Every change is on the phone before anything else happens, so closing the
+// app or losing signal never loses it. Sending it on comes after.
 function commit(mutator) {
   mutator(state);
   state.example = false;
+  saveLocal();
   render();
   dirty = true;
-  clearTimeout(saveTimer);
-  saveTimer = setTimeout(flush, 500);
+  queueFlush(500);
 }
+function queueFlush(ms) { clearTimeout(saveTimer); saveTimer = setTimeout(flush, ms); }
 async function flush() {
+  clearTimeout(saveTimer);
+  if (SYNC && householdCode()) {
+    dirty = false;
+    if (fb) await pushShared(); else { setSync(OFFLINE); reconnect(); }
+    return;
+  }
   if (!dirty) return;
-  if (saving) { saveTimer = setTimeout(flush, 300); return; }
+  if (saving) { queueFlush(300); return; }
   dirty = false;
-  if (fb && saveMode === "shared") {
-    saving = true;
-    saveLocal();
-    setSync("Saving…");
-    try { await pushShared(); setSync("Shared · up to date"); }
-    catch { dirty = true; setSync("Couldn't sync — will retry"); saveTimer = setTimeout(flush, 5000); }
-    finally { saving = false; }
-  } else if (store && saveMode === "db") {
+  if (store && saveMode === "db") {
     saving = true;
     setSync("Saving…");
     try { await store.set(clone(state)); setSync("Synced across your devices"); }
     catch (e) {
-      if (e && e.code === "unavailable") { dirty = true; saveTimer = setTimeout(flush, 1500 + Math.random() * 1000); }
-      else { saveMode = "local"; saveLocal(); setSync("Saved on this device only"); }
+      if (e && e.code === "unavailable") { dirty = true; queueFlush(1500 + Math.random() * 1000); }
+      else { saveMode = "local"; setSync("Saved on this device only"); }
     } finally { saving = false; }
   } else {
     setSync(saveLocal() ? "Saved on this device" : "Not saved — storage is blocked");
   }
 }
+// Leaving the app: send what's waiting now rather than after the half second.
+addEventListener("pagehide", flush);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flush(); else reconnect(); });
+addEventListener("online", () => reconnect());
 function setSync(t) { document.getElementById("sync").textContent = t; }
 
 // ─── Sharing between people (Firebase Firestore) ────────────────────────────
 // Everyone with the household link reads and writes households/{code}. The
-// code is 24 random characters, so the link is the key. Changes go up as
-// small field updates (one ticked item, one rating) so two people editing at
-// once don't overwrite each other. The device copy in localStorage stays as
-// a backup and for offline use.
+// code is 24 random characters, so the link is the key.
+//
+// The phone keeps two copies: the plan as it is here (LOCAL_KEY) and the plan
+// as the household last had it (BASE_KEY). The difference between them is
+// what still has to be sent, so it survives closing the app with no signal.
+// When the household's plan arrives, that difference is put back on top of it
+// (receive), then sent as small updates: one meal, one tick, one extra.
 const SYNC = /*SYNC*/null;
 const FIREBASE_VERSION = "10.12.2";
 const HOUSE_KEY = "george-meal-planner-household";
-const MAP_KEYS = ["checked", "cooked", "scale", "fav", "rating", "log", "pantry", "days", "leftovers", "prices", "custom"];
-let fb = null;          // { fs, ref } once connected
-let lastSynced = null;  // the state as the server last saw it
+const BASE_KEY = LOCAL_KEY + "-synced";     // { code, state }
+const BACKUP_KEY = LOCAL_KEY + "-backup";   // [{ date, state }], newest first
+const OTHER_CACHE_KEY = LOCAL_KEY + "-other", UNTICK_KEY = LOCAL_KEY + "-unticks";
+const OFFLINE = "Offline: saved on this phone, will sync";
+// Parts of the plan sent one entry at a time, and lists sent one item at a time.
+const MAP_KEYS = ["slots", "prefs", "checked", "cooked", "scale", "fav", "rating", "log", "pantry", "days", "leftovers", "prices", "custom"];
+const LIST_KEYS = ["meals", "extras", "waste", "history"];
+let fb = null;          // { fs, ref, live, stop } once connected
+let lastSynced = null;  // the plan as the household last had it
+function readKey(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }
+function writeKey(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }
+function saveBase() { writeKey(BASE_KEY, { code: householdCode(), state: lastSynced }); }
+// Joining, stopping: nothing is waiting to be sent to the old household.
+function forgetBase() {
+  lastSynced = null;
+  for (const p of Object.values(PROFILES)) for (const k of ["-synced", "-other", "-unticks"]) writeKey("george-meal-planner" + p.suffix + k, null);
+}
+function backups() { const b = readKey(BACKUP_KEY); return Array.isArray(b) ? b.filter(x => x && x.state) : []; }
+function backUp(plan) {
+  if (!plan || plan.example) return;
+  const kept = backups();
+  if (kept[0] && same(kept[0].state, plan)) return;
+  writeKey(BACKUP_KEY, [{ date: todayISO(), state: clone(plan) }, ...kept].slice(0, 3));
+}
 function householdCode() { try { return localStorage.getItem(HOUSE_KEY); } catch { return null; } }
 function setHouseholdCode(c) { try { if (c) localStorage.setItem(HOUSE_KEY, c); else localStorage.removeItem(HOUSE_KEY); } catch {} }
 function newHouseholdCode() {
@@ -656,16 +692,67 @@ function newHouseholdCode() {
 }
 function shareLink(code) { return `${location.origin}${location.pathname}#join=${code}&as=${PROFILE}`; }
 
-// [[path...], value] for every part of the state that changed.
+// The household's copy comes back with its keys in a different order, so
+// compare with them sorted. Missing and undefined count as the same.
+function canon(x) {
+  return JSON.stringify(x, (k, v) => v && typeof v === "object" && !Array.isArray(v) ? Object.fromEntries(Object.keys(v).sort().map(n => [n, v[n]])) : v);
+}
+function same(a, b) { return canon(a) === canon(b); }
+// [[path...], value] for every part of the state that changed. Lists also get
+// a third entry, { add, remove }.
 function diffState(a, b) {
   const out = [];
   for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) {
     if (MAP_KEYS.includes(k) && a[k] && b[k]) {
       for (const sk of new Set([...Object.keys(a[k]), ...Object.keys(b[k])]))
-        if (JSON.stringify(a[k][sk]) !== JSON.stringify(b[k][sk])) out.push([[k, sk], b[k][sk]]);
-    } else if (JSON.stringify(a[k]) !== JSON.stringify(b[k])) out.push([[k], b[k]]);
+        if (!same(a[k][sk], b[k][sk])) out.push([[k, sk], b[k][sk]]);
+    } else if (LIST_KEYS.includes(k) && Array.isArray(a[k]) && Array.isArray(b[k])) {
+      const had = new Set(a[k].map(canon)), has = new Set(b[k].map(canon));
+      const add = b[k].filter(x => !had.has(canon(x))), remove = a[k].filter(x => !has.has(canon(x)));
+      // Changing a meal's type has to keep its place, so that sends the list.
+      if (k === "meals" && add.length && remove.length) out.push([[k], b[k]]);
+      else if (add.length || remove.length) out.push([[k], b[k], { add, remove }]);
+    } else if (!same(a[k], b[k])) out.push([[k], b[k]]);
   }
   return out;
+}
+function applyOps(target, ops) {
+  for (const [[k, sk], raw, list] of ops) {
+    const value = raw === undefined ? undefined : clone(raw);
+    if (list) {
+      const gone = new Set(list.remove.map(canon));
+      const kept = (target[k] || []).filter(x => !gone.has(canon(x))), have = new Set(kept.map(canon));
+      target[k] = [...kept, ...clone(list.add).filter(x => !have.has(canon(x)))];
+    } else {
+      const at = sk === undefined ? target : (target[k] = target[k] || {}), key = sk === undefined ? k : sk;
+      if (value === undefined) delete at[key]; else at[key] = value;
+    }
+  }
+  return target;
+}
+function unsent() { return lastSynced ? diffState(lastSynced, state) : []; }
+
+// The household's plan has arrived: put this phone's unsent changes on top.
+function receive(data) {
+  const before = canon(state);
+  let mine = unsent();
+  const first = !lastSynced, was = lastSynced && lastSynced.week, local = state;
+  lastSynced = clone(sanitize(clone(data)));
+  if (first) {
+    // This phone has never synced with this household (it just joined, or it
+    // last synced before unsent changes were tracked). The household's plan
+    // wins and the phone's own is kept as a backup.
+    if (!same(local, lastSynced)) backUp(local);
+  } else if (lastSynced.week !== was && local.week === was) {
+    // Someone started a new week meanwhile: ticks for the old one are done with.
+    mine = mine.filter(([[k]]) => k !== "checked" && k !== "cooked");
+  }
+  const merged = applyOps(clone(lastSynced), mine);
+  // This phone started the new week: drop ticks others added to the old one.
+  if (!first && local.week !== was && lastSynced.week === was) for (const k of ["checked", "cooked"]) merged[k] = clone(local[k]);
+  state = sanitize(merged);
+  saveLocal(); saveBase();
+  if (canon(state) !== before) render();
 }
 
 async function startSharing(code, { upload = false } = {}) {
@@ -673,37 +760,79 @@ async function startSharing(code, { upload = false } = {}) {
   const base = `https://www.gstatic.com/firebasejs/${FIREBASE_VERSION}`;
   const [{ initializeApp }, fs] = await Promise.all([import(`${base}/firebase-app.js`), import(`${base}/firebase-firestore.js`)]);
   const ref = fs.doc(fs.getFirestore(initializeApp(SYNC)), "households", code + SUFFIX);
-  const snap = await fs.getDoc(ref);
-  if (upload || !snap.exists()) {
-    await fs.setDoc(ref, { state: clone(state), updated: fs.serverTimestamp() });
-    lastSynced = clone(state);
-  }
-  fb = { fs, ref };
+  const create = async () => {
+    const sent = clone(state);
+    await fs.setDoc(ref, { state: sent, updated: fs.serverTimestamp() });
+    lastSynced = sent;
+    saveBase();
+  };
+  if (upload) await Promise.race([create(), new Promise((_, no) => setTimeout(() => no(new Error("timed out")), 15000))]);
+  const conn = fb = { fs, ref, live: false, settled: false, stop: () => {} };
   saveMode = "shared";
-  watchOther(fs, ref);
-  fs.onSnapshot(ref, snapshot => {
-    if (snapshot.metadata.hasPendingWrites || dirty || saving) return;
+  const stopOther = watchOther(fs, ref);
+  const stopMine = fs.onSnapshot(ref, { includeMetadataChanges: true }, snapshot => {
+    if (fb !== conn) return;
+    const { fromCache, hasPendingWrites } = snapshot.metadata;
+    conn.live = !fromCache;
+    if (hasPendingWrites) return;
     const data = snapshot.data();
-    if (!data || !data.state) return;
-    state = sanitize(data.state);
-    lastSynced = clone(state);
-    saveLocal();
-    render();
-    setSync("Shared · up to date");
-  }, () => { saveMode = "local"; fb = null; setSync("Sharing paused — saved on this device"); });
+    if (data && data.state) { conn.settled = true; receive(data.state); }
+    else if (!fromCache && !saving) {  // nobody has saved this planner to the household yet
+      saving = true;
+      create().then(() => queueFlush(100), disconnect).finally(() => { saving = false; });
+      return;
+    }
+    if (joining && !fromCache) { joining = false; toast("Joined the shared planner"); }
+    if (fromCache) setSync(OFFLINE); else { flush(); sendUnticks(); }
+  }, () => { disconnect(); setSync(OFFLINE); });
+  conn.stop = () => { stopMine && stopMine(); stopOther && stopOther(); };
+}
+let joining = false, connecting = false, retryTimer = null;
+function disconnect() {
+  if (fb) fb.stop();
+  fb = null; otherRef = null; saveMode = "local";
+  clearTimeout(retryTimer);
+  retryTimer = setTimeout(reconnect, 30000);
+}
+// Firestore gets itself back online once it has loaded; this is for when it
+// couldn't load, or gave up.
+async function reconnect() {
+  const code = SYNC && householdCode();
+  if (!code || fb || connecting) return;
+  connecting = true;
+  try { await startSharing(code); }
+  catch { disconnect(); setSync(OFFLINE); }
+  finally { connecting = false; }
 }
 
 async function pushShared() {
-  const { fs, ref } = fb;
-  const args = [];
-  for (const [path, value] of diffState(lastSynced || {}, state))
-    args.push(new fs.FieldPath("state", ...path), value === undefined ? fs.deleteField() : value);
-  if (!args.length) return;
-  const sent = clone(state);
+  if (saving) return;  // whatever is left goes when this one lands
+  if (!fb.live || !lastSynced) { setSync(OFFLINE); return; }
+  const { fs, ref } = fb, conn = fb, ops = clone(unsent().map(([path, value, list]) => ({ path, value, list }))).map(o => o.list ? [o.path, o.value, o.list] : [o.path, o.value]);
+  if (!ops.length) { setSync("Shared · up to date"); return; }
+  saving = true;
+  conn.settled = false;
+  setSync("Saving…");
   const slow = setTimeout(() => setSync("Waiting for signal to sync…"), 4000);
-  try { await fs.updateDoc(ref, ...args, "updated", fs.serverTimestamp()); }
-  finally { clearTimeout(slow); }
-  lastSynced = sent;
+  // A field can only be named once in an update, so a list that both loses
+  // and gains items takes two.
+  const updates = [[], []];
+  for (const [path, value, list] of ops) {
+    const field = new fs.FieldPath("state", ...path);
+    if (!list) updates[0].push(field, value === undefined ? fs.deleteField() : value);
+    else {
+      if (list.remove.length) updates[0].push(field, fs.arrayRemove(...list.remove));
+      if (list.add.length) updates[list.remove.length ? 1 : 0].push(field, fs.arrayUnion(...list.add));
+    }
+  }
+  let ok = true;
+  try {
+    await Promise.all(updates.filter(u => u.length).map(u => fs.updateDoc(ref, ...u, "updated", fs.serverTimestamp())));
+    if (!conn.settled) { applyOps(lastSynced, ops); saveBase(); }
+    setSync("Shared · up to date");
+  } catch { ok = false; setSync("Couldn't sync — will retry"); }
+  finally { clearTimeout(slow); saving = false; }
+  if (unsent().length) queueFlush(ok ? 100 : 5000);
 }
 
 // ─── Cooking mode ───────────────────────────────────────────────────────────
@@ -845,14 +974,20 @@ function cookGo(delta) {
 
 function shareDialog() {
   const code = householdCode();
-  const body = fb && code
-    ? `<p>Send this link to anyone who should share the planner. You'll both see the same week, ticks and ratings as they change.</p>
+  const saved = backups();
+  const earlier = !saved.length ? "" : code
+    ? `<p class="muted-note">This phone also has ${saved.length === 1 ? "an earlier plan" : "earlier plans"} saved from before it was shared (${saved.map(b => esc(prettyWeek(b.date))).join(", ")}). Stop sharing to bring ${saved.length === 1 ? "it" : "one"} back.</p>`
+    : `<p>Bring back a plan this phone had before it was shared, with its favourites, ratings and pantry:</p>
+       <div class="sheet-actions">${saved.map((b, i) => `<button class="btn" data-act="backup-restore" data-i="${i}">Plan from ${esc(prettyWeek(b.date))}</button>`).join("")}</div>`;
+  const body = code
+    ? `${fb && fb.live ? "" : `<p><strong>Can't reach the shared planner right now.</strong> Your changes are saved on this phone and will sync when there's signal.</p>`}
+       <p>Send this link to anyone who should share the planner. You'll both see the same week, ticks and ratings as they change.</p>
        <input class="share-link" id="share-link" readonly value="${esc(shareLink(code))}" aria-label="Share link">
        <p class="muted-note">The link opens ${esc(PROFILES[PROFILE].name)}'s planner. Each person can switch with "Planning for" at the top; George's and GP's weeks are kept separate.</p>
        <div class="sheet-actions"><button class="btn primary" data-act="share-send">Share link</button><button class="btn" data-act="share-copy">Copy</button><button class="btn ghost" data-act="share-stop">Stop sharing on this device</button></div>
-       <p style="margin-top:12px">Anyone with the link can see and change the planner, so only send it to people you plan meals with.</p>`
+       <p style="margin-top:12px">Anyone with the link can see and change the planner, so only send it to people you plan meals with.</p>${earlier}`
     : `<p>Share this planner so someone else sees the same week, ticks off the same shopping list and adds their own ratings. Your current week and favourites are shared too.</p>
-       <div class="sheet-actions"><button class="btn primary" data-act="share-start">Start sharing</button></div>`;
+       <div class="sheet-actions"><button class="btn primary" data-act="share-start">Start sharing</button></div>${earlier}`;
   return `<div class="overlay" data-act="close-overlay">
     <article class="sheet share-sheet" role="dialog" aria-modal="true" aria-labelledby="share-title">
       <div class="sheet-head">
@@ -871,13 +1006,18 @@ async function connect() {
     document.getElementById("share-btn").hidden = false;
     const join = location.hash.match(/^#join=([a-z0-9]{20,})(&as=\w+)?$/);
     if (join) {
-      setHouseholdCode(join[1]);
       history.replaceState(null, "", location.pathname);
+      if (join[1] !== householdCode() && joinHousehold(join[1], local)) joining = true;
     }
     const code = householdCode();
     if (code) {
-      try { await startSharing(code); if (join) toast("Joined the shared planner"); return; }
-      catch { setSync("Couldn't reach the shared planner — saved on this device"); return; }
+      const base = readKey(BASE_KEY);
+      if (local && base && base.code === code && base.state) {
+        lastSynced = clone(sanitize(base.state));
+        state = sanitize(local);  // last, as it also sets up the meals
+      }
+      await reconnect();
+      return;
     }
   }
   let db = null;
@@ -893,6 +1033,15 @@ async function connect() {
   }, () => { saveMode = "local"; setSync("Saved on this device only"); });
 }
 
+// Joining swaps this phone's plan for the household's, so ask first and keep a copy.
+function joinHousehold(code, local) {
+  if (local && !local.example && !confirm("Join the shared planner? It replaces the plan, favourites and ratings on this phone. A copy of yours is kept: you can bring it back from Share after you stop sharing.")) return false;
+  backUp(local && sanitize(local));
+  forgetBase();
+  setHouseholdCode(code);
+  return true;
+}
+
 // ─── Helpers ────────────────────────────────────────────────────────────────
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
@@ -904,9 +1053,10 @@ function slotFor(r) {
   const fits = SLOTS.filter(sl => sl.chapters.includes(m));
   return (fits.find(sl => !state.slots[sl.key]) || fits[0] || {}).key || null;
 }
-function plannedIds() {
-  return [...Object.values(state.slots).filter(Boolean), ...state.extras];
-}
+// Everything on the plan, and the part of it this copy of the app has recipes for.
+function allPlannedIds() { return [...Object.values(state.slots).filter(Boolean), ...state.extras]; }
+function plannedIds() { return allPlannedIds().filter(id => BY_ID[id]); }
+const MISSING_RECIPE = "This phone doesn't have this recipe yet. Close and reopen the app to update it.";
 function recentIds() {
   return new Set(state.history.slice(0, 4).flatMap(h => h.ids));
 }
@@ -1102,6 +1252,52 @@ function amountText(parts, key) {
   return out.join(" + ");
 }
 
+// ─── Ticks ──────────────────────────────────────────────────────────────────
+// A tick keeps the amount that was bought, by unit: { g: 500, can: 2, n: 1 },
+// plus the total weight (w) when every amount can be weighed. If the plan then
+// needs more, the item comes back asking for the difference. Ticks saved as
+// plain true (before amounts were kept) count as bought.
+const LESS_MATTERS = 0.95;  // not worth another trip for the last 5%
+function needOf(parts, key) {
+  const need = {};
+  let w = 0, weighed = true;
+  for (const p of parts) {
+    if (p.qty == null) continue;
+    const u = TO_ML[p.unit] ? "ml" : p.unit || "n", g = itemGrams({ key, qty: p.qty, unit: p.unit });
+    need[u] = (need[u] || 0) + p.qty * (TO_ML[p.unit] || 1);
+    if (g == null) weighed = false; else w += g;
+  }
+  if (weighed && w) need.w = w;
+  for (const u of Object.keys(need)) need[u] = Math.round(need[u] * 100) / 100;
+  return need;
+}
+function addTicks(a, b) {
+  if (a === true || b === true) return true;
+  if (!a || !b) return a || b;
+  const sum = {};
+  for (const u of new Set([...Object.keys(a), ...Object.keys(b)])) if (u !== "w") sum[u] = (a[u] || 0) + (b[u] || 0);
+  if (a.w && b.w) sum.w = a.w + b.w;
+  return sum;
+}
+// What's still to buy, as amounts by unit, or null if the tick covers it.
+function stillNeeded(need, tick) {
+  if (tick === true) return null;
+  if (need.w && tick.w && tick.w >= need.w * LESS_MATTERS) return null;
+  const left = {};
+  for (const [u, n] of Object.entries(need)) if (u !== "w" && (tick[u] || 0) < n * LESS_MATTERS) left[u] = n - (tick[u] || 0);
+  return Object.keys(left).length ? left : null;
+}
+function leftText(left, key) {
+  return amountText(Object.entries(left).map(([u, qty]) => u === "ml" && !(qty >= 250) ? { qty: qty / 5, unit: "tsp" } : { qty, unit: u === "n" ? "" : u }), key);
+}
+function tickItem(key) {
+  const row = Object.values(shoppingList()).flat().find(x => x.key === key);
+  const theirs = otherTick(key), need = row ? needOf(row.parts, key.slice(5)) : {};
+  // On a combined list, only what the other tick doesn't already cover.
+  if (theirs && theirs !== true) for (const u of Object.keys(need)) need[u] = Math.max(0, Math.round((need[u] - (theirs[u] || 0)) * 100) / 100);
+  return need;
+}
+
 function shoppingList() {
   const rows = new Map();
   for (const src of listSources()) for (const id of src.ids) {
@@ -1126,7 +1322,11 @@ function shoppingList() {
   for (const row of rows.values()) {
     row.amount = amountText(row.parts, row.key.slice(5));
     row.atHome = !!state.pantry[row.key];
-    row.done = !!state.checked[row.key] || otherChecked(row.key);
+    const tick = addTicks(state.checked[row.key], otherTick(row.key));
+    // Spices and sauces are bought by the jar, so a tick covers any amount.
+    const left = tick && row.aisle !== "Pantry: check first" ? stillNeeded(needOf(row.parts, row.key.slice(5)), tick) : null;
+    row.done = !!tick && !left;
+    row.more = left ? `${leftText(left, row.key.slice(5))} more` : "";
     // Each planner's swaps, on its own list or for its share of a combined one.
     const mine = mySwaps()[row.key.slice(5)], theirs = otherSwaps()[row.key.slice(5)];
     const meName = mine || row.name;
@@ -1507,7 +1707,8 @@ function parseIngredient(text) {
   const name = t.replace(/\([^)]*\)/g, " ").split(/,|;| – /)[0].replace(/^of\s+/i, "").replace(/\s+/g, " ").trim();
   const low = " " + name.toLowerCase().replace(/s\b/g, "") + " ";
   const hit = knownList().find(k => low.includes(" " + k.match + " ") || low.includes(" " + k.match));
-  const optional = /optional|to serve|to taste/i.test(text);
+  // "to serve" with an amount is part of the meal, as in the book's recipes.
+  const optional = /\boptional\b/i.test(text) || (qty == null && /to (serve|taste|garnish|top|decorate)|for (serving|garnish|topping)/i.test(text));
   return hit ? { key: hit.key, name: hit.name, aisle: hit.aisle, qty, unit, optional, raw: text }
     : { key: "custom-" + name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), name: name ? name[0].toUpperCase() + name.slice(1) : text, aisle: aisleOf(text), qty, unit, optional, raw: text };
 }
@@ -1669,7 +1870,7 @@ function featureClick(act, el) {
   switch (act) {
     case "price-reset": commit(s => { delete s.prices[el.dataset.key]; }); return true;
     case "lo-n": commit(s => { const l = s.leftovers[lid]; if (l) { l.n = Math.max(0, l.n + Number(el.dataset.v)); if (!l.n) delete s.leftovers[lid]; } }); return true;
-    case "lo-del": commit(s => { const l = s.leftovers[lid]; if (l) s.waste = [...(s.waste || []), { date: todayISO(), id: l.id, n: l.n }].slice(-60); delete s.leftovers[lid]; }); return true;
+    case "lo-del": commit(s => { const l = s.leftovers[lid]; if (l) s.waste = [...(s.waste || []), { date: todayISO(), id: l.id, n: l.n, at: Date.now() }].slice(-60); delete s.leftovers[lid]; }); return true;
     case "lo-move": commit(s => {
       const l = s.leftovers[lid];
       if (!l) return;
@@ -1740,14 +1941,18 @@ let other = null;        // the other planner's state, or null
 let otherRef = null;     // its Firestore document when sharing
 let combine = (() => { try { return localStorage.getItem(COMBINE_KEY) === "1"; } catch { return false; } })();
 function loadOtherLocal() {
-  if (otherRef) return;
+  if (otherRef && other) return;
+  // Sharing with no signal: the other plan as it was last seen here.
+  if (householdCode()) { other = readKey(OTHER_CACHE_KEY); return; }
   try { const raw = localStorage.getItem("george-meal-planner" + PROFILES[OTHER].suffix); other = raw ? JSON.parse(raw) : null; } catch { other = null; }
 }
 function watchOther(fs, ref) {
   otherRef = fs.doc(ref.firestore, "households", householdCode() + PROFILES[OTHER].suffix);
-  fs.onSnapshot(otherRef, snap => {
+  return fs.onSnapshot(otherRef, snap => {
     const data = snap.data();
+    if (!data && snap.metadata.fromCache) return;
     other = data && data.state ? data.state : null;
+    writeKey(OTHER_CACHE_KEY, other);
     if (combine && ui.tab === "shop") render();
   }, () => { otherRef = null; });
 }
@@ -1762,15 +1967,26 @@ function listSources() {
   if (combineOn()) out.push({ who: OTHER, ids: otherIds(), scale: id => (other.scale && other.scale[id]) || 1 });
   return out;
 }
-function otherChecked(key) { return combineOn() && !!(other.checked && other.checked[key]); }
-async function otherUntick(key) {
+function otherTick(key) { return combineOn() && other.checked ? other.checked[key] : undefined; }
+function otherUntick(key) {
   if (!other || !other.checked || !other.checked[key]) return;
   delete other.checked[key];
-  if (otherRef && fb) {
-    try { await fb.fs.updateDoc(otherRef, new fb.fs.FieldPath("state", "checked", key), fb.fs.deleteField()); } catch {}
-  } else {
-    try { localStorage.setItem("george-meal-planner" + PROFILES[OTHER].suffix, JSON.stringify(other)); } catch {}
-  }
+  if (householdCode()) {
+    writeKey(OTHER_CACHE_KEY, other);
+    writeKey(UNTICK_KEY, [...new Set([...(readKey(UNTICK_KEY) || []), key])]);
+    sendUnticks();
+  } else writeKey("george-meal-planner" + PROFILES[OTHER].suffix, other);
+}
+// Unticks for the other planner, kept until the household has them.
+async function sendUnticks() {
+  const keys = readKey(UNTICK_KEY) || [];
+  if (!keys.length || !fb || !fb.live || !otherRef) return;
+  const { fs } = fb;
+  try {
+    await fs.updateDoc(otherRef, ...keys.flatMap(k => [new fs.FieldPath("state", "checked", k), fs.deleteField()]));
+    const left = (readKey(UNTICK_KEY) || []).filter(k => !keys.includes(k));
+    writeKey(UNTICK_KEY, left.length ? left : null);
+  } catch {}
 }
 function whoTag(row) {
   if (!combineOn()) return "";
@@ -2827,6 +3043,11 @@ function slotCard(s) {
     </article>`;
   }
   const r = BY_ID[id];
+  if (!r) return `<article class="slot empty" data-m="${s.m}">
+      ${slotHead(s)}
+      <p class="placeholder">${MISSING_RECIPE}</p>
+      <div class="row"><button class="btn small ghost" data-act="clear-slot" data-slot="${s.key}">Remove</button></div>
+    </article>`;
   const cooked = !!state.cooked[id];
   return `<article class="slot${cooked ? " is-cooked" : ""}" data-m="${s.m}">
     ${slotHead(s)}
@@ -2845,6 +3066,7 @@ function slotCard(s) {
 function renderWeek() {
   const extras = state.extras.map(id => {
     const r = BY_ID[id];
+    if (!r) return `<div class="extra-row"><span class="title">${MISSING_RECIPE}</span><button class="btn small ghost" data-act="remove-extra" data-id="${esc(id)}">Remove</button></div>`;
     return `<div class="extra-row" data-m="${r.chapter}">
       <span class="chip">${esc(CHAPTER_LABEL[r.chapter])}</span>
       <span class="title"><button data-act="open" data-id="${id}">${esc(r.title)}</button>${scaleOf(id) !== 1 ? ` <span class="times">${SCALE_LABEL[scaleOf(id)]}</span>` : ""}</span>
@@ -2879,7 +3101,7 @@ function renderWeek() {
       <button class="btn primary" data-act="new-week">Start next week</button>
     </div>
   </section>
-  ${state.lastWeek && !plannedIds().length ? `<p class="today undo-week">Started a new week by mistake? <button class="btn small primary" data-act="undo-week">Bring back the week of ${esc(prettyWeek(state.lastWeek.week))}</button></p>` : ""}
+  ${state.lastWeek && !allPlannedIds().length ? `<p class="today undo-week">Started a new week by mistake? <button class="btn small primary" data-act="undo-week">Bring back the week of ${esc(prettyWeek(state.lastWeek.week))}</button></p>` : ""}
   <section class="trio" aria-label="This week's meals">${SLOTS.map(slotCard).join("")}</section>
   ${renderLeftovers()}
   <section class="extras" aria-label="Extras">
@@ -2974,7 +3196,7 @@ function renderShop(groups) {
       const uses = x.uses.map(u => `<li><span class="from" data-m="${u.recipe.chapter}">${esc(u.recipe.title)}</span>${u.lines.map(l => esc(l)).join("; ")}</li>`).join("");
       return `<li class="${done ? "done" : ""}">
         <label><input type="checkbox" data-act="check" data-key="${esc(x.key)}" ${done ? "checked" : ""}>
-          <span class="txt"><span class="item-name">${esc(x.name)}</span>${whoTag(x)}${x.amount ? `<span class="amt">${esc(x.amount)}</span>` : ""}${x.optional ? `<span class="opt">optional</span>` : ""}</span>
+          <span class="txt"><span class="item-name">${esc(x.name)}</span>${whoTag(x)}${x.amount ? `<span class="amt">${esc(x.more || x.amount)}</span>` : ""}${x.more ? `<span class="opt">${esc(x.amount)} in all</span>` : ""}${x.optional ? `<span class="opt">optional</span>` : ""}</span>
         </label>
         <button class="have" data-act="have" data-key="${esc(x.key)}" title="Always have this at home">Have it</button>
         <details><summary>${x.uses.length === 1 ? esc(x.uses[0].recipe.title) : `${x.uses.length} recipes`}</summary><ul class="uses">${uses}</ul></details>
@@ -3022,11 +3244,13 @@ function renderSheet() {
   const view = ui.cook ? "" : ui.scan ? `scan:${ui.scan.stage}:${ui.scan.code || ""}` : ui.editing ? `edit:${ui.edit || "new"}` : ui.planning ? "plan" : "";
   if (view && root.dataset.view === view) return;
   root.dataset.view = view;
+  if (ui.cook && !BY_ID[ui.cook.id]) { ui.cook = null; stopHandsFree(); keepAwake(false); }
   if (ui.cook) { root.innerHTML = cookView(); speakIfNeeded(); return; }
   if (ui.planning) { root.innerHTML = plannerView(); return; }
   if (ui.prep) { root.innerHTML = prepView(); return; }
   if (ui.scan) { root.innerHTML = scanView(); if (ui.scan.stage === "camera") startScanner(); else document.getElementById("scan-grams")?.focus(); return; }
   if (ui.editing) { root.innerHTML = customForm(); document.getElementById("cf-title").focus({ preventScroll: true }); return; }
+  if (ui.open && !BY_ID[ui.open]) ui.open = null;  // deleted on another phone
   if (!ui.open) { root.innerHTML = ui.share ? shareDialog() : ""; return; }
   const r = BY_ID[ui.open];
   const target = ui.choosing || slotFor(r);
@@ -3099,8 +3323,10 @@ document.addEventListener("click", e => {
     case "share-start": {
       const code = newHouseholdCode();
       setHouseholdCode(code);
+      connecting = true;
       startSharing(code, { upload: true }).then(() => { renderSheet(); setSync("Shared · up to date"); })
-        .catch(() => { setHouseholdCode(null); toast("Couldn't start sharing — check your connection"); setSync("Saved on this device"); });
+        .catch(() => { setHouseholdCode(null); forgetBase(); toast("Couldn't start sharing — check your connection"); setSync("Saved on this device"); })
+        .finally(() => { connecting = false; });
       break;
     }
     case "share-send": {
@@ -3115,8 +3341,20 @@ document.addEventListener("click", e => {
       (navigator.clipboard ? navigator.clipboard.writeText(input.value) : Promise.reject()).then(() => toast("Link copied"), () => toast("Press Ctrl+C to copy"));
       break;
     }
+    case "backup-restore": {
+      const b = backups()[Number(el.dataset.i)];
+      if (!b || !confirm(`Replace the plan on this phone with the one from ${prettyWeek(b.date)}? A copy of the current one is kept.`)) break;
+      backUp(state);
+      const plan = clone(b.state);
+      commit(() => { state = sanitize(plan); });
+      ui.share = false; renderSheet();
+      toast("Your earlier plan is back");
+      break;
+    }
     case "share-stop":
+      if (unsent().length && !confirm("Some changes on this phone haven't reached the shared planner yet. Stop sharing anyway? They stay on this phone only.")) break;
       setHouseholdCode(null);
+      forgetBase();
       location.reload();
       break;
     case "shuffle-slot": {
@@ -3127,9 +3365,10 @@ document.addEventListener("click", e => {
     }
     case "meals-plus": {
       commit(s => {
-        let k = 4; while (s.meals.some(m => m.key === `m${k}`)) k++;
-        s.meals = [...s.meals, { key: `m${k}`, type: GP ? "quick" : "any" }];
-        s.slots[`m${k}`] = null;
+        // Random, so two people adding a meal at once get one each.
+        const key = "m" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+        s.meals = [...s.meals, { key, type: TYPE_CHOICES[0] }];
+        s.slots[key] = null;
       });
       break;
     }
@@ -3140,7 +3379,7 @@ document.addEventListener("click", e => {
         delete s.slots[last.key];
         if (id) { delete s.days[id]; delete s.cooked[id]; }
       });
-      if (id) toast(`${BY_ID[id].title} taken off the plan`);
+      if (id) toast(`${BY_ID[id]?.title || "Meal"} taken off the plan`);
       break;
     }
     case "shuffle-all":
@@ -3171,7 +3410,7 @@ document.addEventListener("click", e => {
       delete s.days[id];
     }); renderSheet(); toast("Removed from this week"); break;
     case "new-week": {
-      const ids = plannedIds();
+      const ids = allPlannedIds();
       commit(s => {
         // Kept so "Bring back last week" can undo this.
         s.lastWeek = clone({ week: s.week, slots: s.slots, extras: s.extras, cooked: s.cooked, checked: s.checked, days: s.days, saved: ids.length > 0 });
@@ -3193,7 +3432,7 @@ document.addEventListener("click", e => {
       const h = state.history[Number(el.dataset.i)];
       if (!h) break;
       const ids = h.ids.filter(x => BY_ID[x]);
-      if (plannedIds().length && !confirm("Replace this week's plan with the meals from the week of " + prettyWeek(h.week) + "?")) break;
+      if (allPlannedIds().length && !confirm("Replace this week's plan with the meals from the week of " + prettyWeek(h.week) + "?")) break;
       commit(s => {
         s.slots = Object.fromEntries(SLOTS.map(sl => [sl.key, null]));
         s.extras = []; s.days = {}; s.cooked = {};
@@ -3283,14 +3522,14 @@ document.addEventListener("change", e => {
       s.meals = s.meals.map(m => m.key === key ? { ...m, type } : m);
       // Keep the recipe if it still fits the new type.
       const id = s.slots[key];
-      if (id && !MEAL_TYPES[type].chapters.includes(methodOf(BY_ID[id]))) { s.slots[key] = null; delete s.days[id]; }
+      if (BY_ID[id] && !MEAL_TYPES[type].chapters.includes(methodOf(BY_ID[id]))) { s.slots[key] = null; delete s.days[id]; }
     });
   }
   if (act === "pref-lowcarb") { setPrefs(p => { p.lowCarb = el.checked || undefined; }); toast(el.checked ? "Low-carb mode on" : "Low-carb mode off"); }
   if (act === "pref-budget") setPrefs(p => { p.budget = Math.max(5, Number(el.value)) || undefined; });
   if (act === "eaters") commit(s => { s.eaters = Number(el.value); });
   if (act === "staples") { ui.staples = el.checked; render(); }
-  if (act === "check") { commit(s => { if (el.checked) s.checked[el.dataset.key] = true; else delete s.checked[el.dataset.key]; }); if (!el.checked && combineOn()) { otherUntick(el.dataset.key); render(); } }
+  if (act === "check") { commit(s => { if (el.checked) s.checked[el.dataset.key] = tickItem(el.dataset.key); else delete s.checked[el.dataset.key]; }); if (!el.checked && combineOn()) { otherUntick(el.dataset.key); render(); } }
   if (act === "combine") { combine = el.checked; try { localStorage.setItem(COMBINE_KEY, combine ? "1" : "0"); } catch {} render(); }
   if (act === "day") commit(s => { if (el.value === "") delete s.days[el.dataset.id]; else s.days[el.dataset.id] = Number(el.value); });
   if (act === "dinner" && /^\d\d:\d\d$/.test(el.value)) commit(s => { s.dinner = el.value; });
@@ -3345,7 +3584,7 @@ function listText() {
   return AISLES
     .map(a => [a, groups[a].filter(x => !x.done && !x.atHome)])
     .filter(([, items]) => items.length)
-    .map(([a, items]) => `${a}\n${items.map(x => `- ${x.name}${x.amount ? ` (${x.amount})` : ""}${x.optional ? " [optional]" : ""}`).join("\n")}`)
+    .map(([a, items]) => `${a}\n${items.map(x => `- ${x.name}${x.amount ? ` (${x.more || x.amount})` : ""}${x.optional ? " [optional]" : ""}`).join("\n")}`)
     .join("\n\n");
 }
 

@@ -102,11 +102,16 @@ each recipe's ingredients (`planner/nutrition.py` holds the per-100 g values
 and typical weights, such as one onion or a cup of flour). They show on every
 recipe in the planner, power the "30 g+ protein" filter and the weekly totals,
 and appear under Servings/Time in the PDF books via the generated
-`recipe_info.tex`. A recipe's own `
-utritiontable` takes priority. Estimates
-are for comparing recipes, so expect them to be within about 10-15%. If a new
-ingredient isn't in `nutrition.py` it's simply left out, so add it there when
-you add recipes with something unusual.
+`recipe_info.tex`. A recipe's own `\nutritiontable` takes priority. Estimates
+are for comparing recipes, so expect them to be within about 10-15%.
+
+Lines marked "(optional)" don't count. Rice, pasta, salad or cheese "to serve"
+or "extra to top" does count when it has an amount ("1½ cups rice, to serve"),
+and doesn't when it has none ("coriander, to serve"). If a new ingredient isn't
+in `nutrition.py` or `prices.py` it's left out of the totals: the build prints
+its name and the tests fail. Add the value with a comment saying where it's
+from, such as the USDA food number, the packet or the shop. Lime leaves are the
+one exception (they weigh next to nothing, and no NZ price was found).
 
 ### Tags and storage notes
 
@@ -164,6 +169,15 @@ support it). Timers stop if the app is closed.
 message or notes app: title, servings and time, ingredients at the chosen
 scale, the numbered method and the notes. In GP's planner it also lists his
 dairy-free swaps.
+
+### Ticking the shopping list
+
+A tick remembers how much you bought. If you then add a meal or scale one up,
+the item comes back asking for the difference ("500 g more"), on the page and
+in the shared or copied list. Needing less keeps it ticked, and so does needing
+up to 5% more. Spices, sauces and other "Pantry: check first" items stay ticked
+whatever the amount, since you buy those by the jar. Ticks made before this was
+added count as done until you untick them or start the next week.
 
 ### Pantry
 
@@ -376,10 +390,25 @@ Carb chapter is kept out of GP's planner.
 
 With Firebase set up, a **Share** button appears in the planner's header. It
 creates a household link; everyone who opens it sees the same week, shopping
-list ticks, scales, favourites and ratings, live. Changes are sent as small
-updates, so two people ticking items at once don't overwrite each other, and
-each device keeps its own copy for offline use. **Stop sharing on this
-device** leaves the household.
+list ticks, scales, favourites and ratings, live. The food log is never shared.
+
+- **Two people at once:** each meal, extra, tick and rating is sent on its own,
+  so they don't overwrite each other. If you both change the same meal, the
+  last change wins.
+- **No signal:** every change is saved on the phone straight away. Anything the
+  household hasn't had yet is kept, even if you close the app, and is added to
+  the household's plan when you're back online.
+- **Joining:** opening a link replaces the plan on your phone, so it asks first
+  and keeps a copy (the last three). To get one back, choose **Stop sharing on
+  this device**, then pick it under **Share**.
+- **Older copies of the app:** a phone that hasn't updated yet may not have a
+  new recipe. It keeps the meal on the plan and says to reopen the app.
+
+How it works: the browser keeps the plan and a second copy as the household
+last had it. The difference between the two is what still has to be sent. Plans
+saved before this was added carry over; if a phone's plan doesn't match the
+household's the first time, the household's wins and the phone's is kept as one
+of those copies. `firestore.rules` hasn't changed.
 
 One-time setup (free Firebase Spark plan):
 

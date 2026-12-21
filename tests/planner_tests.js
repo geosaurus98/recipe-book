@@ -19,8 +19,144 @@ const $ = sel => document.querySelector(sel);
 const click = el => el.dispatchEvent(new MouseEvent("click", { bubbles: true }));
 const pageErrors = window.__errors;
 
+// Saving, sharing and shopping ticks: run in both planners. The household is
+// played by receive() and a stand-in for Firestore that records what's sent.
+async function sharedTests() {
+  const S = f => run(`(${f})()`);
+  const quiet = async () => { run("clearTimeout(saveTimer)"); await run("flush()"); };
+  S(() => { window.__kept = { state: clone(state), confirm: window.confirm }; });
+
+  test("every change is on the phone at once", () => {
+    S(() => commit(s => { s.rating.quicksave = 4; }));
+    eq("saved before the half second is up", S(() => JSON.parse(localStorage.getItem(LOCAL_KEY)).rating.quicksave), 4);
+  });
+
+  test("what changed, one meal or item at a time", () => {
+    eq("a meal", run(`diffState({slots:{a:null,b:null}}, {slots:{a:"x",b:null}})`), [[["slots", "a"], "x"]]);
+    eq("an extra", run(`diffState({extras:["a","b"]}, {extras:["b","c"]})`), [[["extras"], ["b", "c"], { add: ["c"], remove: ["a"] }]]);
+    eq("key order doesn't count", run(`diffState({days:{x:{a:1,b:2}}}, {days:{x:{b:2,a:1}}})`), []);
+    eq("a new type of meal keeps its place", run(`diffState({meals:[{key:"a",type:"any"},{key:"b",type:"any"}]}, {meals:[{key:"a",type:"slow"},{key:"b",type:"any"}]})`)[0].length, 2);
+    eq("putting changes back", run(`applyOps({slots:{a:"x"},extras:["a"],checked:{q:true}}, diffState({slots:{a:null,b:null},extras:[],checked:{q:true}}, {slots:{a:null,b:"y"},extras:["c"],checked:{}}))`),
+      { slots: { a: "x", b: "y" }, extras: ["a", "c"], checked: {} });
+  });
+
+  test("unsent changes go back on top of the household's plan", () => {
+    S(() => {
+      const ids = visibleRecipes().map(r => r.id), k = SLOTS.map(x => x.key);
+      window.__t = { ids, k };
+      state = sanitize({ week: "2026-01-05", slots: {}, extras: [], checked: {}, rating: {}, example: false });
+      lastSynced = clone(state);
+      commit(s => { s.slots[k[0]] = ids[0]; s.extras.push(ids[1]); s.checked["item:mine"] = { n: 1 }; });
+      const theirs = clone(lastSynced);
+      theirs.slots[k[1]] = ids[2]; theirs.extras.push(ids[3]); theirs.checked["item:theirs"] = true; theirs.rating[ids[2]] = 5;
+      receive(theirs);
+    });
+    check("both meals", S(() => state.slots[__t.k[0]] === __t.ids[0] && state.slots[__t.k[1]] === __t.ids[2]));
+    eq("both extras", S(() => [__t.ids[1], __t.ids[3]].every(x => state.extras.includes(x))), true);
+    eq("both ticks", S(() => Object.keys(state.checked).sort()), ["item:mine", "item:theirs"]);
+    eq("only mine left to send", S(() => unsent().map(o => o[0].join(".")).sort()), S(() => ["checked.item:mine", "extras", "slots." + __t.k[0]]));
+    S(() => { const next = clone(lastSynced); next.week = "2026-01-12"; next.checked = {}; receive(next); });
+    check("a new week drops ticks for the old one", S(() => state.week === "2026-01-12" && !state.checked["item:mine"]));
+    check("but keeps the meal", S(() => state.slots[__t.k[0]] === __t.ids[0]));
+  });
+
+  const sent = [];
+  window.__fs = { FieldPath: class { constructor(...p) { this.p = p.join("."); } }, deleteField: () => "gone", serverTimestamp: () => 0,
+    arrayUnion: (...a) => ({ add: a }), arrayRemove: (...a) => ({ remove: a }),
+    updateDoc: async (ref, ...a) => { if (window.__noSignal) throw new Error("offline"); sent.push(Object.fromEntries(a.filter((_, i) => i % 2 === 0).map((k, i) => [k.p || k, a[i * 2 + 1]]))); } };
+  S(() => {
+    fb = { fs: __fs, ref: {}, live: true, settled: false, stop() {} };
+    state = sanitize({ week: "2026-01-05", slots: {}, extras: [__t.ids[0]], example: false }); lastSynced = clone(state);
+    commit(s => { s.slots[__t.k[0]] = __t.ids[1]; s.extras = [__t.ids[2]]; });
+  });
+  run("clearTimeout(saveTimer)");
+  window.__noSignal = true;
+  await run("pushShared()"); run("clearTimeout(saveTimer)");
+  check("a failed send stays waiting", S(() => unsent().length === 2));
+  window.__noSignal = false;
+  await run("pushShared()"); run("clearTimeout(saveTimer)");
+  eq("sends the meal and the lost extra, then the new one", sent.map(u => Object.keys(u).sort()), S(() => [["state.extras", "state.slots." + __t.k[0], "updated"], ["state.extras", "updated"]]));
+  eq("nothing left to send", S(() => unsent()), []);
+  eq("what's synced is kept for next time", S(() => same(JSON.parse(localStorage.getItem(BASE_KEY)).state, state)), true);
+  S(() => { fb = null; lastSynced = null; forgetBase(); localStorage.removeItem(BACKUP_KEY); });
+
+  test("moving over from before unsent changes were tracked", () => {
+    S(() => {
+      state = sanitize({ week: "2026-01-05", slots: { [__t.k[0]]: __t.ids[0] }, pantry: { "item:salt": true }, rating: { [__t.ids[0]]: 5 }, checked: { "item:onion": true }, example: false });
+      lastSynced = null;
+      receive(clone(state));
+    });
+    eq("same plan: no backup needed", S(() => backups().length), 0);
+    check("old plan, ratings, pantry and ticks kept", S(() => state.slots[__t.k[0]] === __t.ids[0] && state.pantry["item:salt"] && state.rating[__t.ids[0]] === 5 && state.checked["item:onion"] === true));
+    S(() => { lastSynced = null; receive({ week: "2026-01-05", slots: {}, pantry: {} }); });
+    check("different plan: the household's wins", S(() => !state.pantry["item:salt"]));
+    check("and this phone's is backed up", S(() => backups().length === 1 && backups()[0].state.pantry["item:salt"]));
+    S(() => { lastSynced = null; forgetBase(); });
+  });
+
+  test("joining asks first and the old plan can come back", () => {
+    S(() => { localStorage.removeItem(BACKUP_KEY); state = sanitize({ rating: { [__t.ids[0]]: 3 }, example: false }); saveLocal(); });
+    window.confirm = () => false;
+    check("saying no changes nothing", S(() => !joinHousehold("abcdefghijkmnpqrstuvwxyz", loadLocal()) && !householdCode() && !backups().length));
+    window.confirm = () => true;
+    check("saying yes joins and keeps a copy", S(() => joinHousehold("abcdefghijkmnpqrstuvwxyz", loadLocal()) && householdCode() && backups().length === 1));
+    S(() => { setHouseholdCode(null); state = sanitize({ rating: {}, example: false }); ui.share = true; renderSheet(); });
+    click($('[data-act="backup-restore"]'));
+    eq("ratings are back", S(() => state.rating[__t.ids[0]]), 3);
+    S(() => { ui.share = false; localStorage.removeItem(BACKUP_KEY); renderSheet(); });
+  });
+
+  test("recipes this copy of the app doesn't have", () => {
+    S(() => { state = sanitize({ slots: { [__t.k[0]]: "Oven-Not_Yet", [__t.k[1]]: __t.ids[0] }, extras: ["Sides-Not_Yet"], example: false }); });
+    eq("kept in the plan", S(() => [state.slots[__t.k[0]], state.extras]), ["Oven-Not_Yet", ["Sides-Not_Yet"]]);
+    eq("left out of the lists", S(() => plannedIds()), S(() => [__t.ids[0]]));
+    for (const t of ["week", "shop", "recipes", "track", "profile"]) run(`ui.tab = "${t}"; render()`);
+    run(`ui.tab = "week"; render()`);
+    check("the week says why", /doesn't have this recipe yet/.test($(".slot.empty").textContent) && !!$('.slot [data-act="clear-slot"]'));
+    click($('[data-act="remove-extra"]'));
+    eq("can be removed", run("state.extras"), []);
+    eq("a filled meal missing from the week comes back", run(`sanitize({ slots: { mabc1: "Oven-Not_Yet" } }).slots.mabc1`), "Oven-Not_Yet");
+  });
+
+  test("ticks remember the amount", () => {
+    const [a, b, key] = S(() => {
+      const w = visibleRecipes().filter(r => r.shop.filter(i => i.aisle === "Meat & fish").length === 1);
+      for (const x of w) for (const y of w) if (x !== y) {
+        const i = x.shop.find(i => i.aisle === "Meat & fish"), j = y.shop.find(j => j.aisle === "Meat & fish");
+        if (i.key === j.key && i.unit === "g" && j.unit === "g" && i.qty === 500 && j.qty === 500 && !i.optional && !j.optional) return [x.id, y.id, "item:" + i.key];
+      }
+    });
+    const row = () => run(`Object.values(shoppingList()).flat().filter(x => x.key === "${key}").map(x => [x.amount, x.done, x.more])[0]`);
+    run(`ui.tab = "shop"; state = sanitize({ example: false, slots: {}, extras: ["${a}"] }); render()`);
+    const box = () => $(`[data-act="check"][data-key="${key}"]`);
+    const tick = on => { box().checked = on; box().dispatchEvent(new Event("change", { bubbles: true })); };
+    tick(true);
+    eq("stored with the tick", run(`state.checked["${key}"].g`), 500);
+    eq("done", row(), ["500 g", true, ""]);
+    run(`commit(s => s.extras.push("${b}"))`);
+    eq("another meal unticks it", row(), ["1 kg", false, "500 g more"]);
+    check("shown on the list", /500 g more/.test(box().closest("li").textContent) && !box().checked);
+    check("and in the copied list", run("listText()").includes("(500 g more)"));
+    tick(true);
+    eq("ticked again covers it all", row(), ["1 kg", true, ""]);
+    run(`commit(s => { s.extras = ["${a}"]; })`);
+    eq("needing less stays ticked", row()[1], true);
+    run(`commit(s => { s.scale["${a}"] = 3; })`);
+    eq("scaling up counts too", row()[2], "500 g more");
+    run(`commit(s => { s.scale = {}; s.extras = ["${a}", "${b}"]; s.checked = { "${key}": true }; })`);
+    eq("ticks from before amounts count as done", row()[1], true);
+    check("weight covers a different way of measuring", run(`stillNeeded({ n: 2, w: 300 }, { g: 300, w: 300 })`) === null);
+    eq("two people's ticks add up", run(`stillNeeded({ g: 1000, w: 1000 }, addTicks({ g: 500, w: 500 }, { g: 500, w: 500 }))`), null);
+    run(`state.checked = { "${key}": {} }; ui.tab = "week"; render()`);
+  });
+
+  S(() => { state = sanitize(__kept.state); window.confirm = __kept.confirm; ui.tab = "week"; saveLocal(); render(); });
+  await quiet();
+}
+
 // GP's planner (opened with "#as=gp"): basic recipes only, its own plan and storage.
 async function gpMain() {
+  await sharedTests();
   test("GP's planner", () => {
     eq("title", $("#app-title").textContent, "GP's Meal Planner");
     eq("switcher shows GP", $("#profile").value, "gp");
@@ -85,6 +221,7 @@ async function gpMain() {
 async function main() {
   await wait(300);
   if (run("GP")) return gpMain();
+  await sharedTests();
 
   test("page loads", () => {
     check("week tab rendered", /Week of/.test($("#app").textContent), $("#app").textContent.slice(0, 200));
