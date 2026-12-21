@@ -150,6 +150,63 @@ async function sharedTests() {
     run(`state.checked = { "${key}": {} }; ui.tab = "week"; render()`);
   });
 
+  test("finishing cooking", () => {
+    S(() => {
+      const r = visibleRecipes().find(r => slotFor(r) && r.nutrition && r.nutrition.per === "serving" && r.nutrition.count === 4 && cookSteps(r).length > 1);
+      window.__f = { id: r.id, tracker: clone(tracker) };
+      tracker.days = {};
+      state = sanitize({ example: false, eaters: 2, slots: {}, extras: [r.id] });
+      ui.cook = { id: r.id, step: cookSteps(r).length, have: {} }; renderSheet();
+    });
+    const now = () => S(() => { const id = __f.id; return { rating: state.rating[id] || 0, cooked: !!state.cooked[id], times: (state.log[id] || []).length,
+      fridge: state.leftovers[lotKey(id, "fridge")]?.n || 0, freezer: state.leftovers[lotKey(id, "freezer")]?.n || 0, logged: dayEntries(todayISO()).map(e => e.q) }; });
+    const none = { rating: 0, cooked: false, times: 0, fridge: 0, freezer: 0, logged: [] };
+    const open = () => { S(() => { ui.cook = { id: __f.id, step: cookSteps(BY_ID[__f.id]).length, have: {} }; renderSheet(); }); click($('[data-act="cook-next"]')); };
+    eq("last step leads on", $('[data-act="cook-next"]').textContent, "Finish");
+    click($('[data-act="cook-next"]'));
+    eq("starts with one serve and the spare portions", S(() => ui.cook.finish), { rating: 0, serves: 1, fridge: 2, freezer: 0 });
+    click($('[data-act="finish-rate"][data-v="4"]'));
+    click($('[data-act="finish-lot"][data-where="fridge"][data-v="-1"]'));
+    click($('[data-act="finish-lot"][data-where="freezer"][data-v="1"]'));
+    run("cookGo(1)");
+    eq("nothing saved before Save", now(), none);
+    click($('[data-act="finish-save"]'));
+    const saved = { rating: 4, cooked: true, times: 1, fridge: 1, freezer: 1, logged: [1] };
+    eq("all saved in one go", now(), saved);
+    check("a main meal never logs as a snack", S(() => dayEntries(todayISO())[0].meal !== "snacks"));
+    check("closed", !run("ui.cook") && !$(".cook"));
+    check("food log stays off the shared plan", !/"kcal"/.test(run("JSON.stringify(state)")));
+    open();
+    eq("opening it again starts from what's saved", S(() => ui.cook.finish), { rating: 4, serves: 0, fridge: 1, freezer: 1 });
+    click($('[data-act="finish-save"]'));
+    eq("saving twice doesn't double up", now(), saved);
+    S(() => { commit(s => { s.rating = {}; s.cooked = {}; s.log = {}; s.leftovers = {}; }); tracker.days = {}; });
+    open();
+    click($('[data-act="finish-serves"][data-v="0.5"]'));
+    click($('[data-act="finish-save"]'));
+    eq("half a serve", now().logged, [0.5]);
+    click($('[data-act="finish-undo"]'));
+    eq("undo takes it all back", now(), none);
+    open();
+    click($('[data-act="cook-prev"]'));
+    check("back goes to the last step", /^Step/.test($(".cook-label").textContent));
+    click($('[data-act="cook-exit"]'));
+    eq("leaving saves nothing", now(), none);
+    S(() => commit(s => { s.extras = []; }));
+    open(); click($('[data-act="finish-save"]'));
+    eq("not on this week's plan: dated, but not ticked", [now().cooked, now().times], [false, 1]);
+    S(() => { tracker = __f.tracker; trackCommit(() => {}); });
+  });
+
+  test("every recipe has a finish screen", () => {
+    const bad = S(() => visibleRecipes().filter(r => cookSteps(r).length).filter(r => {
+      ui.cook = { id: r.id, step: 0, have: {} }; openFinish();
+      return /undefined|NaN|null/.test(document.querySelector(".finish").textContent) || !!document.querySelector(".finish-lots") !== MEAL_CHAPTERS.includes(methodOf(r));
+    }).map(r => r.id));
+    eq("no gaps", bad, []);
+    run("closeCook()");
+  });
+
   S(() => { state = sanitize(__kept.state); window.confirm = __kept.confirm; ui.tab = "week"; saveLocal(); render(); });
   await quiet();
 }
