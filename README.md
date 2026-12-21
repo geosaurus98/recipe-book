@@ -163,6 +163,12 @@ the arrow keys. Steps that mention a time get a one-tap timer that beeps and
 vibrates, and the screen stays on while cooking mode is open (on browsers that
 support it). Timers stop if the app is closed.
 
+**Finish** on the last step opens one screen to rate the meal, log what you ate
+and say how many portions went in the fridge and freezer. It starts with one
+serve and the spare portions filled in. **Save** also marks the meal as cooked,
+and **Undo** takes it all back. Rating and leftovers are shared with your
+household; the food log stays on your phone. **Back** or **Exit** saves nothing.
+
 ### Copy a recipe
 
 **Copy recipe** on any recipe copies it as plain text, ready to paste into a
