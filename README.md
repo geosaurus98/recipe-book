@@ -138,7 +138,8 @@ cooking times aren't adjusted.
 
 ### Undoing Start next week
 
-**Start next week** saves the week to Recent weeks and clears it. Straight
+**Start next week** (under **More** on the week tab; it becomes the main button
+from Saturday, or once every meal is cooked) saves the week to Recent weeks and clears it. Straight
 after, an **Undo** button shows for a few seconds, and until you plan
 something new the week tab offers **Bring back the week of ...**, which
 restores the meals, nights and shopping ticks. For an older week, tap **Use this
@@ -193,14 +194,27 @@ text, for every future week. **Spices & staples are at home** does the whole
 "Pantry: check first" aisle at once. Ran out? Tap the item under **At home** to
 put it back. The pantry syncs with the rest of the planner when sharing.
 
-### Day by day
+### The week tab
 
-Under **Day by day** on the week tab, pick a night for each meal (or tap
-**Spread over the week**). Set your dinner time, and the planner uses each
+Meals are listed in the order you'll eat them. Each card has its night, start
+time and **Cooked** tick; **Change** opens Swap, Browse, the kind of meal and
+Remove. **More** holds the things you need less often: Start next week, Shuffle
+all meals, Prep session, and the mince and protein filters for Shuffle and Pick
+for me. Extras and Leftovers only take up room when there are some, and **Day
+by day**, **Your last 7 days** and **Recent weeks** are folded away at the
+bottom. **Menu** in the header has who you're planning for, Profile, Share and
+the recipe book PDFs.
+
+### Nights and start times
+
+Pick a night on each meal's card (or tap **Spread over the week**, which shows
+while a meal has no night). Set your dinner time under **Day by day** or in
+Profile, and the planner uses each
 recipe's cooking time to say when to start: "Get the slow cooker going:
 11:15 am". The night before, it reminds you of the recipe's advance prep, or
 to move the meat from the freezer to the fridge. Today's jobs show in a box at
-the top of the planner. **Add to calendar** downloads a calendar file with an
+the top of the planner, and **Day by day** lists the whole week. **Add to
+calendar** there downloads a calendar file with an
 alert for each reminder. Swapping a meal keeps its night, and the nights sync
 when sharing. Recipes with no time in the book use a typical time (8 hr slow
 cooker, 50 min pressure cooker, 30–45 min quick) and say it's a guess.
@@ -241,7 +255,7 @@ protein at each meal.
 
 Ticking **Cooked** on a planned meal puts the spare portions in
 **Leftovers** on the week tab (servings, times the scale, minus the number of
-people eating each meal, which you can set there). Each lot shows where it is
+people eating each meal, which you can set in Profile). Each lot shows where it is
 and when to eat it by: 3 days in the fridge, about 3 months frozen. **Eat
 one** takes a portion and logs it in your food log; **Freeze** and **Thaw in
 fridge** move it and restart the clock. Fridge leftovers also appear in the
@@ -317,7 +331,7 @@ half-used. If nothing fits it shows the closest and says so.
 
 ### Prep session
 
-**Prep session** turns the week's meals into a batch-cooking plan: the
+**Prep session** (under **More** on the week tab) turns the week's meals into a batch-cooking plan: the
 cooking order (longest first, and which appliances can run at once), what to
 defrost the night before, every fresh ingredient to chop in one list (with
 the recipes that need it), and how many portions to store. **Print freezer
@@ -337,8 +351,7 @@ are ignored, so a step that contains "next" won't skip ahead.
 
 - **Out of something?** on each recipe lists swaps for its ingredients
   (`SWAPS` in `planner/template.html`).
-- **Your last 7 days** at the top of the week tab (open on Sundays and
-  Mondays) shows meals cooked and what they cost, average daily protein,
+- **Your last 7 days** at the bottom of the week tab shows meals cooked and what they cost, average daily protein,
   weight change, leftovers thrown out (the **Throw out** button under
   Leftovers counts them) and your best-rated new recipe.
 - **Ideas** on the Recipes tab lists the ideas from every folder's
@@ -347,7 +360,7 @@ are ignored, so a step that contains "next" won't skip ahead.
 
 ### Profile
 
-**Profile** at the top opens the current planner's profile (George's and
+**Profile** (under **Menu**) opens the current planner's profile (George's and
 GP's are separate):
 
 - **Name**, used in the planner's title.
@@ -369,7 +382,7 @@ it to other devices when sharing.
 ### Meals this week
 
 On the week tab, **Meals this week** sets how many meals to cook (1 to 7),
-and each meal card has a type: **Any** (any cooking method), **Slow cooker**,
+and **Change** on each meal card has its type: **Any** (any cooking method), **Slow cooker**,
 **Instant Pot** or **Quick** (stovetop or oven). Pick for me, Shuffle all,
 Plan my week and browsing for a meal all follow the type. Changing a meal's
 type clears its recipe if it no longer fits. New meals start as Any. It
@@ -394,7 +407,7 @@ Carb chapter is kept out of GP's planner.
 
 ### Sharing between people
 
-With Firebase set up, a **Share** button appears in the planner's header. It
+With Firebase set up, **Share the planner** appears under **Menu** in the header. It
 creates a household link; everyone who opens it sees the same week, shopping
 list ticks, scales, favourites and ratings, live. The food log is never shared.
 
@@ -406,7 +419,7 @@ list ticks, scales, favourites and ratings, live. The food log is never shared.
   the household's plan when you're back online.
 - **Joining:** opening a link replaces the plan on your phone, so it asks first
   and keeps a copy (the last three). To get one back, choose **Stop sharing on
-  this device**, then pick it under **Share**.
+  this device**, then pick it under **Share the planner**.
 - **Older copies of the app:** a phone that hasn't updated yet may not have a
   new recipe. It keeps the meal on the plan and says to reopen the app.
 
